@@ -8,6 +8,6 @@ namespace RE
 	hknpRagdoll* BShkbAnimationGraph::GetRagdoll() const
 	{
 		auto* interface = fallout_cast<hkbnpRagdollInterface*>(ragdollInterface.get());
-		return interface ? interface->ragdoll.get() : nullptr;
+		return interface ? interface->m_ragdoll.get() : nullptr;
 	}
 }
