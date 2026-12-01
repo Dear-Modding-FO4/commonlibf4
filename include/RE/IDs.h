@@ -4027,6 +4027,11 @@ namespace RE::ID
 		inline constexpr REL::VariantID GetEventSource{ 907679, 2201883 };
 	}
 
+	namespace TESWaterForm
+	{
+		inline constexpr REL::VariantID UpdateWaterMaterial{ 674876, 2202768 };
+	}
+
 	namespace TESWaterSystem
 	{
 		inline constexpr REL::VariantID Singleton{ 1006049, 2689094, 4796380 };
