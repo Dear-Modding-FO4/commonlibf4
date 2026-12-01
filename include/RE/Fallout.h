@@ -2092,6 +2092,7 @@
 #include "RE/N/NiShadeProperty.h"
 #include "RE/N/NiStream.h"
 #include "RE/N/NiStringExtraData.h"
+#include "RE/N/NiSwitchNode.h"
 #include "RE/N/NiTArray.h"
 #include "RE/N/NiTDefaultAllocator.h"
 #include "RE/N/NiTFlags.h"
