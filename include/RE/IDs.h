@@ -1622,6 +1622,7 @@ namespace RE::ID
 
 	namespace BSShaderAccumulator
 	{
+		inline constexpr REL::VariantID RegisterObject_OcclusionMap{ 1123174, 2317865 };
 		inline constexpr REL::VariantID RenderAllBatches{ 703478, 2317893 };
 		inline constexpr REL::VariantID RenderAlphaGeometry{ 1445970, 2317903 };
 		inline constexpr REL::VariantID RenderBatches{ 1048494, 2317894 };
@@ -2937,6 +2938,11 @@ namespace RE::ID
 		inline constexpr REL::VariantID Clone{ 604942, 2269854 };
 	}
 
+	namespace NiObjectGarbage
+	{
+		inline constexpr REL::VariantID Add{ 1093452, 2270153 };
+	}
+
 	namespace NiPoint3
 	{
 		inline constexpr REL::VariantID GetZAngleFromVector{ 1450064, 2269788 };
@@ -3786,6 +3792,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID DefaultWater{ 289864, 2691845, 4799138 };
 		inline constexpr REL::VariantID GetExteriorWaterHeight{ 1457825, 2200267 };
 		inline constexpr REL::VariantID GetNorthRotation{ 915649, 2200402 };
+		inline constexpr REL::VariantID PerformCellNodeAttach{ 90562, 2200656 };
 	}
 
 	namespace TESObjectCONT
@@ -3858,6 +3865,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID CopyInventoryList{ 58209, 2200955 };
 		inline constexpr REL::VariantID RemoveAllItems{ 685531, 2200985 };
 		inline constexpr REL::VariantID RemoveKeyword{ 281170, 2200861 };
+		inline constexpr REL::VariantID Set3DVerySimple{ 678342, 2201057 };
 		inline constexpr REL::VariantID SetAngleOnReference{ 1049748, 2201134 };
 		inline constexpr REL::VariantID SetLinkedRef{ 192840, 2202684 };
 		inline constexpr REL::VariantID SetLocationOnReference{ 1101832, 2201138 };
