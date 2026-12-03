@@ -4243,6 +4243,11 @@ namespace Scaleform::ID
 		inline constexpr REL::VariantID Release{ 487790, 2287367 };
 	}
 
+	namespace Render::D3D1x::HAL
+	{
+		inline constexpr REL::VariantID applyBlendModeImpl{ 684598, 2288497 };
+	}
+
 	namespace SysAlloc
 	{
 		inline constexpr REL::VariantID InitHeapEngine{ 1047970, 2284532, 4493927 };
