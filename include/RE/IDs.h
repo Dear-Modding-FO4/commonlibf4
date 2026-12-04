@@ -3017,6 +3017,7 @@ namespace RE::ID
 	namespace PipboyInventoryMenu
 	{
 		inline constexpr REL::VariantID UpdateData{ 762897, 2224143 };
+		inline constexpr REL::VariantID UpdateDataAddItem{ 1204888, 2224177 };  // UpdateData's per-item ForEachItem callback
 		inline constexpr REL::VariantID SetQuickkey{ 539741, 2224159 };
 	}
 

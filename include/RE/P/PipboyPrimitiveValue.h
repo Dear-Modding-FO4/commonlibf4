@@ -45,6 +45,36 @@ namespace RE
 	static_assert(sizeof(PipboyPrimitiveValue<std::uint32_t>) == 0x20);
 
 	template <>
+	class __declspec(novtable) PipboyPrimitiveValue<std::int32_t> :
+		public PipboyValue
+	{
+	public:
+		static constexpr auto RTTI{ RTTI::PipboyPrimitiveValue_int_ };
+		static constexpr auto VTABLE{ VTABLE::PipboyPrimitiveValue_int_ };
+
+		PipboyPrimitiveValue(std::int32_t a_value, PipboyValue* a_parent) :
+			PipboyValue(a_parent), m_value(a_value)
+		{
+			REX::EMPLACE_VTABLE(this);
+		}
+
+		// override
+		virtual void                    CleanDirtyToGame() override {}                                                                                              // 00
+		virtual void                    Serialize([[maybe_unused]] Json::Value* a_json) override {}                                                                 // 01
+		virtual void                    SerializeChanges([[maybe_unused]] BSBinarySerializer& a_serializer, [[maybe_unused]] bool a_fullSerialization) override {}  // 03
+		virtual SERIALIZATION_DATA_TYPE GetType() override { return SERIALIZATION_DATA_TYPE::kInt32; }
+
+		operator std::int32_t() const
+		{
+			return m_value;
+		}
+
+		// members
+		std::int32_t m_value;  // 0x18
+	};
+	static_assert(sizeof(PipboyPrimitiveValue<std::int32_t>) == 0x20);
+
+	template <>
 	class __declspec(novtable) PipboyPrimitiveValue<bool> :
 		public PipboyValue
 	{
