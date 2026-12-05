@@ -20,12 +20,32 @@ namespace RE
 	class NiProperty;
 
 	class __declspec(novtable) BSGeometry :
-		public NiAVObject  // 000
+	    public NiAVObject  // 000
 	{
 	public:
 		static constexpr auto RTTI{ RTTI::BSGeometry };
 		static constexpr auto VTABLE{ VTABLE::BSGeometry };
 		static constexpr auto Ni_RTTI{ Ni_RTTI::BSGeometry };
+
+		enum class Type : std::uint8_t
+		{
+			kGeometry = 0,
+			kParticles = 1,
+			kStripParticles = 2,
+			kTriShape = 3,
+			kDynamicTriShape = 4,
+			kMeshLODTriShape = 5,
+			kLODMultiIndexTriShape = 6,
+			kMultiIndexTriShape = 7,
+			kSubIndexTriShape = 8,
+			kSubIndexLandTriShape = 9,
+			kMultiStreamInstanceTriShape = 10,
+			kParticleShaderDynamicTriShape = 11,
+			kLines = 12,
+			kDynamicLines = 13,
+			kInstanceGroup = 14,
+			kCombinedTriShape = 15
+		};
 
 		BSGeometry();
 		virtual ~BSGeometry();  // NOLINT(modernize-use-override) 00

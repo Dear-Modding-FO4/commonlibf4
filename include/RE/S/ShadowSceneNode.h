@@ -11,6 +11,7 @@
 namespace RE
 {
 	class BSLight;
+	class BSPortalGraph;
 	class BSShadowDirectionalLight;
 	class BSCullingProcess;
 	class BSBitFieldHeapAllocator;
@@ -111,7 +112,9 @@ namespace RE
 		std::byte                                       unk218[0xC];              // 218
 		std::uint8_t                                    sceneIndex;               // 224
 		bool                                            suppressLightListUpdate;  // 225
-		std::byte                                       unk226[0x10A];            // 226
+		std::byte                                       unk226[0x12];             // 226
+		BSPortalGraph*                                  portalGraph;              // 238
+		std::byte                                       unk240[0xF0];             // 240
 	};
 	static_assert(sizeof(ShadowSceneNode) == 0x330);
 	static_assert(offsetof(ShadowSceneNode, nonShadowLights) == 0x158);
@@ -128,4 +131,5 @@ namespace RE
 	static_assert(offsetof(ShadowSceneNode, localSunLight) == 0x210);
 	static_assert(offsetof(ShadowSceneNode, sceneIndex) == 0x224);
 	static_assert(offsetof(ShadowSceneNode, suppressLightListUpdate) == 0x225);
+	static_assert(offsetof(ShadowSceneNode, portalGraph) == 0x238);
 }

@@ -825,6 +825,7 @@ namespace RE::ID
 
 	namespace BGSTerrainChunk
 	{
+		inline constexpr REL::VariantID Ctor{ 202824, 2213536 };
 		inline constexpr REL::VariantID Attach{ 1118335, 2213538 };
 		inline constexpr REL::VariantID AttachWater{ 92673, 2213543, 2213543 };
 		inline constexpr REL::VariantID Detach{ 824959, 2213540 };
@@ -1036,6 +1037,9 @@ namespace RE::ID
 		inline constexpr REL::VariantID RenderBatches{ 1083446, 2318697 };
 		inline constexpr REL::VariantID RenderBatchesInOrder{ 1242640, 2318698 };
 		inline constexpr REL::VariantID RenderPassImmediately{ 244233, 2318699 };
+		inline constexpr REL::VariantID RenderPassImmediately_Standard{ 534855, 2318706 };
+		inline constexpr REL::VariantID RenderPassImmediately_Skinned{ 614337, 2318707 };
+		inline constexpr REL::VariantID RenderPassImmediately_Custom{ 255005, 2318708 };
 		inline constexpr REL::VariantID RenderPassImpl{ 1543785, 2318710 };
 	}
 
@@ -1060,6 +1064,13 @@ namespace RE::ID
 	{
 		inline constexpr REL::VariantID Process1{ 409428, 2275931 };
 		inline constexpr REL::VariantID Process2{ 820910, 2275932 };
+	}
+
+	namespace BSD3DResourceCreator
+	{
+		inline constexpr REL::VariantID CreateBufferRequested{ 1579954, 2277441 };
+		inline constexpr REL::VariantID ReleaseBufferRequested{ 1283253, 2277450 };
+		inline constexpr REL::VariantID D3DBufferHeap_Dtor{ 44971, 2277467 };
 	}
 
 	namespace BSDeferredDecal::BSDFDecal
@@ -1096,6 +1107,12 @@ namespace RE::ID
 		inline constexpr REL::VariantID LightBuffers{ 489494, 2713003 };
 		inline constexpr REL::VariantID ComputeShaderDeferredTiledLightingSetting{ 1268028, 2677971, 4784639 };
 		inline constexpr REL::VariantID TiledLightingMinLightsSetting{ 343723, 2677973, 4784641 };
+	}
+
+	namespace BSDynamicTriShape
+	{
+		inline constexpr REL::VariantID LockDynamicData{ 899442, 2270749 };
+		inline constexpr REL::VariantID UnlockDynamicData{ 367321, 2270751 };
 	}
 
 	namespace BSEffectShader
@@ -1206,6 +1223,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID CreateRasterStateObjects{ 286739, 2277495 };
 		inline constexpr REL::VariantID CreateTextureArrayHelper{ 864559, 2277031 };
 		inline constexpr REL::VariantID SamplerStateTable{ 44312, 2704455 };
+		inline constexpr REL::VariantID UnregisterD3DTexture{ 602032, 2277288 };
 
 		namespace Renderer
 		{
@@ -1622,6 +1640,9 @@ namespace RE::ID
 
 	namespace BSShaderAccumulator
 	{
+		inline constexpr REL::VariantID RegisterObjectFuncs{ 1279938, 2712707 };
+		inline constexpr REL::VariantID RegisterObject_Standard{ 289935, 2317856 };
+		inline constexpr REL::VariantID RegisterObject_ShadowMapOrMask{ 1071289, 2317861 };
 		inline constexpr REL::VariantID RegisterObject_OcclusionMap{ 1123174, 2317865 };
 		inline constexpr REL::VariantID RenderAllBatches{ 703478, 2317893 };
 		inline constexpr REL::VariantID RenderAlphaGeometry{ 1445970, 2317903 };
@@ -2674,7 +2695,7 @@ namespace RE::ID
 	namespace MagicItem
 	{
 		inline constexpr REL::VariantID CurrentLoadEffect{ 902242, 2688964, 4796254 };  // CTDA chunks attach to this item
-		inline constexpr REL::VariantID Load{ 0, 2189827 };  // OG calls LoadEffectItemList instead of inlining it
+		inline constexpr REL::VariantID Load{ 0, 2189827 };                             // OG calls LoadEffectItemList instead of inlining it
 		inline constexpr REL::VariantID LoadEffectItemList{ 282300, 2189830 };
 	}
 
@@ -3169,6 +3190,9 @@ namespace RE::ID
 	{
 		inline constexpr REL::VariantID Singleton{ 1171980, 2688801, 4796065 };
 		inline constexpr REL::VariantID GetCameraPosition{ 1574794, 2248334 };
+		inline constexpr REL::VariantID Get1stPersonCameraPosition{ 1374115, 2248335 };
+		inline constexpr REL::VariantID GetAdjustedWorldFOV{ 1021253, 2248398 };
+		inline constexpr REL::VariantID GetAdjusted1stPersonFOV{ 50495, 2248399 };
 		inline constexpr REL::VariantID PopState{ 120998, 2248424 };
 		inline constexpr REL::VariantID PushState{ 746523, 2248422 };
 		inline constexpr REL::VariantID ToggleFreeCameraMode{ 224913, 2248368 };
@@ -3668,7 +3692,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID AllFormsEditorIDMapLock{ 910917, 2689190, 4796477 };
 		inline constexpr REL::VariantID GetFile{ 1376557, 2193103 };
 		inline constexpr REL::VariantID GetFormByNumericID{ 796114, 2193092 };
-		inline constexpr REL::VariantID GetFormEnumString{ 1309967 };  // Same
+		inline constexpr REL::VariantID GetFormEnumString{ 1309967 };                   // Same
 		inline constexpr REL::VariantID GetFormTypeFromFormString{ 1535959, 2193107 };  // Signature to form type through a one-entry cache
 		inline constexpr REL::VariantID GetFormTypeFromString{ 565203, 2193108 };
 		inline constexpr REL::VariantID SetTemporary{ 482454, 2193125 };
@@ -4128,7 +4152,7 @@ namespace RE::ID
 		namespace WorkshopMenuNode
 		{
 			inline constexpr REL::VariantID AddRecipe{ 972821, 2195494 };
-			inline constexpr REL::VariantID AddRecipesForFilter{ 0, 2195247 };  // Inlined in OG into BuildChildNodes
+			inline constexpr REL::VariantID AddRecipesForFilter{ 0, 2195247 };   // Inlined in OG into BuildChildNodes
 			inline constexpr REL::VariantID BuildChildNodes{ 934716, 2195480 };  // BGSListForm::ForEachInList callback
 			inline constexpr REL::VariantID FindAndSetSelectedNode{ 1309368, 2195022 };
 			inline constexpr REL::VariantID TryAddRecipe{ 281929, 0 };  // Inlined in NG/AE into AddRecipesForFilter

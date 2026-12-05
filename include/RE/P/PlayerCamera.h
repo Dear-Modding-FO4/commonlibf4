@@ -21,12 +21,12 @@ namespace RE
 	class UserEventEnabledEvent;
 
 	class __declspec(novtable) PlayerCamera :
-		public TESCamera,                             // 000
-		public BSInputEventReceiver,                  // 038
-		public BSTEventSink<IdleInputEvent>,          // 048
-		public BSTEventSink<UserEventEnabledEvent>,   // 050
-		public BSTEventSink<OtherEventEnabledEvent>,  // 058
-		public BSTSingletonSDM<PlayerCamera>          // 060
+	    public TESCamera,                             // 000
+	    public BSInputEventReceiver,                  // 038
+	    public BSTEventSink<IdleInputEvent>,          // 048
+	    public BSTEventSink<UserEventEnabledEvent>,   // 050
+	    public BSTEventSink<OtherEventEnabledEvent>,  // 058
+	    public BSTSingletonSDM<PlayerCamera>          // 060
 	{
 	public:
 		static constexpr auto RTTI{ RTTI::PlayerCamera };
@@ -48,6 +48,27 @@ namespace RE
 			using func_t = decltype(&PlayerCamera::GetCameraPosition);
 			static REL::Relocation<func_t> func{ ID::PlayerCamera::GetCameraPosition };
 			return func(this, a_position, a_addPlayerPos);
+		}
+
+		void Get1stPersonCameraPosition(NiPoint3& a_position) const
+		{
+			using func_t = decltype(&PlayerCamera::Get1stPersonCameraPosition);
+			static REL::Relocation<func_t> func{ ID::PlayerCamera::Get1stPersonCameraPosition };
+			func(this, a_position);
+		}
+
+		[[nodiscard]] float GetAdjustedWorldFOV() const
+		{
+			using func_t = decltype(&PlayerCamera::GetAdjustedWorldFOV);
+			static REL::Relocation<func_t> func{ ID::PlayerCamera::GetAdjustedWorldFOV };
+			return func(this);
+		}
+
+		[[nodiscard]] float GetAdjusted1stPersonFOV() const
+		{
+			using func_t = decltype(&PlayerCamera::GetAdjusted1stPersonFOV);
+			static REL::Relocation<func_t> func{ ID::PlayerCamera::GetAdjusted1stPersonFOV };
+			return func(this);
 		}
 
 		[[nodiscard]] BSTSmartPointer<TESCameraState> GetState(CameraState a_state) const

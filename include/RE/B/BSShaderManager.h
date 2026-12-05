@@ -227,9 +227,15 @@ namespace RE
 			}
 
 			// DeferredComposite reads the SSS flag; DFLight reads the character light pair.
-			[[nodiscard]] bool& GetCharacterLightEnabled() noexcept { return characterLightEnabled; }
-			[[nodiscard]] bool& GetScreenSpaceSubsurfaceScatteringEnabled() noexcept { return screenSpaceSubsurfaceScatteringEnabled; }
+			[[nodiscard]] bool&     GetCharacterLightEnabled() noexcept { return characterLightEnabled; }
+			[[nodiscard]] bool&     GetScreenSpaceSubsurfaceScatteringEnabled() noexcept { return screenSpaceSubsurfaceScatteringEnabled; }
 			[[nodiscard]] NiColorA& GetCharacterLightParams() noexcept { return characterLightParams; }
+
+			[[nodiscard]] float GetTimerValue(BSShaderTimerMode a_mode = BSShaderTimerMode::kDefault) const noexcept
+			{
+				const auto index = static_cast<std::size_t>(a_mode);
+				return index < std::size(timerValues) ? timerValues[index] : 0.0F;
+			}
 
 		private:
 			// members
