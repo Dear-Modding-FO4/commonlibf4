@@ -43,7 +43,7 @@ namespace RE
 		{
 			using func_t = decltype(&TaskQueueInterface::QueueShowPipboy);
 			static REL::Relocation<func_t> func{ ID::TaskQueueInterface::QueueShowPipboy };
-			return func(this, a_animType);
+			return func(this, GetRuntimeDefaultObject(a_animType));
 		}
 
 		void QueueUpdate3D(TESObjectREFR* a_ref, std::uint32_t a_flags)

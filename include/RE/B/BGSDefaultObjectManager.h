@@ -2,6 +2,7 @@
 
 #include "RE/B/BSTSingleton.h"
 #include "RE/D/DEFAULT_OBJECT.h"
+#include "RE/R/RelocateMember.h"
 #include "RE/T/TESForm.h"
 
 namespace RE
@@ -17,17 +18,16 @@ namespace RE
 
 		[[nodiscard]] static BGSDefaultObjectManager* GetSingleton()
 		{
-			using func_t = decltype(&BGSDefaultObjectManager::GetSingleton);
-			static REL::Relocation<func_t> func{ ID::BGSDefaultObjectManager::Singleton };
-			return func();
+			static REL::Relocation<BGSDefaultObjectManager*> singleton{ ID::BGSDefaultObjectManager::Singleton };
+			return singleton.get();
 		}
 
 		[[nodiscard]] TESForm* GetDefaultObject(DEFAULT_OBJECT a_obj) const noexcept
 		{
 			assert(a_obj < DEFAULT_OBJECT::kTotal);
-			return objectInitArray[std::to_underlying(a_obj)] ?
-			           objectArray[std::to_underlying(a_obj)] :
-			           nullptr;
+			const auto  index = GetDefaultObjectIndex(a_obj);
+			const auto* initialized = std::addressof(REL::RelocateMember<bool>(this, REL::Offset{ 0xC70, 0xC80 }));
+			return index && initialized[*index] ? objectArray[*index] : nullptr;
 		}
 
 		template <class T>
@@ -40,9 +40,9 @@ namespace RE
 			return obj ? obj->As<T>() : nullptr;
 		}
 
-		// members
+		// members; NG/AE layout (OG: objectInitArray C70, sizeof 0xE00)
 		TESForm* objectArray[std::to_underlying(DEFAULT_OBJECT::kTotal)];      // 020
-		bool     objectInitArray[std::to_underlying(DEFAULT_OBJECT::kTotal)];  // C70
+		bool     objectInitArray[std::to_underlying(DEFAULT_OBJECT::kTotal)];  // C80
 	};
-	static_assert(sizeof(BGSDefaultObjectManager) == 0xE00);
+	static_assert(sizeof(BGSDefaultObjectManager) == 0xE10);
 }

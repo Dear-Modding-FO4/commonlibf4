@@ -1,5 +1,6 @@
 #pragma once
 
+#include "RE/D/DEFAULT_OBJECT.h"
 #include "RE/D/DEFAULT_OBJECT_TYPE.h"
 #include "RE/E/ENUM_FORM_ID.h"
 
@@ -8,10 +9,11 @@ namespace RE
 	class DEFAULT_OBJECT_DATA
 	{
 	public:
-		[[nodiscard]] static std::span<DEFAULT_OBJECT_DATA, 394> GetDefaultObjectData()
+		// Index with GetDefaultObjectIndex; OG has fewer rows.
+		[[nodiscard]] static std::span<DEFAULT_OBJECT_DATA> GetDefaultObjectData()
 		{
-			static REL::Relocation<DEFAULT_OBJECT_DATA(*)[394]> data{ ID::DEFAULT_OBJECT_DATA::GetDefaultObjectData };
-			return { *data };
+			static REL::Relocation<DEFAULT_OBJECT_DATA*> data{ ID::DEFAULT_OBJECT_DATA::GetDefaultObjectData };
+			return { data.get(), GetDefaultObjectCount() };
 		}
 
 		// members

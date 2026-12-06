@@ -25,6 +25,13 @@ namespace RE
 			static REL::Relocation<func_t> func{ ID::PipboyInventoryMenu::SetQuickkey };
 			return func(this, a_selectedIndex, a_quickkeyIndex);
 		}
+
+		static void SortItems(std::uint32_t a_filterIndex)
+		{
+			using func_t = decltype(&PipboyInventoryMenu::SortItems);
+			static REL::Relocation<func_t> func{ ID::PipboyInventoryMenu::SortItems };
+			return func(a_filterIndex);
+		}
 	};
 	static_assert(sizeof(PipboyInventoryMenu) == 0x18);
 }

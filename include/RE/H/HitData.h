@@ -45,6 +45,13 @@ namespace RE
 			kExplosion = 1 << 20
 		};
 
+		void ApplyDamageTypes(const BGSObjectInstanceT<TESObjectWEAP>& a_weapon, float a_mult)
+		{
+			using func_t = decltype(&HitData::ApplyDamageTypes);
+			static REL::Relocation<func_t> func{ ID::HitData::ApplyDamageTypes };
+			return func(this, a_weapon, a_mult);
+		}
+
 		// members
 		DamageImpactData                                                impactData;              // 00
 		ActorHandle                                                     aggressor;               // 40
@@ -72,8 +79,8 @@ namespace RE
 		float                                                           criticalDamageMult;      // C0
 		REX::TEnumSet<Flag, std::uint32_t>                              flags;                   // C4
 		BGSEquipIndex                                                   equipIndex;              // C8
-		std::uint32_t                                                   material;                // D0
-		REX::TEnumSet<BGSBodyPartDefs::LIMB_ENUM, std::uint32_t>        damageLimb;              // D4
+		std::uint32_t                                                   material;                // CC
+		REX::TEnumSet<BGSBodyPartDefs::LIMB_ENUM, std::uint32_t>        damageLimb;              // D0
 	};
 	static_assert(sizeof(HitData) == 0xE0);
 }

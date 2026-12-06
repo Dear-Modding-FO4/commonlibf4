@@ -7,13 +7,13 @@
 #include "RE/B/BSTArray.h"
 #include "RE/B/BSTEvent.h"
 #include "RE/B/BSTSingleton.h"
+#include "RE/D/DEFAULT_OBJECT.h"
 #include "RE/H/HeldStateHandler.h"
 #include "RE/I/IMovementPlayerControls.h"
 #include "RE/P/PlayerInputHandler.h"
 
 namespace RE
 {
-	enum class DEFAULT_OBJECT;
 	class ActivateHandler;
 	class AttackBlockHandler;
 	class AutoMoveHandler;
@@ -65,7 +65,7 @@ namespace RE
 		{
 			using func_t = decltype(&PlayerControls::DoAction);
 			static REL::Relocation<func_t> func{ ID::PlayerControls::DoAction };
-			return func(this, a_action, a_priority);
+			return func(this, GetRuntimeDefaultObject(a_action), a_priority);
 		}
 
 		void RegisterHandler(PlayerInputHandler* a_handler) { DoRegisterHandler(a_handler, false); }

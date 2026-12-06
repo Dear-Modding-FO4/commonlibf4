@@ -139,6 +139,7 @@ namespace RE
 			// The native entry receives the enum by reference and copies it into the queue.
 			using func_t = void (*)(AIProcess*, DEFAULT_OBJECT&);
 			static REL::Relocation<func_t> func{ ID::AIProcess::QueueAnimationAction };
+			a_action = GetRuntimeDefaultObject(a_action);
 			func(this, a_action);
 		}
 
@@ -174,7 +175,7 @@ namespace RE
 		{
 			using func_t = decltype(&AIProcess::SetupSpecialIdle);
 			static REL::Relocation<func_t> func{ ID::AIProcess::SetupSpecialIdle };
-			return func(this, a_actor, a_defaultObject, a_idle, a_testConditions, a_targetOverride);
+			return func(this, a_actor, GetRuntimeDefaultObject(a_defaultObject), a_idle, a_testConditions, a_targetOverride);
 		}
 
 		bool SetWeaponBonesCulled(const Actor& a_actor, bool a_stateToSet, WEAPON_CULL_TYPE a_weaponCullType)

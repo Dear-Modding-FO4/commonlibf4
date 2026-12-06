@@ -57,6 +57,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID GetCurrentCollisionGroup{ 410500, 2229993 };
 		inline constexpr REL::VariantID GetCurrentFireLocation{ 663107, 2231167 };
 		inline constexpr REL::VariantID GetDesiredSpeed{ 106892, 2230410 };
+		inline constexpr REL::VariantID GetEquippedItemHealth{ 783643, 2231099 };
 		inline constexpr REL::VariantID GetGhost{ 1298473, 2229668 };
 		inline constexpr REL::VariantID GetHostileToActor{ 1148686, 2229968 };
 		inline constexpr REL::VariantID GetMountHandle{ 313362, 2231230 };
@@ -79,6 +80,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID IsQuadruped{ 1552322, 2229614 };
 		inline constexpr REL::VariantID IsSneaking{ 1173627, 2207655 };
 		inline constexpr REL::VariantID Move{ 737625, 2229934 };
+		inline constexpr REL::VariantID OnMagazineEmpty{ 763822, 2231137 };
 		inline constexpr REL::VariantID PerformAction{ 1057231, 2231177 };
 		inline constexpr REL::VariantID PlaySoundByEditorName{ 763587, 2230172 };
 		inline constexpr REL::VariantID RemovePerk{ 1316475, 2230122 };
@@ -274,6 +276,7 @@ namespace RE::ID
 	{
 		inline constexpr REL::VariantID GetSoundDescriptor{ 1305215, 2214758 };
 		inline constexpr REL::VariantID GetUIOutputModel{ 1381590, 2214800 };
+		inline constexpr REL::VariantID PlaySoundDescriptor{ 1239759, 2214755 };
 	}
 
 	namespace BGSBribeNPCEvent
@@ -371,8 +374,7 @@ namespace RE::ID
 
 	namespace BGSDefaultObjectManager
 	{
-		inline constexpr REL::VariantID GetDefaultObject{ 0, 2192850 };  // NG/AE by index; indices differ from OG DEFAULT_OBJECT
-		inline constexpr REL::VariantID Singleton{ 484974, 0 };          // Inlined NG/AE
+		inline constexpr REL::VariantID Singleton{ 869877, 2688919, 4796209 };
 	}
 
 	namespace BGSDialogueEvent
@@ -489,6 +491,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID ctor{ 845050, 2194153 };
 		inline constexpr REL::VariantID AddItem1{ 19103, 2194159 };
 		inline constexpr REL::VariantID AddItem2{ 98986, 2194160 };
+		inline constexpr REL::VariantID AddStack{ 564032, 2194191 };
 		inline constexpr REL::VariantID RemoveItem1{ 400062, 2194169 };
 		inline constexpr REL::VariantID GetItemCount{ 894081, 2194163 };
 		inline constexpr REL::VariantID GetQuestItemCount{ 800903, 2194164 };
@@ -538,6 +541,11 @@ namespace RE::ID
 	namespace BGSLocalizedStringDL
 	{
 		inline constexpr REL::VariantID GetText{ 472297, 2194238 };
+	}
+
+	namespace BGSLocalizedStringIL
+	{
+		inline constexpr REL::VariantID LookupByID{ 496859, 2194243 };
 	}
 
 	namespace BGSLocationLoadedStoryEvent
@@ -991,6 +999,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID GetShieldObject{ 965451, 2194364 };
 		inline constexpr REL::VariantID HideHeadExtraGeometry{ 445574, 2194386 };
 		inline constexpr REL::VariantID AttachSkinnedObject{ 1575810, 2194388 };
+		inline constexpr REL::VariantID SetObjectGraphVariableInt{ 831035, 2194367 };
 	}
 
 	namespace BIPOBJECT
@@ -2018,6 +2027,7 @@ namespace RE::ID
 	namespace Console
 	{
 		inline constexpr REL::VariantID ExecuteCommand{ 1061864, 2248537 };
+		inline constexpr REL::VariantID RunQueuedCommands{ 675475, 2248538 };
 		inline constexpr REL::VariantID GetCurrentPickIndex{ 1407033, 2701382 };
 		inline constexpr REL::VariantID GetPickRef{ 170742, 2701395 };
 		inline constexpr REL::VariantID GetPickRefs{ 875116, 2701391 };
@@ -2145,6 +2155,7 @@ namespace RE::ID
 	{
 		inline constexpr REL::VariantID GetActorOwner{ 551996, 2236659 };
 		inline constexpr REL::VariantID GetDamage{ 1270292, 2236658 };
+		inline constexpr REL::VariantID ProcessTargets{ 1146379, 2236664 };
 	}
 
 	namespace ExteriorCellSingleton
@@ -2286,6 +2297,11 @@ namespace RE::ID
 	{
 		inline constexpr REL::VariantID Get{ 1330136, 2194566 };
 		inline constexpr REL::VariantID PerformQueuedCellAttachDetach{ 833533, 2194587 };
+	}
+
+	namespace HitData
+	{
+		inline constexpr REL::VariantID ApplyDamageTypes{ 15680, 2236861 };
 	}
 
 	namespace hkbBehaviorGraph
@@ -2474,6 +2490,11 @@ namespace RE::ID
 		inline constexpr REL::VariantID GetEventSource{ 683142, 2694697, 4801988 };
 	}
 
+	namespace HUDQuickContainerDataModel
+	{
+		inline constexpr REL::VariantID AddItemRows{ 793418, 2221647 };
+	}
+
 	namespace IAnimationGraphManagerHolder
 	{
 		inline constexpr REL::VariantID SetGraphVariableBool{ 1437197, 2214543 };
@@ -2660,7 +2681,8 @@ namespace RE::ID
 	{
 		inline constexpr REL::VariantID StartTestingLoadMenu{ 933696, 2249224 };
 		inline constexpr REL::VariantID PopulateLoadScreens{ 316170, 2249232 };
-		inline constexpr REL::VariantID ProcessMessage{ 0, 2249217 };  // NG/AE only
+		inline constexpr REL::VariantID CollectLoadScreens{ 259735, 2249240 };  // OG never calls it; hooks fire on NG/AE only
+		inline constexpr REL::VariantID ProcessMessage{ 0, 2249217 };           // NG/AE only
 		inline constexpr REL::VariantID Render{ 135719, 2249225 };
 	}
 
@@ -2684,6 +2706,11 @@ namespace RE::ID
 	namespace LooksMenu
 	{
 		inline constexpr REL::VariantID LoadCharacterParameters{ 513878, 2223356 };
+	}
+
+	namespace MagicCaster
+	{
+		inline constexpr REL::VariantID Cast{ 1558908, 2226296 };
 	}
 
 	namespace MagicTarget
@@ -2797,6 +2824,7 @@ namespace RE::ID
 	{
 		inline constexpr REL::VariantID Singleton{ 959572, 2689087, 4796373 };
 		inline constexpr REL::VariantID Create{ 89563, 2249456 };
+		inline constexpr REL::VariantID QueueMessage{ 1191794, 2249457 };
 	}
 
 	namespace MissileProjectile
@@ -3033,6 +3061,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID PopulateItemCardInfo{ 54211, 2225266 };
 		inline constexpr REL::VariantID QueueItemCardRepopulate{ 1034299, 2225281 };
 		inline constexpr REL::VariantID RepopulateItemCardOnSection{ 892255, 2225279 };
+		inline constexpr REL::VariantID SortItems{ 1292464, 2225244 };
 	}
 
 	namespace PipboyInventoryMenu
@@ -3040,6 +3069,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID UpdateData{ 762897, 2224143 };
 		inline constexpr REL::VariantID UpdateDataAddItem{ 1204888, 2224177 };  // UpdateData's per-item ForEachItem callback
 		inline constexpr REL::VariantID SetQuickkey{ 539741, 2224159 };
+		inline constexpr REL::VariantID SortItems{ 1082239, 2224164 };
 	}
 
 	namespace PipboyInventoryUtils

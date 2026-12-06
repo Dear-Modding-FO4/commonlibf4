@@ -322,21 +322,13 @@ namespace RE
 
 		[[nodiscard]] Setting* GetSetting(std::string_view a_name)
 		{
-			auto equalsIgnoreCase = [](std::string_view sv1, std::string_view sv2) {
-				if (sv1.size() != sv2.size())
-					return false;
-			
-				for (std::size_t i = 0; i < sv1.size(); ++i)
-					if (std::tolower(static_cast<unsigned char>(sv1[i])) !=
-						std::tolower(static_cast<unsigned char>(sv2[i])))
-						return false;
-				return true;
-			};
-			
-			for (auto& setting : settings)
-				if (equalsIgnoreCase(setting->GetKey(), a_name))
+			for (auto& setting : settings) {
+				const auto key = setting->GetKey();
+				if (key.size() == a_name.size() &&
+					_strnicmp(key.data(), a_name.data(), a_name.size()) == 0) {
 					return setting;
-			
+				}
+			}
 			return nullptr;
 		}
 	};
