@@ -548,6 +548,15 @@ namespace RE::ID
 		inline constexpr REL::VariantID LookupByID{ 496859, 2194243 };
 	}
 
+	namespace BGSLocation
+	{
+		inline constexpr REL::VariantID AddLinkedLocation{ 1303439, 2199661 };
+		inline constexpr REL::VariantID RemoveLinkedLocation{ 1448873, 2199662 };
+		inline constexpr REL::VariantID IsLinkedLocation{ 1248762, 2199663 };
+		inline constexpr REL::VariantID GetAllLinkedLocations{ 357110, 2199664 };
+		inline constexpr REL::VariantID GetAllLinkedLocationPairs{ 63721, 2199665 };
+	}
+
 	namespace BGSLocationLoadedStoryEvent
 	{
 		inline constexpr REL::VariantID EventIndex{ 748430, 2663430 };
