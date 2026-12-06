@@ -188,7 +188,7 @@ namespace RE
 		NiPointer<StandardDetectionListener>                               detectionListener;              // 4C0
 		AITimer                                                            updateDetectionTimer;           // 4C8
 		BSTSmartPointer<PathingRequest>                                    pathingRequest;                 // 4D0
-		BSTSmallArray<DEFAULT_OBJECT, 2>                                   queuedActions;                  // 4D8
+		BSTSmallArray<DEFAULT_OBJECT, 2>                                   queuedActions;                  // 4D8, engine values; read with GetDefaultObjectFromRuntime
 		BSTArray<AnimationSpeedInformationTypes::AnimationStateAdjustment> queuedAdjustments;              // 4F0
 		BSTArray<AnimationSpeedInformationTypes::AnimationStateAdjustment> lastQueuedAdjustments;          // 508
 		NiPoint3                                                           animationDelta;                 // 520

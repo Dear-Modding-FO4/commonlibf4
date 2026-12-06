@@ -42,9 +42,7 @@ namespace RE
 		}
 
 		// members
-		// AE layout; use GetCurrentMessage across runtimes.
-		// hasCancelButton and cancelButtonIndex exist on AE only; do not read them on OG/NG.
-		// sizeof is the AE size (OG/NG is 0xF0).
+		// AE layout (OG/NG: sizeof 0xF0, no cancel fields); use GetCurrentMessage.
 		bool            hasCancelButton;    // E8
 		MessageBoxData* currentMessage;     // F0 (E8 on OG/NG)
 		std::int32_t    cancelButtonIndex;  // F8

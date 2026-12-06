@@ -473,7 +473,7 @@ namespace RE
 		float                                                          commandTimer;                         // CD8
 		float                                                          dialogueCameraChangeRate;             // CDC
 		float                                                          fireWeaponEventTimer;                 // CE0
-		REX::TEnumSet<DEFAULT_OBJECT, std::int32_t>                    animationObjectAction;                // CE4
+		REX::TEnumSet<DEFAULT_OBJECT, std::int32_t>                    animationObjectAction;                // CE4, engine value; read with GetDefaultObjectFromRuntime
 		REX::TEnumSet<GrabbingType, std::int32_t>                      grabType;                             // CE8
 		ActorHandle                                                    assumedIdentity;                      // CEC
 		std::int8_t                                                    murder;                               // CF0

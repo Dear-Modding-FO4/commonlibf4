@@ -1,5 +1,7 @@
 #pragma once
 
+#include "RE/R/RuntimeIndex.h"
+
 namespace RE
 {
 	enum class DEFAULT_OBJECT
@@ -403,20 +405,20 @@ namespace RE
 		kTotal
 	};
 
-	// Values follow NG/AE; OG lacks kInstalledContent and the last row.
+	namespace detail
+	{
+		inline constexpr std::array kDefaultObjectsMissingOnOG{
+			static_cast<std::uint32_t>(DEFAULT_OBJECT::kInstalledContent),
+			static_cast<std::uint32_t>(DEFAULT_OBJECT::kKeywordBypassDestroyedExplosionTest)
+		};
+	}
+
+	// NG/AE value to this runtime's row; nullopt where OG lacks it.
 	[[nodiscard]] constexpr std::optional<std::uint32_t> GetDefaultObjectIndex(
 		DEFAULT_OBJECT        a_object,
 		REX::FModule::Runtime a_runtime = REX::FModule::GetRuntimeIndex()) noexcept
 	{
-		const auto     index = static_cast<std::uint32_t>(a_object);
-		constexpr auto installedContent = static_cast<std::uint32_t>(DEFAULT_OBJECT::kInstalledContent);
-		if (a_runtime != REX::FModule::Runtime::kOG || index < installedContent) {
-			return index;
-		}
-		if (a_object == DEFAULT_OBJECT::kInstalledContent || a_object == DEFAULT_OBJECT::kKeywordBypassDestroyedExplosionTest) {
-			return std::nullopt;
-		}
-		return index - 1;
+		return REL::ToRuntimeIndex(static_cast<std::uint32_t>(a_object), detail::kDefaultObjectsMissingOnOG, a_runtime);
 	}
 
 	// Engine value on this runtime; a_object must exist on it.
@@ -427,10 +429,16 @@ namespace RE
 		return static_cast<DEFAULT_OBJECT>(index.value_or(static_cast<std::uint32_t>(a_object)));
 	}
 
+	// Inverse of GetRuntimeDefaultObject, for values the engine stored.
+	[[nodiscard]] inline DEFAULT_OBJECT GetDefaultObjectFromRuntime(DEFAULT_OBJECT a_engineValue) noexcept
+	{
+		return static_cast<DEFAULT_OBJECT>(REL::FromRuntimeIndex(static_cast<std::uint32_t>(a_engineValue), detail::kDefaultObjectsMissingOnOG));
+	}
+
 	[[nodiscard]] constexpr std::uint32_t GetDefaultObjectCount(
 		REX::FModule::Runtime a_runtime = REX::FModule::GetRuntimeIndex()) noexcept
 	{
 		constexpr auto total = static_cast<std::uint32_t>(DEFAULT_OBJECT::kTotal);
-		return a_runtime == REX::FModule::Runtime::kOG ? total - 2 : total;
+		return a_runtime == REX::FModule::Runtime::kOG ? total - static_cast<std::uint32_t>(detail::kDefaultObjectsMissingOnOG.size()) : total;
 	}
 }

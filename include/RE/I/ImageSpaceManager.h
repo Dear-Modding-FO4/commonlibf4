@@ -6,6 +6,7 @@
 #include "RE/N/NiPointer.h"
 #include "RE/N/NiRect.h"
 #include "RE/N/NiTArray.h"
+#include "RE/R/RuntimeIndex.h"
 
 namespace RE
 {
@@ -272,20 +273,13 @@ namespace RE
 			EFFECT_SHADER_BRIGHTPASS_CS_V_END = 232
 		};
 
-		// Values follow NG/AE; OG lacks COPY_NORMALS, so its later indices sit one lower.
+		// Values follow NG/AE; nullopt where OG lacks the row.
 		[[nodiscard]] static constexpr std::optional<std::uint32_t> GetEffectIndex(
 			ImageSpaceEffectEnum  a_effect,
 			REX::FModule::Runtime a_runtime = REX::FModule::GetRuntimeIndex()) noexcept
 		{
-			const auto index = static_cast<std::uint32_t>(a_effect);
-			constexpr auto copyNormals = static_cast<std::uint32_t>(ImageSpaceEffectEnum::EFFECT_SHADER_COPY_NORMALS);
-			if (a_runtime != REX::FModule::Runtime::kOG || index < copyNormals) {
-				return index;
-			}
-			if (index == copyNormals) {
-				return std::nullopt;
-			}
-			return index - 1;
+			constexpr std::array missingOnOG{ static_cast<std::uint32_t>(ImageSpaceEffectEnum::EFFECT_SHADER_COPY_NORMALS) };
+			return REL::ToRuntimeIndex(static_cast<std::uint32_t>(a_effect), missingOnOG, a_runtime);
 		}
 
 		[[nodiscard]] ImageSpaceEffect* GetEffect(ImageSpaceEffectEnum a_effect) noexcept

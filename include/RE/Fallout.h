@@ -2280,6 +2280,7 @@
 #include "RE/R/ResponseListWrapper.h"
 #include "RE/R/RolloverSuppressedEvent.h"
 #include "RE/R/Rumble.h"
+#include "RE/R/RuntimeIndex.h"
 #include "RE/RTTI.h"
 #include "RE/S/SCENE_ACTION_PLAYER_RESPONSE_TYPE.h"
 #include "RE/S/SCENE_ACTION_TYPE.h"
