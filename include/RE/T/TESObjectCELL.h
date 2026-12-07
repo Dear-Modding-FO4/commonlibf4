@@ -165,6 +165,13 @@ namespace RE
 			return func(this);
 		}
 
+		[[nodiscard]] bool GetCantFastTravelHere() const
+		{
+			using func_t = decltype(&TESObjectCELL::GetCantFastTravelHere);
+			static REL::Relocation<func_t> func{ ID::TESObjectCELL::GetCantFastTravelHere };
+			return func(this);
+		}
+
 		[[nodiscard]] std::int32_t GetDataX()
 		{
 			using func_t = decltype(&TESObjectCELL::GetDataX);

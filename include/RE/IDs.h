@@ -74,6 +74,8 @@ namespace RE::ID
 		inline constexpr REL::VariantID IsCrippled{ 1238666, 2230998 };
 		inline constexpr REL::VariantID IsFollowing{ 629579, 2230013 };
 		inline constexpr REL::VariantID IsJumping{ 1041558, 2229640 };
+		inline constexpr REL::VariantID IsOnMount{ 946278, 2231245 };
+		inline constexpr REL::VariantID IsOverEncumbered{ 973774, 2229869 };
 		inline constexpr REL::VariantID IsPathValid{ 1522194, 2230279 };
 		inline constexpr REL::VariantID IsPathing{ 989661, 2230276 };
 		inline constexpr REL::VariantID IsPathingComplete{ 817283, 2230274 };
@@ -1367,6 +1369,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID AllocateNewLayer{ 537494, 2268244 };
 		inline constexpr REL::VariantID EnableUserEvent{ 1432984, 2268263 };
 		inline constexpr REL::VariantID EnableOtherEvent{ 1419268, 2268265 };
+		inline constexpr REL::VariantID IsOtherEventEnabled{ 1027893, 2268249 };
 	}
 
 	namespace BSJobs::JobListLocal
@@ -3135,11 +3138,13 @@ namespace RE::ID
 
 	namespace PipboyMapMenu
 	{
+		inline constexpr REL::VariantID CanFastTravel{ 465406, 2224072 };
 		inline constexpr REL::VariantID UpdateData{ 92696, 2224074 };
 	}
 
 	namespace PipboyMenu
 	{
+		inline constexpr REL::VariantID CheckHardcoreModeFastTravel{ 1327120, 2224206 };
 		inline constexpr REL::VariantID Ctor{ 712982, 2224179 };
 		inline constexpr REL::VariantID CurrentPage{ 1287022, 2696944, 4804316 };
 		inline constexpr REL::VariantID Dtor{ 405150, 2224180 };
@@ -3252,6 +3257,8 @@ namespace RE::ID
 
 		inline constexpr REL::VariantID Singleton{ 412034, 2690919, 4798212 };
 		inline constexpr REL::VariantID GetPlayerHandle{ 522947, 2698072 };
+		inline constexpr REL::VariantID CanFastTravel{ 82743, 2232916 };
+		inline constexpr REL::VariantID CanVertibirdFastTravelTo{ 151746, 2233227 };
 		inline constexpr REL::VariantID GetDifficultyLevel{ 922962, 2233056 };
 		inline constexpr REL::VariantID GetQuestTargets{ 733240, 2232999 };
 		inline constexpr REL::VariantID IsGodMode{ 1032309, 2232986 };
@@ -3841,6 +3848,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID FindLandDataInFile{ 898709, 2200370 };
 		inline constexpr REL::VariantID GetbhkWorld{ 1326073, 2200260 };
 		inline constexpr REL::VariantID GetCantWaitHere{ 376940, 2200287 };
+		inline constexpr REL::VariantID GetCantFastTravelHere{ 1426962, 2200288 };
 		inline constexpr REL::VariantID GetDataX{ 445210, 2200213 };
 		inline constexpr REL::VariantID GetDataY{ 1322816, 2200214 };
 		inline constexpr REL::VariantID GetEncounterZone{ 1414637, 2200242 };
@@ -4134,6 +4142,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID DefaultWater{ 289864, 2691845, 4799138 };
 		inline constexpr REL::VariantID GetSkyCell{ 903020, 2202924 };
 		inline constexpr REL::VariantID AdjustMapMarkerCoord{ 896772, 2202880 };
+		inline constexpr REL::VariantID CantFastTravel{ 699981, 2202862 };
 	}
 
 	namespace UI

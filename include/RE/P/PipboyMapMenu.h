@@ -20,6 +20,13 @@ namespace RE
 			return func(this);
 		}
 
+		bool CanFastTravel(std::uint32_t a_markerID)
+		{
+			using func_t = decltype(&PipboyMapMenu::CanFastTravel);
+			static REL::Relocation<func_t> func{ ID::PipboyMapMenu::CanFastTravel };
+			return func(this, a_markerID);
+		}
+
 		// members
 		BSScaleformExternalTexture worldMapTexture;                 // 18
 		Scaleform::GFx::Value      mapPageObj;                      // 30

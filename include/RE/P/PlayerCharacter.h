@@ -9,6 +9,7 @@
 #include "RE/B/BSSimpleList.h"
 #include "RE/B/BSSoundHandle.h"
 #include "RE/B/BSSpinLock.h"
+#include "RE/B/BSStringT.h"
 #include "RE/B/BSTArray.h"
 #include "RE/B/BSTEvent.h"
 #include "RE/B/BSTHashMap.h"
@@ -174,6 +175,20 @@ namespace RE
 		{
 			static REL::Relocation<ActorHandle*> singleton{ ID::PlayerCharacter::GetPlayerHandle };
 			return *singleton;
+		}
+
+		bool CanFastTravel(std::uint32_t a_markerID, BSString& a_failureMessage)
+		{
+			using func_t = decltype(&PlayerCharacter::CanFastTravel);
+			static REL::Relocation<func_t> func{ ID::PlayerCharacter::CanFastTravel };
+			return func(this, a_markerID, a_failureMessage);
+		}
+
+		[[nodiscard]] bool CanVertibirdFastTravelTo(const ObjectRefHandle& a_marker)
+		{
+			using func_t = decltype(&PlayerCharacter::CanVertibirdFastTravelTo);
+			static REL::Relocation<func_t> func{ ID::PlayerCharacter::CanVertibirdFastTravelTo };
+			return func(this, a_marker);
 		}
 
 		DifficultyLevel GetDifficultyLevel()

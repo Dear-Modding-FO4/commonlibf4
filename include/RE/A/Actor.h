@@ -584,6 +584,20 @@ namespace RE
 			return func(this);
 		}
 
+		[[nodiscard]] bool IsOnMount()
+		{
+			using func_t = decltype(&Actor::IsOnMount);
+			static REL::Relocation<func_t> func{ ID::Actor::IsOnMount };
+			return func(this);
+		}
+
+		[[nodiscard]] bool IsOverEncumbered()
+		{
+			using func_t = decltype(&Actor::IsOverEncumbered);
+			static REL::Relocation<func_t> func{ ID::Actor::IsOverEncumbered };
+			return func(this);
+		}
+
 		bool IsPathValid()
 		{
 			using func_t = decltype(&Actor::IsPathValid);
