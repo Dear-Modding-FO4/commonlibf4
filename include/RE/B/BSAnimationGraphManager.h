@@ -23,6 +23,8 @@ namespace RE
 		public BSIntrusiveRefCounted                 //08
 	{
 	public:
+		virtual ~BSAnimationGraphManager() override;  // 00
+
 		// Ragdoll availability, including the keyframed bodies of an animated actor.
 		[[nodiscard]] bool HasRagdoll() const
 		{
