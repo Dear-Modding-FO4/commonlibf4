@@ -3253,6 +3253,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID Singleton{ 412034, 2690919, 4798212 };
 		inline constexpr REL::VariantID GetPlayerHandle{ 522947, 2698072 };
 		inline constexpr REL::VariantID GetDifficultyLevel{ 922962, 2233056 };
+		inline constexpr REL::VariantID GetQuestTargets{ 733240, 2232999 };
 		inline constexpr REL::VariantID IsGodMode{ 1032309, 2232986 };
 		inline constexpr REL::VariantID IsHolotapePlaying{ 530826, 2233206 };
 		inline constexpr REL::VariantID HideShield{ 380570, 2232892 };
@@ -3999,6 +4000,14 @@ namespace RE::ID
 	namespace TESQuestStartStopEvent
 	{
 		inline constexpr REL::VariantID GetEventSource{ 1404315, 2201864 };
+	}
+
+	namespace TESQuestTarget
+	{
+		namespace REF_DATA
+		{
+			inline constexpr REL::VariantID GetTargetRefHandle{ 1237673, 2208083 };
+		}
 	}
 
 	namespace TESResponse

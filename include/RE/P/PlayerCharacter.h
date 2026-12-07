@@ -183,6 +183,13 @@ namespace RE
 			return func(this);
 		}
 
+		[[nodiscard]] bool GetQuestTargets(TESQuest* const& a_quest, QuestTargetArray*& a_out)
+		{
+			using func_t = decltype(&PlayerCharacter::GetQuestTargets);
+			static REL::Relocation<func_t> func{ ID::PlayerCharacter::GetQuestTargets };
+			return func(this, a_quest, a_out);
+		}
+
 		bool IsGodMode()
 		{
 			using func_t = decltype(&PlayerCharacter::IsGodMode);
