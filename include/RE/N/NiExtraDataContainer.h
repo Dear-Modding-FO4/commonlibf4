@@ -26,6 +26,8 @@ namespace RE
 			return static_cast<T*>(FindExtra(a_key));
 		}
 
+		F4_HEAP_REDEFINE_NEW(NiExtraDataContainer);
+
 		// members
 		BSTArray<NiPointer<NiExtraData>> extra;
 		mutable BSReadWriteLock          lock;
