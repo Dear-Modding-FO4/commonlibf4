@@ -59,6 +59,13 @@ namespace RE
 			return func(this);
 		}
 
+		void SetActive(bool a_active)
+		{
+			using func_t = decltype(&TESQuest::SetActive);
+			static REL::Relocation<func_t> func{ ID::TESQuest::SetActive };
+			return func(this, a_active);
+		}
+
 		// members
 		BSTArray<BGSQuestInstanceText*>                                               instanceData;            // 038
 		std::uint32_t                                                                 currentInstanceID;       // 050

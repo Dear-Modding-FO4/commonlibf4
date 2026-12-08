@@ -76,6 +76,13 @@ namespace RE
 		};
 		static_assert(sizeof(OFFSET_DATA) == 0x28);
 
+		[[nodiscard]] bool CantFastTravel() const
+		{
+			using func_t = decltype(&TESWorldSpace::CantFastTravel);
+			static REL::Relocation<func_t> func{ ID::TESWorldSpace::CantFastTravel };
+			return func(this);
+		}
+
 		[[nodiscard]] TESWorldSpace* GetParentWorld(PARENT_USE_FLAG a_flags) const noexcept
 		{
 			return parentUseFlags.all(a_flags) ? parentWorld : nullptr;

@@ -39,6 +39,12 @@ namespace RE
 		bool IsChild(const BGSLocation* a_possibleChild) const;
 		bool IsParent(const BGSLocation* a_possibleParent) const;
 
+		void AddLinkedLocation(BGSLocation* a_other, const BGSKeyword* a_keyword);
+		void RemoveLinkedLocation(BGSLocation* a_other, const BGSKeyword* a_keyword);
+		[[nodiscard]] bool IsLinkedLocation(const BGSLocation* a_other, const BGSKeyword* a_keyword) const;
+		void GetAllLinkedLocations(const BGSKeyword* a_keyword, BSScrapArray<BGSLocation*>& a_out) const;
+		static void GetAllLinkedLocationPairs(const BGSKeyword* a_keyword, BSTArray<BSTTuple<std::uint32_t, std::uint32_t>>& a_outPairs);
+
 		// members
 		BGSLocation*                                           parentLoc;               // 050
 		TESFaction*                                            unreportedCrimeFaction;  // 058

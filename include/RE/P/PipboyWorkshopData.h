@@ -24,7 +24,7 @@ namespace RE
 	{
 	public:
 		static constexpr auto RTTI{ RTTI::PipboyWorkshopData };
-		static constexpr auto VTABLE{ VTABLE::PipboyStatusData };
+		static constexpr auto VTABLE{ VTABLE::PipboyWorkshopData };
 
 		virtual ~PipboyWorkshopData() = default;
 

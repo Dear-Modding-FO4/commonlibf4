@@ -9,6 +9,7 @@
 #include "RE/B/BSSimpleList.h"
 #include "RE/B/BSSoundHandle.h"
 #include "RE/B/BSSpinLock.h"
+#include "RE/B/BSStringT.h"
 #include "RE/B/BSTArray.h"
 #include "RE/B/BSTEvent.h"
 #include "RE/B/BSTHashMap.h"
@@ -176,11 +177,39 @@ namespace RE
 			return *singleton;
 		}
 
+		bool CanFastTravel(std::uint32_t a_markerID, BSString& a_failureMessage)
+		{
+			using func_t = decltype(&PlayerCharacter::CanFastTravel);
+			static REL::Relocation<func_t> func{ ID::PlayerCharacter::CanFastTravel };
+			return func(this, a_markerID, a_failureMessage);
+		}
+
+		[[nodiscard]] bool CanVertibirdFastTravelTo(const ObjectRefHandle& a_marker)
+		{
+			using func_t = decltype(&PlayerCharacter::CanVertibirdFastTravelTo);
+			static REL::Relocation<func_t> func{ ID::PlayerCharacter::CanVertibirdFastTravelTo };
+			return func(this, a_marker);
+		}
+
+		bool CenterOnCell(const char* a_cellEditorID, TESObjectCELL* a_cell = nullptr)
+		{
+			using func_t = decltype(&PlayerCharacter::CenterOnCell);
+			static REL::Relocation<func_t> func{ ID::PlayerCharacter::CenterOnCell };
+			return func(this, a_cellEditorID, a_cell);
+		}
+
 		DifficultyLevel GetDifficultyLevel()
 		{
 			using func_t = decltype(&PlayerCharacter::GetDifficultyLevel);
 			static REL::Relocation<func_t> func{ ID::PlayerCharacter::GetDifficultyLevel };
 			return func(this);
+		}
+
+		[[nodiscard]] bool GetQuestTargets(TESQuest* const& a_quest, QuestTargetArray*& a_out)
+		{
+			using func_t = decltype(&PlayerCharacter::GetQuestTargets);
+			static REL::Relocation<func_t> func{ ID::PlayerCharacter::GetQuestTargets };
+			return func(this, a_quest, a_out);
 		}
 
 		bool IsGodMode()
@@ -262,6 +291,20 @@ namespace RE
 			using func_t = decltype(&PlayerCharacter::SelectPerk);
 			static REL::Relocation<func_t> func{ ID::PlayerCharacter::SelectPerk };
 			return func(this, a_formID, a_rank);
+		}
+
+		void SetCustomMapMarker(const NiPoint3& a_pos, TESForm* a_worldOrCell = nullptr)
+		{
+			using func_t = decltype(&PlayerCharacter::SetCustomMapMarker);
+			static REL::Relocation<func_t> func{ ID::PlayerCharacter::SetCustomMapMarker };
+			return func(this, a_pos, a_worldOrCell);
+		}
+
+		void RemoveCustomMapMarker()
+		{
+			using func_t = decltype(&PlayerCharacter::RemoveCustomMapMarker);
+			static REL::Relocation<func_t> func{ ID::PlayerCharacter::RemoveCustomMapMarker };
+			return func(this);
 		}
 
 		void SetEscaping(bool a_flag, bool a_escaped)

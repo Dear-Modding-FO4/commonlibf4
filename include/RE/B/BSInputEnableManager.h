@@ -86,6 +86,13 @@ namespace RE
 			}
 		}
 
+		[[nodiscard]] bool IsOtherEventEnabled(OtherInputEvents::OTHER_EVENT_FLAG a_otherEventFlags)
+		{
+			using func_t = decltype(&BSInputEnableManager::IsOtherEventEnabled);
+			static REL::Relocation<func_t> func{ ID::BSInputEnableManager::IsOtherEventEnabled };
+			return func(this, a_otherEventFlags);
+		}
+
 		// members
 		std::uint32_t                                                    pad10C;                           // 10C
 		BSSpinLock                                                       cacheLock;                        // 110

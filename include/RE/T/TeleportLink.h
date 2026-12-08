@@ -1,7 +1,11 @@
 #pragma once
 
+#include "RE/N/NiPoint3.h"
+
 namespace RE
 {
+	class TESObjectREFR;
+
 	struct alignas(0x8) TeleportLink
 	{
 	public:
