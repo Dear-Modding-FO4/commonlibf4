@@ -2112,6 +2112,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID DeferredPrePass{ 56596, 2318301 };
 		inline constexpr REL::VariantID DeferredLightsImpl{ 1108521, 2318312 };
 		inline constexpr REL::VariantID DeferredComposite{ 728427, 2318313 };
+		inline constexpr REL::VariantID ImagespaceSAO{ 39691, 2318306 };
 		inline constexpr REL::VariantID QTiledLighting{ 1154650, 2318371 };
 		inline constexpr REL::VariantID SetUpdateWaterFunc{ 570869, 2318355 };
 		inline constexpr REL::VariantID SetInterface3DRenderFunc{ 304631, 2318358 };
