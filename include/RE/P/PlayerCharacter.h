@@ -293,6 +293,20 @@ namespace RE
 			return func(this, a_formID, a_rank);
 		}
 
+		void SetCustomMapMarker(const NiPoint3& a_pos, TESForm* a_worldOrCell = nullptr)
+		{
+			using func_t = decltype(&PlayerCharacter::SetCustomMapMarker);
+			static REL::Relocation<func_t> func{ ID::PlayerCharacter::SetCustomMapMarker };
+			return func(this, a_pos, a_worldOrCell);
+		}
+
+		void RemoveCustomMapMarker()
+		{
+			using func_t = decltype(&PlayerCharacter::RemoveCustomMapMarker);
+			static REL::Relocation<func_t> func{ ID::PlayerCharacter::RemoveCustomMapMarker };
+			return func(this);
+		}
+
 		void SetEscaping(bool a_flag, bool a_escaped)
 		{
 			using func_t = decltype(&PlayerCharacter::SetEscaping);

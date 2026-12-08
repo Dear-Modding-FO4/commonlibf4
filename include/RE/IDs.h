@@ -3286,9 +3286,11 @@ namespace RE::ID
 		inline constexpr REL::VariantID PauseHolotape{ 1567456, 2233208 };
 		inline constexpr REL::VariantID PlayHolotape{ 1581042, 2233207 };
 		inline constexpr REL::VariantID QueueFastTravel{ 556824, 2232918 };
+		inline constexpr REL::VariantID RemoveCustomMapMarker{ 451422, 2233022 };
 		inline constexpr REL::VariantID RemoveLastUsedPowerArmor{ 1488486, 2233024 };
 		inline constexpr REL::VariantID SelectPerk{ 1397326, 2232926 };
 		inline constexpr REL::VariantID SetAIControlledPackage{ 1431972, 2233087 };
+		inline constexpr REL::VariantID SetCustomMapMarker{ 718111, 2233021 };
 		inline constexpr REL::VariantID SetEscaping{ 25528, 2233142 };
 		inline constexpr REL::VariantID SetVATSCriticalCount{ 327338, 2233219 };
 		inline constexpr REL::VariantID ShowPipboyLight{ 1304102, 2233203 };
