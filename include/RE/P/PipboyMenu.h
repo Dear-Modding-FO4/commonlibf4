@@ -28,13 +28,6 @@ namespace RE
 		static constexpr auto VTABLE{ VTABLE::PipboyMenu };
 		static constexpr auto MENU_NAME{ "PipboyMenu"sv };
 
-		static bool CheckHardcoreFastTravel(std::uint32_t a_markerID)
-		{
-			using func_t = decltype(&PipboyMenu::CheckHardcoreFastTravel);
-			static REL::Relocation<func_t> func{ ID::PipboyMenu::CheckHardcoreFastTravel };
-			return func(a_markerID);
-		}
-
 		void RefreshMapMarkers(std::uint32_t a_markerID)
 		{
 			using func_t = decltype(&PipboyMenu::RefreshMapMarkers);

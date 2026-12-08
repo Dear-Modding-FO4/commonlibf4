@@ -3040,6 +3040,11 @@ namespace RE::ID
 		inline constexpr REL::VariantID GetLocalMapCameraExtents{ 1020638, 2224090 };
 	}
 
+	namespace nsPipboyMenu
+	{
+		inline constexpr REL::VariantID CheckHardcoreFastTravel{ 1327120, 2224206 };
+	}
+
 	namespace nsStatsMenuUtils
 	{
 		inline constexpr REL::VariantID GetEffectDisplayInfo{ 294691, 2224586 };
@@ -3145,7 +3150,6 @@ namespace RE::ID
 
 	namespace PipboyMenu
 	{
-		inline constexpr REL::VariantID CheckHardcoreFastTravel{ 1327120, 2224206 };
 		inline constexpr REL::VariantID Ctor{ 712982, 2224179 };
 		inline constexpr REL::VariantID CurrentPage{ 1287022, 2696944, 4804316 };
 		inline constexpr REL::VariantID Dtor{ 405150, 2224180 };

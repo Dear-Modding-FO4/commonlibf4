@@ -2134,6 +2134,7 @@
 #include "RE/N/NonMorphFaceManagement.h"
 #include "RE/N/nsHUDNotifications.h"
 #include "RE/N/nsHUDTypes.h"
+#include "RE/N/nsPipboyMenu.h"
 #include "RE/N/nsStatsMenuUtils.h"
 #include "RE/O/OBJ_ARMA.h"
 #include "RE/O/OBJ_BOOK.h"
