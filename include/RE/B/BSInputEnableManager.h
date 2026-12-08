@@ -86,10 +86,10 @@ namespace RE
 			}
 		}
 
-		[[nodiscard]] bool IsOtherEventEnabled(OtherInputEvents::OTHER_EVENT_FLAG a_otherEventFlags)
+		[[nodiscard]] bool OtherEventEnabled(OtherInputEvents::OTHER_EVENT_FLAG a_otherEventFlags)
 		{
-			using func_t = decltype(&BSInputEnableManager::IsOtherEventEnabled);
-			static REL::Relocation<func_t> func{ ID::BSInputEnableManager::IsOtherEventEnabled };
+			using func_t = decltype(&BSInputEnableManager::OtherEventEnabled);
+			static REL::Relocation<func_t> func{ ID::BSInputEnableManager::OtherEventEnabled };
 			return func(this, a_otherEventFlags);
 		}
 

@@ -74,8 +74,8 @@ namespace RE::ID
 		inline constexpr REL::VariantID IsCrippled{ 1238666, 2230998 };
 		inline constexpr REL::VariantID IsFollowing{ 629579, 2230013 };
 		inline constexpr REL::VariantID IsJumping{ 1041558, 2229640 };
-		inline constexpr REL::VariantID IsOnMount{ 946278, 2231245 };
 		inline constexpr REL::VariantID IsOverEncumbered{ 973774, 2229869 };
+		inline constexpr REL::VariantID IsPassengerOnMount{ 946278, 2231245 };
 		inline constexpr REL::VariantID IsPathValid{ 1522194, 2230279 };
 		inline constexpr REL::VariantID IsPathing{ 989661, 2230276 };
 		inline constexpr REL::VariantID IsPathingComplete{ 817283, 2230274 };
@@ -552,11 +552,11 @@ namespace RE::ID
 
 	namespace BGSLocation
 	{
-		inline constexpr REL::VariantID AddLinkedLocation{ 1303439, 2199661 };
-		inline constexpr REL::VariantID RemoveLinkedLocation{ 1448873, 2199662 };
-		inline constexpr REL::VariantID IsLinkedLocation{ 1248762, 2199663 };
-		inline constexpr REL::VariantID GetAllLinkedLocations{ 357110, 2199664 };
-		inline constexpr REL::VariantID GetAllLinkedLocationPairs{ 63721, 2199665 };
+		inline constexpr REL::VariantID AddLocationLink{ 1303439, 2199661 };
+		inline constexpr REL::VariantID RemoveLocationLink{ 1448873, 2199662 };
+		inline constexpr REL::VariantID AreLocationsLinked{ 1248762, 2199663 };
+		inline constexpr REL::VariantID CollectLinkedLocations{ 357110, 2199664 };
+		inline constexpr REL::VariantID GetLinkedLocations{ 63721, 2199665 };
 	}
 
 	namespace BGSLocationLoadedStoryEvent
@@ -1369,7 +1369,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID AllocateNewLayer{ 537494, 2268244 };
 		inline constexpr REL::VariantID EnableUserEvent{ 1432984, 2268263 };
 		inline constexpr REL::VariantID EnableOtherEvent{ 1419268, 2268265 };
-		inline constexpr REL::VariantID IsOtherEventEnabled{ 1027893, 2268249 };
+		inline constexpr REL::VariantID OtherEventEnabled{ 1027893, 2268249 };
 	}
 
 	namespace BSJobs::JobListLocal
@@ -3139,13 +3139,13 @@ namespace RE::ID
 
 	namespace PipboyMapMenu
 	{
-		inline constexpr REL::VariantID CanFastTravel{ 465406, 2224072 };
+		inline constexpr REL::VariantID CheckFastTravel{ 465406, 2224072 };
 		inline constexpr REL::VariantID UpdateData{ 92696, 2224074 };
 	}
 
 	namespace PipboyMenu
 	{
-		inline constexpr REL::VariantID CheckHardcoreModeFastTravel{ 1327120, 2224206 };
+		inline constexpr REL::VariantID CheckHardcoreFastTravel{ 1327120, 2224206 };
 		inline constexpr REL::VariantID Ctor{ 712982, 2224179 };
 		inline constexpr REL::VariantID CurrentPage{ 1287022, 2696944, 4804316 };
 		inline constexpr REL::VariantID Dtor{ 405150, 2224180 };
@@ -3274,10 +3274,10 @@ namespace RE::ID
 		inline constexpr REL::VariantID Singleton{ 412034, 2690919, 4798212 };
 		inline constexpr REL::VariantID GetPlayerHandle{ 522947, 2698072 };
 		inline constexpr REL::VariantID CanFastTravel{ 82743, 2232916 };
-		inline constexpr REL::VariantID CanVertibirdFastTravelTo{ 151746, 2233227 };
+		inline constexpr REL::VariantID GetCanTravelToDestByFlyingMount{ 151746, 2233227 };
 		inline constexpr REL::VariantID CenterOnCell{ 972168, 2232904 };
 		inline constexpr REL::VariantID GetDifficultyLevel{ 922962, 2233056 };
-		inline constexpr REL::VariantID GetQuestTargets{ 733240, 2232999 };
+		inline constexpr REL::VariantID GetQuestTargetArray{ 733240, 2232999 };
 		inline constexpr REL::VariantID IsGodMode{ 1032309, 2232986 };
 		inline constexpr REL::VariantID IsHolotapePlaying{ 530826, 2233206 };
 		inline constexpr REL::VariantID HideShield{ 380570, 2232892 };
@@ -3287,11 +3287,11 @@ namespace RE::ID
 		inline constexpr REL::VariantID PauseHolotape{ 1567456, 2233208 };
 		inline constexpr REL::VariantID PlayHolotape{ 1581042, 2233207 };
 		inline constexpr REL::VariantID QueueFastTravel{ 556824, 2232918 };
-		inline constexpr REL::VariantID RemoveCustomMapMarker{ 451422, 2233022 };
+		inline constexpr REL::VariantID RemovePlayerMapMarker{ 451422, 2233022 };
 		inline constexpr REL::VariantID RemoveLastUsedPowerArmor{ 1488486, 2233024 };
 		inline constexpr REL::VariantID SelectPerk{ 1397326, 2232926 };
 		inline constexpr REL::VariantID SetAIControlledPackage{ 1431972, 2233087 };
-		inline constexpr REL::VariantID SetCustomMapMarker{ 718111, 2233021 };
+		inline constexpr REL::VariantID SetPlayerMapMarker{ 718111, 2233021 };
 		inline constexpr REL::VariantID SetEscaping{ 25528, 2233142 };
 		inline constexpr REL::VariantID SetVATSCriticalCount{ 327338, 2233219 };
 		inline constexpr REL::VariantID ShowPipboyLight{ 1304102, 2233203 };
@@ -3867,7 +3867,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID FindLandDataInFile{ 898709, 2200370 };
 		inline constexpr REL::VariantID GetbhkWorld{ 1326073, 2200260 };
 		inline constexpr REL::VariantID GetCantWaitHere{ 376940, 2200287 };
-		inline constexpr REL::VariantID GetCantFastTravelHere{ 1426962, 2200288 };
+		inline constexpr REL::VariantID CantTravelFrom{ 1426962, 2200288 };
 		inline constexpr REL::VariantID GetDataX{ 445210, 2200213 };
 		inline constexpr REL::VariantID GetDataY{ 1322816, 2200214 };
 		inline constexpr REL::VariantID GetEncounterZone{ 1414637, 2200242 };
@@ -4034,7 +4034,7 @@ namespace RE::ID
 	{
 		namespace REF_DATA
 		{
-			inline constexpr REL::VariantID GetTargetRefHandle{ 1237673, 2208083 };
+			inline constexpr REL::VariantID GetReference{ 1237673, 2208083 };
 		}
 	}
 
@@ -4162,7 +4162,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID DefaultWater{ 289864, 2691845, 4799138 };
 		inline constexpr REL::VariantID GetSkyCell{ 903020, 2202924 };
 		inline constexpr REL::VariantID AdjustMapMarkerCoord{ 896772, 2202880 };
-		inline constexpr REL::VariantID CantFastTravel{ 699981, 2202862 };
+		inline constexpr REL::VariantID CantTravelFrom{ 699981, 2202862 };
 	}
 
 	namespace UI
@@ -4237,9 +4237,9 @@ namespace RE::ID
 
 		inline constexpr REL::VariantID FindNearestValidWorkshop{ 905705, 2194970 };
 		inline constexpr REL::VariantID FreeBuild{ 1583365, 2194924 };
-		inline constexpr REL::VariantID GetMapMarker{ 1316810, 2194975 };
+		inline constexpr REL::VariantID GetMapMarkerFromWorkshop{ 1316810, 2194975 };
 		inline constexpr REL::VariantID GetSelectedWorkshopMenuNode{ 763948, 2195024 };
-		inline constexpr REL::VariantID GetWorkshopList{ 1151810, 2194992 };
+		inline constexpr REL::VariantID QAllWorkshopsArray{ 1151810, 2194992 };
 		inline constexpr REL::VariantID InitializePlacementReference{ 1577199, 0 };  // Inlined in NG/AE
 		inline constexpr REL::VariantID IsLocationWithinBuildableArea{ 990965, 2194956 };
 		inline constexpr REL::VariantID IsWorkshopItem{ 1386903, 2194912 };

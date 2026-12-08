@@ -165,10 +165,10 @@ namespace RE
 			return func(this);
 		}
 
-		[[nodiscard]] bool GetCantFastTravelHere() const
+		[[nodiscard]] bool CantTravelFrom() const
 		{
-			using func_t = decltype(&TESObjectCELL::GetCantFastTravelHere);
-			static REL::Relocation<func_t> func{ ID::TESObjectCELL::GetCantFastTravelHere };
+			using func_t = decltype(&TESObjectCELL::CantTravelFrom);
+			static REL::Relocation<func_t> func{ ID::TESObjectCELL::CantTravelFrom };
 			return func(this);
 		}
 

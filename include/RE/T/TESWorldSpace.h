@@ -76,10 +76,10 @@ namespace RE
 		};
 		static_assert(sizeof(OFFSET_DATA) == 0x28);
 
-		[[nodiscard]] bool CantFastTravel() const
+		[[nodiscard]] bool CantTravelFrom() const
 		{
-			using func_t = decltype(&TESWorldSpace::CantFastTravel);
-			static REL::Relocation<func_t> func{ ID::TESWorldSpace::CantFastTravel };
+			using func_t = decltype(&TESWorldSpace::CantTravelFrom);
+			static REL::Relocation<func_t> func{ ID::TESWorldSpace::CantTravelFrom };
 			return func(this);
 		}
 

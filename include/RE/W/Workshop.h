@@ -241,10 +241,10 @@ namespace RE
 			return func();
 		}
 
-		[[nodiscard]] inline ObjectRefHandle GetMapMarker(TESObjectREFR* a_workshopRef)
+		[[nodiscard]] inline ObjectRefHandle GetMapMarkerFromWorkshop(TESObjectREFR* a_workshopRef)
 		{
-			using func_t = decltype(&Workshop::GetMapMarker);
-			static REL::Relocation<func_t> func{ ID::Workshop::GetMapMarker };
+			using func_t = decltype(&Workshop::GetMapMarkerFromWorkshop);
+			static REL::Relocation<func_t> func{ ID::Workshop::GetMapMarkerFromWorkshop };
 			return func(a_workshopRef);
 		}
 
@@ -255,10 +255,10 @@ namespace RE
 			return func(a_row, a_column);
 		}
 
-		[[nodiscard]] inline BSTArray<ObjectRefHandle>* GetWorkshopList()
+		[[nodiscard]] inline BSTArray<ObjectRefHandle>* QAllWorkshopsArray()
 		{
-			using func_t = decltype(&Workshop::GetWorkshopList);
-			static REL::Relocation<func_t> func{ ID::Workshop::GetWorkshopList };
+			using func_t = decltype(&Workshop::QAllWorkshopsArray);
+			static REL::Relocation<func_t> func{ ID::Workshop::QAllWorkshopsArray };
 			return func();
 		}
 

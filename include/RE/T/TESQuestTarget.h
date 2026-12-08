@@ -25,11 +25,11 @@ namespace RE
 		class REF_DATA
 		{
 		public:
-			[[nodiscard]] ObjectRefHandle GetTargetRefHandle(bool a_checkContainer = true) const
+			[[nodiscard]] ObjectRefHandle GetReference(bool a_checkContainer = true) const
 			{
 				ObjectRefHandle result;
 				using func_t = ObjectRefHandle* (*)(const REF_DATA*, ObjectRefHandle*, bool);
-				static REL::Relocation<func_t> func{ ID::TESQuestTarget::REF_DATA::GetTargetRefHandle };
+				static REL::Relocation<func_t> func{ ID::TESQuestTarget::REF_DATA::GetReference };
 				func(this, &result, a_checkContainer);
 				return result;
 			}

@@ -184,10 +184,10 @@ namespace RE
 			return func(this, a_markerID, a_failureMessage);
 		}
 
-		[[nodiscard]] bool CanVertibirdFastTravelTo(const ObjectRefHandle& a_marker)
+		[[nodiscard]] bool GetCanTravelToDestByFlyingMount(const ObjectRefHandle& a_marker)
 		{
-			using func_t = decltype(&PlayerCharacter::CanVertibirdFastTravelTo);
-			static REL::Relocation<func_t> func{ ID::PlayerCharacter::CanVertibirdFastTravelTo };
+			using func_t = decltype(&PlayerCharacter::GetCanTravelToDestByFlyingMount);
+			static REL::Relocation<func_t> func{ ID::PlayerCharacter::GetCanTravelToDestByFlyingMount };
 			return func(this, a_marker);
 		}
 
@@ -205,10 +205,10 @@ namespace RE
 			return func(this);
 		}
 
-		[[nodiscard]] bool GetQuestTargets(TESQuest* const& a_quest, QuestTargetArray*& a_out)
+		[[nodiscard]] bool GetQuestTargetArray(TESQuest* const& a_quest, QuestTargetArray*& a_out)
 		{
-			using func_t = decltype(&PlayerCharacter::GetQuestTargets);
-			static REL::Relocation<func_t> func{ ID::PlayerCharacter::GetQuestTargets };
+			using func_t = decltype(&PlayerCharacter::GetQuestTargetArray);
+			static REL::Relocation<func_t> func{ ID::PlayerCharacter::GetQuestTargetArray };
 			return func(this, a_quest, a_out);
 		}
 
@@ -293,17 +293,17 @@ namespace RE
 			return func(this, a_formID, a_rank);
 		}
 
-		void SetCustomMapMarker(const NiPoint3& a_pos, TESForm* a_worldOrCell = nullptr)
+		void SetPlayerMapMarker(const NiPoint3& a_pos, TESForm* a_worldOrCell = nullptr)
 		{
-			using func_t = decltype(&PlayerCharacter::SetCustomMapMarker);
-			static REL::Relocation<func_t> func{ ID::PlayerCharacter::SetCustomMapMarker };
+			using func_t = decltype(&PlayerCharacter::SetPlayerMapMarker);
+			static REL::Relocation<func_t> func{ ID::PlayerCharacter::SetPlayerMapMarker };
 			return func(this, a_pos, a_worldOrCell);
 		}
 
-		void RemoveCustomMapMarker()
+		void RemovePlayerMapMarker()
 		{
-			using func_t = decltype(&PlayerCharacter::RemoveCustomMapMarker);
-			static REL::Relocation<func_t> func{ ID::PlayerCharacter::RemoveCustomMapMarker };
+			using func_t = decltype(&PlayerCharacter::RemovePlayerMapMarker);
+			static REL::Relocation<func_t> func{ ID::PlayerCharacter::RemovePlayerMapMarker };
 			return func(this);
 		}
 

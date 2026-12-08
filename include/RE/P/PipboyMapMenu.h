@@ -20,10 +20,10 @@ namespace RE
 			return func(this);
 		}
 
-		bool CanFastTravel(std::uint32_t a_markerID)
+		bool CheckFastTravel(std::uint32_t a_markerID)
 		{
-			using func_t = decltype(&PipboyMapMenu::CanFastTravel);
-			static REL::Relocation<func_t> func{ ID::PipboyMapMenu::CanFastTravel };
+			using func_t = decltype(&PipboyMapMenu::CheckFastTravel);
+			static REL::Relocation<func_t> func{ ID::PipboyMapMenu::CheckFastTravel };
 			return func(this, a_markerID);
 		}
 

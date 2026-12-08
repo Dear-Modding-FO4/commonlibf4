@@ -39,11 +39,40 @@ namespace RE
 		bool IsChild(const BGSLocation* a_possibleChild) const;
 		bool IsParent(const BGSLocation* a_possibleParent) const;
 
-		void AddLinkedLocation(BGSLocation* a_other, const BGSKeyword* a_keyword);
-		void RemoveLinkedLocation(BGSLocation* a_other, const BGSKeyword* a_keyword);
-		[[nodiscard]] bool IsLinkedLocation(const BGSLocation* a_other, const BGSKeyword* a_keyword) const;
-		void GetAllLinkedLocations(const BGSKeyword* a_keyword, BSScrapArray<BGSLocation*>& a_out) const;
-		static void GetAllLinkedLocationPairs(const BGSKeyword* a_keyword, BSTArray<BSTTuple<std::uint32_t, std::uint32_t>>& a_outPairs);
+		static void AddLocationLink(BGSLocation& a_lhs, BGSLocation& a_rhs, BGSKeyword& a_keyword)
+		{
+			using func_t = decltype(&BGSLocation::AddLocationLink);
+			static REL::Relocation<func_t> func{ ID::BGSLocation::AddLocationLink };
+			func(a_lhs, a_rhs, a_keyword);
+		}
+
+		static void RemoveLocationLink(BGSLocation& a_lhs, BGSLocation& a_rhs, BGSKeyword& a_keyword)
+		{
+			using func_t = decltype(&BGSLocation::RemoveLocationLink);
+			static REL::Relocation<func_t> func{ ID::BGSLocation::RemoveLocationLink };
+			func(a_lhs, a_rhs, a_keyword);
+		}
+
+		[[nodiscard]] static bool AreLocationsLinked(BGSLocation& a_lhs, BGSLocation& a_rhs, BGSKeyword& a_keyword)
+		{
+			using func_t = decltype(&BGSLocation::AreLocationsLinked);
+			static REL::Relocation<func_t> func{ ID::BGSLocation::AreLocationsLinked };
+			return func(a_lhs, a_rhs, a_keyword);
+		}
+
+		static void CollectLinkedLocations(BGSLocation& a_location, BGSKeyword& a_keyword, BSScrapArray<BGSLocation*>& a_out)
+		{
+			using func_t = decltype(&BGSLocation::CollectLinkedLocations);
+			static REL::Relocation<func_t> func{ ID::BGSLocation::CollectLinkedLocations };
+			func(a_location, a_keyword, a_out);
+		}
+
+		static void GetLinkedLocations(BGSKeyword& a_keyword, BSTArray<BSTTuple<std::uint32_t, std::uint32_t>>& a_out)
+		{
+			using func_t = decltype(&BGSLocation::GetLinkedLocations);
+			static REL::Relocation<func_t> func{ ID::BGSLocation::GetLinkedLocations };
+			func(a_keyword, a_out);
+		}
 
 		// members
 		BGSLocation*                                           parentLoc;               // 050
