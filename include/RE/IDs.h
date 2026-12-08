@@ -3259,6 +3259,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID GetPlayerHandle{ 522947, 2698072 };
 		inline constexpr REL::VariantID CanFastTravel{ 82743, 2232916 };
 		inline constexpr REL::VariantID CanVertibirdFastTravelTo{ 151746, 2233227 };
+		inline constexpr REL::VariantID CenterOnCell{ 972168, 2232904 };
 		inline constexpr REL::VariantID GetDifficultyLevel{ 922962, 2233056 };
 		inline constexpr REL::VariantID GetQuestTargets{ 733240, 2232999 };
 		inline constexpr REL::VariantID IsGodMode{ 1032309, 2232986 };

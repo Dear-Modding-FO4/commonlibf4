@@ -191,6 +191,13 @@ namespace RE
 			return func(this, a_marker);
 		}
 
+		bool CenterOnCell(const char* a_cellEditorID, TESObjectCELL* a_cell = nullptr)
+		{
+			using func_t = decltype(&PlayerCharacter::CenterOnCell);
+			static REL::Relocation<func_t> func{ ID::PlayerCharacter::CenterOnCell };
+			return func(this, a_cellEditorID, a_cell);
+		}
+
 		DifficultyLevel GetDifficultyLevel()
 		{
 			using func_t = decltype(&PlayerCharacter::GetDifficultyLevel);
