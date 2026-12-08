@@ -231,6 +231,8 @@ namespace RE
 			[[nodiscard]] bool&     GetScreenSpaceSubsurfaceScatteringEnabled() noexcept { return screenSpaceSubsurfaceScatteringEnabled; }
 			[[nodiscard]] NiColorA& GetCharacterLightParams() noexcept { return characterLightParams; }
 
+			[[nodiscard]] bool& GetForceDisableGodrays() noexcept { return forceDisableGodrays; }
+
 			[[nodiscard]] float GetTimerValue(BSShaderTimerMode a_mode = BSShaderTimerMode::kDefault) const noexcept
 			{
 				const auto index = static_cast<std::size_t>(a_mode);
