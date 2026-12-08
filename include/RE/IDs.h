@@ -4009,6 +4009,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID SetStage{ 952799, 2207743 };
 		inline constexpr REL::VariantID GetAliasedRef{ 847223, 2207810 };
 		inline constexpr REL::VariantID GetActive{ 690102, 2207733 };
+		inline constexpr REL::VariantID SetActive{ 1567562, 2207734 };
 	}
 
 	namespace TESQuestStageEvent
