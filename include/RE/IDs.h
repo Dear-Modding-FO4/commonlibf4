@@ -3175,9 +3175,24 @@ namespace RE::ID
 
 	namespace PipboyPrimitiveValue
 	{
+		namespace int32
+		{
+			inline constexpr REL::VariantID ctor{ 28482, 2225323 };
+		}
+
 		namespace uint32
 		{
 			inline constexpr REL::VariantID ctor{ 201797, 2225324 };
+		}
+
+		namespace float32
+		{
+			inline constexpr REL::VariantID ctor{ 374370, 2225325 };
+		}
+
+		namespace fixedStringCS
+		{
+			inline constexpr REL::VariantID ctor{ 547407, 2225326 };
 		}
 
 		namespace boolean
