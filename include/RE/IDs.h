@@ -4236,7 +4236,9 @@ namespace RE::ID
 
 		inline constexpr REL::VariantID FindNearestValidWorkshop{ 905705, 2194970 };
 		inline constexpr REL::VariantID FreeBuild{ 1583365, 2194924 };
+		inline constexpr REL::VariantID GetMapMarker{ 1316810, 2194975 };
 		inline constexpr REL::VariantID GetSelectedWorkshopMenuNode{ 763948, 2195024 };
+		inline constexpr REL::VariantID GetWorkshopList{ 1151810, 2194992 };
 		inline constexpr REL::VariantID InitializePlacementReference{ 1577199, 0 };  // Inlined in NG/AE
 		inline constexpr REL::VariantID IsLocationWithinBuildableArea{ 990965, 2194956 };
 		inline constexpr REL::VariantID IsWorkshopItem{ 1386903, 2194912 };

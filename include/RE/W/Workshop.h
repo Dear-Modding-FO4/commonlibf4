@@ -241,11 +241,25 @@ namespace RE
 			return func();
 		}
 
+		[[nodiscard]] inline ObjectRefHandle GetMapMarker(TESObjectREFR* a_workshopRef)
+		{
+			using func_t = decltype(&Workshop::GetMapMarker);
+			static REL::Relocation<func_t> func{ ID::Workshop::GetMapMarker };
+			return func(a_workshopRef);
+		}
+
 		[[nodiscard]] inline WorkshopMenuNode* GetSelectedWorkshopMenuNode(std::uint32_t a_row, std::uint32_t& a_column)
 		{
 			using func_t = decltype(&Workshop::GetSelectedWorkshopMenuNode);
 			static REL::Relocation<func_t> func{ ID::Workshop::GetSelectedWorkshopMenuNode };
 			return func(a_row, a_column);
+		}
+
+		[[nodiscard]] inline BSTArray<ObjectRefHandle>* GetWorkshopList()
+		{
+			using func_t = decltype(&Workshop::GetWorkshopList);
+			static REL::Relocation<func_t> func{ ID::Workshop::GetWorkshopList };
+			return func();
 		}
 
 		inline void InitializePlacementReference(const ContextData& a_context, TESBoundObject& a_object)
