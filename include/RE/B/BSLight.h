@@ -140,7 +140,7 @@ namespace RE
 		bool                        portalStrict;               // 173
 		std::byte                   unk174;                     // 174
 		bool                        field175;                   // 175
-		bool                        field176;                   // 176
+		bool                        affectWater;                // 176
 		bool                        field177;                   // 177
 		bool                        specular;                   // 178
 		bool                        attenuationOnly;            // 179
@@ -177,7 +177,7 @@ namespace RE
 	static_assert(offsetof(BSLight, field172) == 0x172);
 	static_assert(offsetof(BSLight, portalStrict) == 0x173);
 	static_assert(offsetof(BSLight, field175) == 0x175);
-	static_assert(offsetof(BSLight, field176) == 0x176);
+	static_assert(offsetof(BSLight, affectWater) == 0x176);
 	static_assert(offsetof(BSLight, field177) == 0x177);
 	static_assert(offsetof(BSLight, specular) == 0x178);
 	static_assert(offsetof(BSLight, attenuationOnly) == 0x179);
