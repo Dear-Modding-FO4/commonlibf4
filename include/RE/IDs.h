@@ -941,6 +941,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID Dtor{ 287580, 2203699 };
 		inline constexpr REL::VariantID CopyTemplateData{ 1570304, 2316354 };
 		inline constexpr REL::VariantID LoadBinary{ 621998, 2316346 };
+		inline constexpr REL::VariantID LoadFromJSONStream{ 656029, 2316348 };
 		inline constexpr REL::VariantID SetupDataLightingShader{ 559354, 2316342 };
 	}
 

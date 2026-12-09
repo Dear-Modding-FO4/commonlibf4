@@ -63,6 +63,14 @@ namespace RE
 			func(this, a_stream, a_shader);
 		}
 
+		// Parses JSON BGSM text up to its last '}'; false on a parse failure.
+		bool LoadFromJSONStream(const char* a_text, BSShaderManager::ShaderEnum a_shader)
+		{
+			using func_t = bool (*)(BSShaderData*, const char*, BSShaderManager::ShaderEnum);
+			static REL::Relocation<func_t> func{ ID::BSShaderData::LoadFromJSONStream };
+			return func(this, a_text, a_shader);
+		}
+
 		void SetupDataLightingShader(BSLightingShaderProperty* a_property)
 		{
 			using func_t = decltype(&BSShaderData::SetupDataLightingShader);
