@@ -2775,6 +2775,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID Run_WindowsMessageLoop{ 847266, 2228915 };
 		inline constexpr REL::VariantID Swap{ 1075087, 2228913 };
 		inline constexpr REL::VariantID OnIdle_UpdatePlayer{ 1318162, 2228929 };
+		inline constexpr REL::VariantID OnIdle_UpdateVegetationCollisions{ 876338, 2228934 };
 		inline constexpr REL::VariantID PerformGameReset{ 124452, 2228945 };
 		inline constexpr REL::VariantID StartUp{ 665510, 2228907 };
 		inline constexpr REL::VariantID GetCanLoad{ 1130242, 2228953 };
