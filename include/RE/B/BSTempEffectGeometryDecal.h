@@ -30,7 +30,7 @@ namespace RE
 		NiPointer<BSTriShape> geometry;       // 48
 		std::uint16_t*        oldIndex;       // 50
 		NiPointer<NiNode>     parent;         // 58
-		NiPointer<NiNode>     decalParent;    // 68
+		NiPointer<NiNode>     decalParent;    // 60
 		NiMatrix3             projection;     // 70
 		NiPoint3              origin;         // A0
 		NiPoint3              vector;         // AC

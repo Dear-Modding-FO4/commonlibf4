@@ -1869,6 +1869,7 @@ namespace RE::ID
 
 	namespace BSTempEffectGeometryDecal
 	{
+		inline constexpr REL::VariantID Ctor{ 907593, 2212074 };
 		inline constexpr REL::VariantID DecalProjection{ 825090, 2212077 };
 	}
 
