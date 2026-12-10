@@ -100,6 +100,13 @@ namespace RE
 			return func();
 		}
 
+		inline void DeferredDecals()
+		{
+			using func_t = decltype(&DrawWorld::DeferredDecals);
+			static REL::Relocation<func_t> func{ ID::DrawWorld::DeferredDecals };
+			return func();
+		}
+
 		inline void DeferredLightsImpl()
 		{
 			using func_t = decltype(&DrawWorld::DeferredLightsImpl);

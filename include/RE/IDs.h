@@ -1099,6 +1099,11 @@ namespace RE::ID
 		inline constexpr REL::VariantID Ctor{ 186253, 2317450 };  // creation-data overload
 	}
 
+	namespace BSDFCompositeShader
+	{
+		inline constexpr REL::VariantID SetupDecalGeometry{ 1107481, 2318629 };
+	}
+
 	namespace BSDFCompositeShaderEnvmapAccumulator
 	{
 		inline constexpr REL::VariantID AssignUsedTexture{ 1396762, 2318986 };
@@ -1513,6 +1518,7 @@ namespace RE::ID
 	{
 		inline constexpr REL::VariantID RegisterLocation{ 918408, 2269481 };
 		inline constexpr REL::VariantID GetOrCreateStream{ 1143155, 2269490 };
+		inline constexpr REL::VariantID PrepareName{ 1053009, 2269474 };
 
 		namespace Archive2
 		{
@@ -1886,6 +1892,12 @@ namespace RE::ID
 		}
 	}
 
+	namespace BSTextureDB
+	{
+		inline constexpr REL::VariantID Request{ 721878, 2274874 };  // path overload
+		inline constexpr REL::VariantID GetTextureFromHandle{ 937036, 2274892 };
+	}
+
 	namespace BSTextureStreamer
 	{
 		namespace Manager
@@ -2124,6 +2136,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID Forward{ 656535, 2318315 };
 		inline constexpr REL::VariantID ForwardAlphaImpl{ 338205, 0 };  // Inlined in NG/AE Forward
 		inline constexpr REL::VariantID DeferredPrePass{ 56596, 2318301 };
+		inline constexpr REL::VariantID DeferredDecals{ 631771, 2318311 };
 		inline constexpr REL::VariantID DeferredLightsImpl{ 1108521, 2318312 };
 		inline constexpr REL::VariantID DeferredComposite{ 728427, 2318313 };
 		inline constexpr REL::VariantID ImagespaceSAO{ 39691, 2318306 };
