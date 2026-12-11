@@ -231,6 +231,16 @@ namespace RE
 			kWrap_S_Wrap_T = 0x3,
 		};
 
+		using RasterStateTable = REX::W32::ID3D11RasterizerState* [2][3][9][2];
+		static_assert(sizeof(RasterStateTable) == 0x360);
+
+		// Indexed by fill, cull, depth bias (0..8), then scissor mode.
+		[[nodiscard]] inline RasterStateTable& GetRasterStateTable()
+		{
+			static REL::Relocation<RasterStateTable*> table{ ID::BSGraphics::RasterStateTable };
+			return *table;
+		}
+
 		using SamplerStateTable = REX::W32::ID3D11SamplerState* [4][5][16];
 		static_assert(sizeof(SamplerStateTable) == 0xA00);
 

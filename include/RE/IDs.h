@@ -166,6 +166,7 @@ namespace RE::ID
 	{
 		inline constexpr REL::VariantID GetBarterValue{ 984344, 2208969 };
 		inline constexpr REL::VariantID ComputePickpocketSuccess{ 915759, 2208977 };
+		inline constexpr REL::VariantID GetInDetectionExterior{ 856104, 2208961 };
 	}
 
 	namespace AIProcess
@@ -181,6 +182,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID ProcessGreet{ 1174935, 2231808 };
 		inline constexpr REL::VariantID RequestLoadAnimationsForWeaponChange{ 666002, 2231758 };
 		inline constexpr REL::VariantID SetActorsDetectionEvent{ 1376336, 2231738 };
+		inline constexpr REL::VariantID CalculateLightValue{ 1060452, 2232431 };
 		inline constexpr REL::VariantID SetCurrentAmmo{ 795983, 2232302 };
 		inline constexpr REL::VariantID SetCommandType{ 1555789, 2231826 };
 		inline constexpr REL::VariantID SetEquippedItem{ 1200276, 2231627 };
@@ -1248,6 +1250,7 @@ namespace RE::ID
 	{
 		inline constexpr REL::VariantID CreateRasterStateObjects{ 286739, 2277495 };
 		inline constexpr REL::VariantID CreateTextureArrayHelper{ 864559, 2277031 };
+		inline constexpr REL::VariantID RasterStateTable{ 1297949, 2704453 };
 		inline constexpr REL::VariantID SamplerStateTable{ 44312, 2704455 };
 		inline constexpr REL::VariantID UnregisterD3DTexture{ 602032, 2277288 };
 
