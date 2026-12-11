@@ -114,7 +114,11 @@ namespace RE
 		bool                                            suppressLightListUpdate;  // 225
 		std::byte                                       unk226[0x12];             // 226
 		BSPortalGraph*                                  portalGraph;              // 238
-		std::byte                                       unk240[0xF0];             // 240
+		std::byte                                       unk240[0xB8];             // 240
+		// Precipitation::Update writes both; shaders read them from b12 c30.xy.
+		float     wetness;         // 2F8
+		float     rainTransition;  // 2FC
+		std::byte unk300[0x30];    // 300
 	};
 	static_assert(sizeof(ShadowSceneNode) == 0x330);
 	static_assert(offsetof(ShadowSceneNode, nonShadowLights) == 0x158);
@@ -132,4 +136,6 @@ namespace RE
 	static_assert(offsetof(ShadowSceneNode, sceneIndex) == 0x224);
 	static_assert(offsetof(ShadowSceneNode, suppressLightListUpdate) == 0x225);
 	static_assert(offsetof(ShadowSceneNode, portalGraph) == 0x238);
+	static_assert(offsetof(ShadowSceneNode, wetness) == 0x2F8);
+	static_assert(offsetof(ShadowSceneNode, rainTransition) == 0x2FC);
 }

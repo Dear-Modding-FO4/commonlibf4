@@ -17,6 +17,28 @@ namespace RE
 		static constexpr auto FORM_ID{ ENUM_FORM_ID::kSPGD };
 		static constexpr auto TYPE_ID{ BSScript::kShaderParticleGeometry };
 
+		enum class ParticleType : std::uint32_t
+		{
+			kRain = 0,
+			kSnow = 1
+		};
+
+		enum DataID : std::size_t
+		{
+			kGravityVelocity = 0,
+			kRotationVelocity = 1,
+			kParticleSizeX = 2,
+			kParticleSizeY = 3,
+			kCenterOffsetMin = 4,
+			kCenterOffsetMax = 5,
+			kInitialRotationRange = 6,
+			kNumSubtexturesX = 7,
+			kNumSubtexturesY = 8,
+			kType = 9,
+			kBoxSize = 10,
+			kParticleDensity = 11
+		};
+
 		// members
 		BSTArray<SETTING_VALUE> data;             // 20
 		TESTexture              particleTexture;  // 38
