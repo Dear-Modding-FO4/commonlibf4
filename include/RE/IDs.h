@@ -1402,12 +1402,27 @@ namespace RE::ID
 		inline constexpr REL::VariantID ShaderAccumulator{ 1301235, 2712963 };
 	}
 
+	namespace BSPrecomputedVisibility
+	{
+		inline constexpr REL::VariantID TestDynamicObject{ 548073, 2317412 };
+		inline constexpr REL::VariantID TestDynamicShadowCaster{ 904058, 2317414 };
+		// OG calls these per FlattenedGeometryData entry; NG/AE loop over the node's geomArray.
+		inline constexpr REL::VariantID TestFadeNodeGeometry{ 1379163, 2317408 };
+		inline constexpr REL::VariantID TestFadeNodeShadowCasterGeometry{ 287701, 2317410 };
+		inline constexpr REL::VariantID TestShadowCasterAABB{ 904323, 2319607 };
+	}
+
 	namespace BSPrecomputedVisibility::MultiCellVisibilityData
 	{
 		inline constexpr REL::VariantID Singleton{ 787073, 2689095, 4796381 };
 		inline constexpr REL::VariantID IsCellVisibilityActive{ 708710, 2317378 };
 		inline constexpr REL::VariantID RegisterDynamicObject{ 272586, 2317373 };
 		inline constexpr REL::VariantID UnregisterDynamicObject{ 697930, 2317374 };
+	}
+
+	namespace Umbra::OcclusionBuffer
+	{
+		inline constexpr REL::VariantID TestAABBVisibility{ 29920, 2319633 };
 	}
 
 	namespace BSPreCulledObjects
