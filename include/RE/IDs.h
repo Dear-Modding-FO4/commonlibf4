@@ -1140,7 +1140,10 @@ namespace RE::ID
 	namespace BSDynamicTriShape
 	{
 		inline constexpr REL::VariantID LockDynamicData{ 899442, 2270749 };
+		inline constexpr REL::VariantID LockDynamicDataForRead{ 633609, 2270750 };
 		inline constexpr REL::VariantID UnlockDynamicData{ 367321, 2270751 };
+		inline constexpr REL::VariantID UpdateDynamicPositions{ 446600, 2270753 };
+		inline constexpr REL::VariantID UpdateDynamicPositionsEyeData{ 1576815, 2270754 };
 	}
 
 	namespace BSEffectShader

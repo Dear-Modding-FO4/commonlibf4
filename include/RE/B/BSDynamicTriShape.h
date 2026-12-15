@@ -25,6 +25,13 @@ namespace RE
 			return func(this);
 		}
 
+		const void* LockDynamicDataForRead()
+		{
+			using func_t = decltype(&BSDynamicTriShape::LockDynamicDataForRead);
+			static REL::Relocation<func_t> func{ ID::BSDynamicTriShape::LockDynamicDataForRead };
+			return func(this);
+		}
+
 		void UnlockDynamicData()
 		{
 			using func_t = decltype(&BSDynamicTriShape::UnlockDynamicData);
