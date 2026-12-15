@@ -920,6 +920,12 @@ namespace RE::ID
 		inline constexpr REL::VariantID Dtor{ 750151, 2317656 };
 		inline constexpr REL::VariantID CopyMembers{ 736452, 2317657 };
 		inline constexpr REL::VariantID ReceiveValuesFromRootMaterial{ 1531257, 2317660 };
+		inline constexpr REL::VariantID LoadTextureSet{ 1330664, 2317661 };
+	}
+
+	namespace BSEffectShaderMaterial
+	{
+		inline constexpr REL::VariantID LoadTextures{ 1047095, 2318776 };
 	}
 
 	namespace BSMaterialDB
