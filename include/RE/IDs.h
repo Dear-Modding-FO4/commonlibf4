@@ -1013,12 +1013,15 @@ namespace RE::ID
 
 	namespace BipedAnim
 	{
+		inline constexpr REL::VariantID ApplySkinnedObjects{ 224320, 2194381 };
+		inline constexpr REL::VariantID AttachToParent{ 1370428, 2194378 };
 		inline constexpr REL::VariantID GetBipedObject{ 1022008, 2194379 };
 		inline constexpr REL::VariantID GetBipedObjectEquipIndex{ 51303, 2194380 };
 		inline constexpr REL::VariantID GetBodyObject{ 606377, 2194365 };
 		inline constexpr REL::VariantID GetShieldObject{ 965451, 2194364 };
 		inline constexpr REL::VariantID HideHeadExtraGeometry{ 445574, 2194386 };
 		inline constexpr REL::VariantID AttachSkinnedObject{ 1575810, 2194388 };
+		inline constexpr REL::VariantID RemovePart{ 575576, 2194342 };
 		inline constexpr REL::VariantID SetObjectGraphVariableInt{ 831035, 2194367 };
 	}
 
@@ -1214,6 +1217,8 @@ namespace RE::ID
 
 	namespace BSFlattenedBoneTree
 	{
+		inline constexpr REL::VariantID Find{ 1435518, 2270080 };
+		inline constexpr REL::VariantID GetOrCreateBoneNode{ 865291, 2270071 };
 		inline constexpr REL::VariantID UpdateBoneArray{ 1421730, 2270082 };
 	}
 
@@ -2266,6 +2271,11 @@ namespace RE::ID
 	namespace FirstPersonState
 	{
 		inline constexpr REL::VariantID CalculatePitchOffsetChaseValue{ 1262531, 2248276 };
+	}
+
+	namespace FirstThirdPersonSwitch
+	{
+		inline constexpr REL::VariantID QEventSource{ 930195, 2233725 };
 	}
 
 	namespace FlatScreenModel
@@ -3885,6 +3895,8 @@ namespace RE::ID
 	namespace TESNPC
 	{
 		inline constexpr REL::VariantID AlternateHeadPartListMap{ 1306546, 2662368 };
+		inline constexpr REL::VariantID GetAlternateHeadPartList{ 437572, 2207501 };
+		inline constexpr REL::VariantID GetAlternateHeadPartListSize{ 517331, 2207502 };
 		inline constexpr REL::VariantID GetSex{ 1257181, 2207107 };
 		inline constexpr REL::VariantID GetFacialBoneMorphIntensity{ 272217, 2207416 };
 		inline constexpr REL::VariantID SetHairColor{ 1201742, 2207426 };
@@ -3974,6 +3986,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID ApplyEffectShader{ 652173, 2205201 };
 		inline constexpr REL::VariantID Enable{ 1396707, 2201150 };
 		inline constexpr REL::VariantID FindReferenceFor3D{ 766937, 2201082 };
+		inline constexpr REL::VariantID FixDisplayedHeadParts{ 789414, 2200988 };
 		inline constexpr REL::VariantID GetCurrentLocation{ 1135470, 2201163 };
 		inline constexpr REL::VariantID GetEncounterZone{ 1413642, 2202627 };
 		inline constexpr REL::VariantID GetWorldSpace{ 576133, 2201167 };

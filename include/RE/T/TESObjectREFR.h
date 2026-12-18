@@ -319,6 +319,13 @@ namespace RE
 			}
 		}
 
+		void FixDisplayedHeadParts(BSFaceGenNiNode* a_faceNode, bool a_ignoreDismemberment, bool a_enableAllSegments)
+		{
+			using func_t = decltype(&TESObjectREFR::FixDisplayedHeadParts);
+			static REL::Relocation<func_t> func{ ID::TESObjectREFR::FixDisplayedHeadParts };
+			func(this, a_faceNode, a_ignoreDismemberment, a_enableAllSegments);
+		}
+
 		[[nodiscard]] BGSLocation* GetCurrentLocation() const
 		{
 			using func_t = decltype(&TESObjectREFR::GetCurrentLocation);
