@@ -890,6 +890,7 @@
 #include "RE/F/FavoritesManager.h"
 #include "RE/F/FindTriangleForLocationFilter.h"
 #include "RE/F/FindTriangleForLocationTraversableFilter.h"
+#include "RE/F/FirstThirdPersonSwitch.h"
 #include "RE/F/FlameProjectile.h"
 #include "RE/F/FlatScreenModel.h"
 #include "RE/F/FleePackage.h"
