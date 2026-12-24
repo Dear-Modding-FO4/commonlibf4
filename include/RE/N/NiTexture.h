@@ -7,6 +7,8 @@
 
 namespace RE
 {
+	class BSResourceNiBinaryStream;
+	
 	namespace BSGraphics
 	{
 		class Texture;
@@ -24,6 +26,27 @@ namespace RE
 		static constexpr auto RTTI{ RTTI::NiTexture };
 		static constexpr auto VTABLE{ VTABLE::NiTexture };
 		static constexpr auto Ni_RTTI{ Ni_RTTI::NiTexture };
+
+		static NiTexture* Create(BSFixedString& a_path, bool a_srgb, bool a_allowDegrade)
+		{
+			using func_t = NiTexture* (*)(BSFixedString&, bool, bool);
+			static REL::Relocation<func_t> func{ ID::NiTexture::CreateFromPath };
+			return func(a_path, a_srgb, a_allowDegrade);
+		}
+
+		static NiTexture* Create(BSResourceNiBinaryStream* a_stream, const char* a_path, bool a_ddx, bool a_srgb, bool a_allowDegrade)
+		{
+			using func_t = NiTexture* (*)(BSResourceNiBinaryStream*, const char*, bool, bool, bool);
+			static REL::Relocation<func_t> func{ ID::NiTexture::CreateFromBinaryStream };
+			return func(a_stream, a_path, a_ddx, a_srgb, a_allowDegrade);
+		}
+
+		static NiTexture* Create(BSTSmartPointer<BSResource::Stream>& a_stream, const char* a_path, bool a_ddx, bool a_srgb, bool a_allowDegrade)
+		{
+			using func_t = NiTexture* (*)(BSTSmartPointer<BSResource::Stream>&, const char*, bool, bool, bool);
+			static REL::Relocation<func_t> func{ ID::NiTexture::CreateFromStream };
+			return func(a_stream, a_path, a_ddx, a_srgb, a_allowDegrade);
+		}
 
 		// add
 		virtual BSTextureArray::Texture* IsBSTextureArray() { return nullptr; }  // 28
