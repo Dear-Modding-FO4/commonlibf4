@@ -1747,6 +1747,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID CurrentAccumulator{ 809145, 2712471 };
 		inline constexpr REL::VariantID CurrentCamera{ 543218, 2712461 };
 		inline constexpr REL::VariantID ShaderTimerCallback{ 1247963, 2712455 };
+		inline constexpr REL::VariantID ReceiverSecondSampleMultiplier{ 1251828, 2678302, 4784970 };
 		namespace State
 		{
 			inline constexpr REL::VariantID Singleton{ 1327069, 2712479 };
@@ -2193,6 +2194,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID FrozenFrameCached{ 92080, 2698041 };
 		inline constexpr REL::VariantID FirstPersonCamera{ 380177, 2712915 };
 		inline constexpr REL::VariantID WorldAccum{ 1211381, 2712931 };
+		inline constexpr REL::VariantID FocusAdmittedCount{ 174862, 2712863 };
 	}
 
 	namespace DynamicNavmesh
@@ -4462,6 +4464,11 @@ namespace RE::ID
 	namespace ImageSpaceEffectRefraction
 	{
 		inline constexpr REL::VariantID NormalsDrawn{ 1417877, 2713324 };
+	}
+
+	namespace DetectionManager
+	{
+		inline constexpr REL::VariantID Singleton{ 473438, 2699206 };
 	}
 }
 
