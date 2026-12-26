@@ -1377,6 +1377,8 @@ namespace RE::ID
 	namespace BSImagespaceShaderLensFlare
 	{
 		inline constexpr REL::VariantID RenderLensFlare{ 676108, 2317547 };
+		inline constexpr REL::VariantID SolarRenderData{ 775651, 2712675 };
+		inline constexpr REL::VariantID SpriteGeometry{ 1167540, 2712682 };
 	}
 
 	namespace BSInputDeviceManager
@@ -1769,6 +1771,7 @@ namespace RE::ID
 	namespace BSShaderRenderTargets
 	{
 		inline constexpr REL::VariantID Create{ 1118299, 2318909 };
+		inline constexpr REL::VariantID SAOZMipCount{ 384100, 2713204 };
 	}
 
 	namespace BSShaderResourceManager
@@ -2195,6 +2198,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID FirstPersonCamera{ 380177, 2712915 };
 		inline constexpr REL::VariantID WorldAccum{ 1211381, 2712931 };
 		inline constexpr REL::VariantID FocusAdmittedCount{ 174862, 2712863 };
+		inline constexpr REL::VariantID RefractionTargetInitialized{ 1192956, 2713323 };
 	}
 
 	namespace DynamicNavmesh
@@ -2588,16 +2592,24 @@ namespace RE::ID
 	namespace ImageSpaceEffectFullScreenBlur
 	{
 		inline constexpr REL::VariantID Disable{ 372489, 2713225 };
+		inline constexpr REL::VariantID CameraGate{ 1373642, 2712470 };
 	}
 
 	namespace ImageSpaceEffectGetHit
 	{
 		inline constexpr REL::VariantID Disable{ 1523708, 2713237 };
+		inline constexpr REL::VariantID BlurScale{ 842107, 2713233 };
+		inline constexpr REL::VariantID BlurAmount{ 379891, 2713236 };
 	}
 
 	namespace ImageSpaceEffectHDR
 	{
 		inline constexpr REL::VariantID UsePipboyScreenMask{ 405286, 2678029, 4784697 };
+		inline constexpr REL::VariantID Render{ 1108214, 2318515 };
+		inline constexpr REL::VariantID AdaptedLightTexture{ 601581, 2678030, 4784698 };
+		inline constexpr REL::VariantID ForceClearAdaptedLight{ 784964, 2712990 };
+		inline constexpr REL::VariantID ResetAdaptedLight{ 1009771, 2712991 };
+		inline constexpr REL::VariantID LuminanceParity{ 1460485, 2712992 };
 	}
 
 	namespace ImageSpaceEffectPipboyScreen
@@ -2613,6 +2625,9 @@ namespace RE::ID
 	namespace ImageSpaceEffectTemporalAA
 	{
 		inline constexpr REL::VariantID MaskS{ 775377, 2713052 };
+		inline constexpr REL::VariantID ResetHistory{ 74875, 2678077, 4784745 };
+		inline constexpr REL::VariantID FilterK{ 975433, 2678078, 4784746 };
+		inline constexpr REL::VariantID BlendCoefficients{ 293982, 2678079, 4784747 };
 	}
 
 	namespace ImageSpaceEffectVatsTarget
@@ -2627,6 +2642,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID InitEffects{ 889489, 2316625 };
 		inline constexpr REL::VariantID RenderEffect{ 1309722, 2316595 };
 		inline constexpr REL::VariantID Copy{ 1386071, 2316602 };
+		inline constexpr REL::VariantID RenderEffectTexture{ 788799, 2316599 };
 	}
 
 	namespace ImageSpaceModifierInstance
@@ -3620,6 +3636,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID UpdateColors{ 1037177, 2208849 };
 		inline constexpr REL::VariantID SetColor{ 1447162, 2208855 };
 		inline constexpr REL::VariantID GetGodraysSettings{ 1156439, 2208841 };
+		inline constexpr REL::VariantID SunGlareColor{ 934365, 2712687 };
 	}
 
 	namespace SplineUtils
@@ -4469,6 +4486,14 @@ namespace RE::ID
 	namespace DetectionManager
 	{
 		inline constexpr REL::VariantID Singleton{ 473438, 2699206 };
+	}
+
+	namespace SAO
+	{
+		inline constexpr REL::VariantID Intensity{ 1237321, 2713050 };
+		inline constexpr REL::VariantID Bias{ 555945, 2713051 };
+		inline constexpr REL::VariantID Radius{ 336388, 2713049 };
+		inline constexpr REL::VariantID HalfResolution{ 1073003, 2678041, 4784709 };
 	}
 }
 
