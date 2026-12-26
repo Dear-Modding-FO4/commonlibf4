@@ -76,7 +76,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID IsJumping{ 1041558, 2229640 };
 		inline constexpr REL::VariantID IsOverEncumbered{ 973774, 2229869 };
 		inline constexpr REL::VariantID IsPassengerOnMount{ 946278, 2231245 };
-		inline constexpr REL::VariantID IsPathValid{ 1522194, 2230279 };
+		inline constexpr REL::VariantID IsPathValid{ 1522194, 2230273 };
 		inline constexpr REL::VariantID IsPathing{ 989661, 2230276 };
 		inline constexpr REL::VariantID IsPathingComplete{ 817283, 2230274 };
 		inline constexpr REL::VariantID IsQuadruped{ 1552322, 2229614 };
@@ -580,7 +580,7 @@ namespace RE::ID
 			{
 				inline constexpr REL::VariantID FindModsForLooseMod{ 410363, 2197524 };
 				inline constexpr REL::VariantID GetLooseMod{ 1359613, 2197514 };
-				inline constexpr REL::VariantID SetLooseMod{ 123132, 2197558 };
+				inline constexpr REL::VariantID SetLooseMod{ 123132, 2197515 };
 			}
 
 			inline constexpr REL::VariantID GetAllLooseMods{ 1108112, 2661611 };
@@ -731,7 +731,7 @@ namespace RE::ID
 	namespace BGSSaveLoadFileEntry
 	{
 		inline constexpr REL::VariantID DeleteGame{ 91575, 2227855 };
-		inline constexpr REL::VariantID LoadData{ 741580, 2227871 };
+		inline constexpr REL::VariantID LoadData{ 1100644, 2227871 };
 	}
 
 	namespace BGSSaveGameBuffer
@@ -783,7 +783,7 @@ namespace RE::ID
 
 	namespace BGSSceneActionNPCResponseDialogue
 	{
-		inline constexpr REL::VariantID GetCurrentTopicInfo{ 1369299, 2196825 };
+		inline constexpr REL::VariantID GetCurrentTopicInfo{ 1369299, 2196806 };
 		inline constexpr REL::VariantID UpdateAction1{ 1439851, 2196817 };
 		inline constexpr REL::VariantID UpdateAction2{ 574707, 2196800 };
 	}
@@ -899,7 +899,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID GetTransform{ 1508189, 2277944 };
 		inline constexpr REL::VariantID SetMotionType{ 200912, 2277913 };
 		inline constexpr REL::VariantID SetTransform{ 178085, 2277945 };
-		inline constexpr REL::VariantID Getbhk{ 730034, 2277919 };
+		inline constexpr REL::VariantID Getbhk{ 730034, 2277920 };
 	}
 
 	namespace BSEffectShaderProperty
@@ -1522,7 +1522,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID DoClone{ 855081, 2269279 };
 		inline constexpr REL::VariantID DoRead{ 1359347, 2269281 };
 		inline constexpr REL::VariantID DoSeek{ 1000164, 2269282 };
-		inline constexpr REL::VariantID DoPrefetchAll{ 1518821, 2269390 };
+		inline constexpr REL::VariantID DoPrefetchAll{ 1518821, 2269284 };
 		inline constexpr REL::VariantID DoCreateAsync{ 893405, 2269287 };
 	}
 
@@ -1983,7 +1983,7 @@ namespace RE::ID
 
 	namespace BSUtilities
 	{
-		inline constexpr REL::VariantID ConvertFloatToHalf{ 10414, 2212098 };
+		inline constexpr REL::VariantID ConvertFloatToHalf{ 1085643, 2212098 };
 		inline constexpr REL::VariantID ConvertHalfToFloat{ 1502141, 2195843 };
 		inline constexpr REL::VariantID GetObjectByName{ 843650, 2274841 };
 		inline constexpr REL::VariantID GetFlattenedBoneTree{ 1539401, 2274858 };
@@ -2093,7 +2093,7 @@ namespace RE::ID
 	{
 		inline constexpr REL::VariantID Singleton{ 689441, 2690148, 4797437 };
 		inline constexpr REL::VariantID AddString{ 764, 2248593 };
-		inline constexpr REL::VariantID Print{ 799546, 2248591 };
+		inline constexpr REL::VariantID Print{ 799546, 2248592 };
 	}
 
 	namespace ContainerMenu
@@ -2610,7 +2610,7 @@ namespace RE::ID
 
 	namespace ImageSpaceModifierInstance
 	{
-		inline constexpr REL::VariantID Stop{ 1298537, 2199897 };
+		inline constexpr REL::VariantID Stop{ 1471580, 2199897 };
 	}
 
 	namespace ImageSpaceModifierInstanceDOF
@@ -3156,7 +3156,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID Singleton{ 553234, 2691945, 4799238 };
 		inline constexpr REL::VariantID AddMenuToPipboy{ 394568, 2225453 };
 		inline constexpr REL::VariantID ClosedownPipboy{ 731410, 2225480 };
-		inline constexpr REL::VariantID EnablePipboyShader{ 662519, 2225484 };
+		inline constexpr REL::VariantID EnablePipboyShader{ 157921, 2225484 };
 		inline constexpr REL::VariantID InitPipboy{ 1477369, 2225479 };
 		inline constexpr REL::VariantID LowerPipboy{ 1444875, 2225454 };
 		inline constexpr REL::VariantID OnPipboyCloseAnim{ 1231000, 2225457 };
@@ -4059,7 +4059,7 @@ namespace RE::ID
 	namespace TESQuest
 	{
 		inline constexpr REL::VariantID SetStage{ 952799, 2207743 };
-		inline constexpr REL::VariantID GetAliasedRef{ 847223, 2207810 };
+		inline constexpr REL::VariantID GetAliasedRef{ 688914, 2207810 };
 		inline constexpr REL::VariantID GetActive{ 690102, 2207733 };
 		inline constexpr REL::VariantID SetActive{ 1567562, 2207734 };
 	}
@@ -4301,12 +4301,12 @@ namespace RE::ID
 		inline constexpr REL::VariantID ScrapReference{ 636327, 2195125 };
 		inline constexpr REL::VariantID SetSelectedEditItem{ 2562, 2195119 };
 		inline constexpr REL::VariantID StartWorkshop{ 171771, 2195134 };
-		inline constexpr REL::VariantID ToggleEditMode{ 1243386, 2195130 };
+		inline constexpr REL::VariantID ToggleEditMode{ 1243386, 2195138 };
 		inline constexpr REL::VariantID UnregisterForItemDestroyed{ 1101379, 2194931 };
 		inline constexpr REL::VariantID UnregisterForItemMoved{ 569432, 2194933 };
 		inline constexpr REL::VariantID UnregisterForItemPlaced{ 583255, 2194927 };
 		inline constexpr REL::VariantID UnregisterForWorkshopModeEvent{ 9236, 2194947 };
-		inline constexpr REL::VariantID UpdateActiveEdit{ 69261, 2195210 };
+		inline constexpr REL::VariantID UpdateActiveEdit{ 69261, 2195152 };
 		inline constexpr REL::VariantID WorkshopCanShowRecipe{ 239190, 2194978 };  // old ID wrong: 2195115
 		inline constexpr REL::VariantID CurrentPlacementItemData{ 1279207, 2689973, 4797261 };
 		inline constexpr REL::VariantID CurrentRow{ 833923, 2689868, 4797160 };
