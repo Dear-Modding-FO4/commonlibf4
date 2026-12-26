@@ -877,6 +877,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID ObjectsNode{ 26566, 2693296, 4800588 };
 		inline constexpr REL::VariantID TreesNode{ 732104, 2693292, 4800584 };
 		inline constexpr REL::VariantID LoadScreen{ 1228879, 2693286, 4800578 };
+		inline constexpr REL::VariantID ActiveManager{ 997505, 2693289, 4800581 };
 	}
 
 	namespace BGSTerrainNode
@@ -1264,6 +1265,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID RasterStateTable{ 1297949, 2704453 };
 		inline constexpr REL::VariantID SamplerStateTable{ 44312, 2704455 };
 		inline constexpr REL::VariantID UnregisterD3DTexture{ 602032, 2277288 };
+		inline constexpr REL::VariantID D3DDevice{ 1454788, 2704430 };
 
 		namespace Renderer
 		{
@@ -1307,6 +1309,11 @@ namespace RE::ID
 			inline constexpr REL::VariantID CreatePixelShaderFromBuffer{ 798751, 2276950 };
 			inline constexpr REL::VariantID CreateTextureArrayEmpty{ 1056734, 2276934 };  // (Texture*, uint)
 			inline constexpr REL::VariantID AddTextureToArray{ 1122439, 2276938 };
+			inline constexpr REL::VariantID CreateDepthStencilTarget{ 1355019, 2276997 };
+			inline constexpr REL::VariantID CreateCubeMapRenderTarget{ 1313877, 2276998 };
+			inline constexpr REL::VariantID CreateVertexShaderFromStream{ 348901, 2276943 };
+			inline constexpr REL::VariantID CreatePixelShaderFromStream{ 957517, 2276951 };
+			inline constexpr REL::VariantID CreateComputeShaderFromStream{ 664229, 2276955 };
 		}
 
 		namespace RenderTargetManager
@@ -2879,6 +2886,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID PipboyConstraintTLY_PowerArmor{ 406096 };
 		inline constexpr REL::VariantID PipboyConstraintWidth_PowerArmor{ 1064265 };
 		inline constexpr REL::VariantID PipboyConstraintHeight_PowerArmor{ 140195 };
+		inline constexpr REL::VariantID SetCursorPos{ 865628, 2287488 };
 	}
 
 	namespace MenuTopicManager
@@ -4414,6 +4422,11 @@ namespace RE::ID
 	{
 		inline constexpr REL::VariantID NumJobThreads{ 9314, 2787929 };
 		inline constexpr REL::VariantID ThreadEntryCallback{ 1569040, 2703339 };
+	}
+
+	namespace MemoryLevelManager
+	{
+		inline constexpr REL::VariantID Singleton{ 1519339, 2689022, 4796308 };
 	}
 }
 
