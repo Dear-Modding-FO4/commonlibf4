@@ -878,6 +878,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID TreesNode{ 732104, 2693292, 4800584 };
 		inline constexpr REL::VariantID LoadScreen{ 1228879, 2693286, 4800578 };
 		inline constexpr REL::VariantID ActiveManager{ 997505, 2693289, 4800581 };
+		inline constexpr REL::VariantID WaterLODNode{ 951149, 2693293, 4800585 };
 	}
 
 	namespace BGSTerrainNode
@@ -943,6 +944,7 @@ namespace RE::ID
 	namespace BSMaterialManager
 	{
 		inline constexpr REL::VariantID RegisterMaterial{ 571316, 2318458 };
+		inline constexpr REL::VariantID Singleton{ 729144, 2691847, 4799140 };
 	}
 
 	namespace BSShaderData
@@ -1350,6 +1352,7 @@ namespace RE::ID
 			inline constexpr REL::VariantID UnpackVertexData{ 990748, 2277129 };
 			inline constexpr REL::VariantID CalculateBoneMatrices{ 795227, 2277105 };
 			inline constexpr REL::VariantID ApplySkinningToGeometry{ 44611, 2277131 };
+			inline constexpr REL::VariantID CreateTriShape{ 217367, 2277108 };
 		}
 
 		inline constexpr REL::VariantID GetRendererData{ 1235449, 2704429 };
@@ -2784,6 +2787,7 @@ namespace RE::ID
 	namespace LocalMapRenderer
 	{
 		inline constexpr REL::VariantID Render{ 213532, 2194685 };
+		inline constexpr REL::VariantID FogOfWarEnabled{ 819616, 2661507 };
 	}
 
 	namespace LockpickingMenu
@@ -2957,6 +2961,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID OpenBink{ 1435418, 2300583 };
 		inline constexpr REL::VariantID LoadBink{ 1235476, 2300584 };
 		inline constexpr REL::VariantID Update{ 783050, 2300585 };
+		inline constexpr REL::VariantID Stop{ 221791, 2300548 };
 	}
 
 	namespace MoviePlayer
@@ -3018,6 +3023,7 @@ namespace RE::ID
 	namespace NiBillboardNode
 	{
 		inline constexpr REL::VariantID CreateObject{ 616101, 2270556, 2270556 };
+		inline constexpr REL::VariantID RotateToCamera{ 933914, 2270559 };
 	}
 
 	namespace NiParticleSystem
@@ -4236,6 +4242,8 @@ namespace RE::ID
 		inline constexpr REL::VariantID Enable{ 120736, 2213949, 2213949 };
 		inline constexpr REL::VariantID UpdateWaterSystem{ 1496807, 2213929 };
 		inline constexpr REL::VariantID UpdateWaterDisplacementGeometry{ 281128, 2213930 };
+		inline constexpr REL::VariantID WaterRenderPassesEnabled{ 1175451, 2677940, 4784608 };
+		inline constexpr REL::VariantID DisplacementMeshOrigin{ 948976, 2693372, 4800664 };
 	}
 
 	namespace TESWaterDisplacement
@@ -4494,6 +4502,46 @@ namespace RE::ID
 		inline constexpr REL::VariantID Bias{ 555945, 2713051 };
 		inline constexpr REL::VariantID Radius{ 336388, 2713049 };
 		inline constexpr REL::VariantID HalfResolution{ 1073003, 2678041, 4784709 };
+	}
+
+	namespace BSWaterShader
+	{
+		inline constexpr REL::VariantID ColorMultiplier{ 15174, 2712794 };
+		inline constexpr REL::VariantID CameraUnderwater{ 664149, 2713134 };
+		inline constexpr REL::VariantID Singleton{ 444291, 2713133 };
+	}
+
+	namespace ImageSpaceEffectWaterDisplacement
+	{
+		inline constexpr REL::VariantID BlendAmount{ 351176, 2713159 };
+		inline constexpr REL::VariantID DrawEnabled{ 570854, 2713160 };
+		inline constexpr REL::VariantID Stepped{ 1020980, 2713161 };
+		inline constexpr REL::VariantID RippleCount{ 790286, 2713162 };
+		inline constexpr REL::VariantID SimulationTarget{ 108684, 2713163 };
+		inline constexpr REL::VariantID TextureOffset{ 1448249, 2713166 };
+		inline constexpr REL::VariantID DisplaceOffset{ 85370, 2713168 };
+		inline constexpr REL::VariantID TranslationMatrix0W{ 939452, 2713177 };
+		inline constexpr REL::VariantID TranslationMatrix1W{ 1378016, 2713181 };
+		inline constexpr REL::VariantID RainVars{ 697228, 2713182 };
+		inline constexpr REL::VariantID WadingVars{ 1135473, 2713186 };
+	}
+
+	namespace BSSkyShader
+	{
+		inline constexpr REL::VariantID Singleton{ 219912, 2713079 };
+		inline constexpr REL::VariantID AtmosphereBlendColors{ 877865, 2713081 };
+		inline constexpr REL::VariantID CloudUVOffsets{ 831349, 2713080 };
+	}
+
+	namespace BGSGrassManager
+	{
+		inline constexpr REL::VariantID LoadGrassType{ 273529, 2193866 };
+		inline constexpr REL::VariantID Singleton{ 347939, 2689083, 4796369 };
+	}
+
+	namespace BSMultiStreamInstanceTriShape
+	{
+		inline constexpr REL::VariantID GroupAttachLock{ 1541750, 2704267 };
 	}
 }
 
