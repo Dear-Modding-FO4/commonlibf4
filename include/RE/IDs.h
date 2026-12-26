@@ -876,6 +876,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID LandNode{ 1389619, 2693295, 4800587 };
 		inline constexpr REL::VariantID ObjectsNode{ 26566, 2693296, 4800588 };
 		inline constexpr REL::VariantID TreesNode{ 732104, 2693292, 4800584 };
+		inline constexpr REL::VariantID LoadScreen{ 1228879, 2693286, 4800578 };
 	}
 
 	namespace BGSTerrainNode
@@ -1070,6 +1071,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID RenderPassImmediately_Skinned{ 614337, 2318707 };
 		inline constexpr REL::VariantID RenderPassImmediately_Custom{ 255005, 2318708 };
 		inline constexpr REL::VariantID RenderPassImpl{ 1543785, 2318710 };
+		inline constexpr REL::VariantID DepthBiasEnabled{ 1163371, 2677833, 4784499 };
 	}
 
 	namespace BSComputeShader
@@ -1735,6 +1737,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID GetCurrentAccumulator{ 1555929, 2316563 };
 		inline constexpr REL::VariantID SetCurrentAccumulator{ 412086, 2316564 };
 		inline constexpr REL::VariantID CurrentAccumulator{ 809145, 2712471 };
+		inline constexpr REL::VariantID CurrentCamera{ 543218, 2712461 };
 		namespace State
 		{
 			inline constexpr REL::VariantID Singleton{ 1327069, 2712479 };
@@ -1806,6 +1809,8 @@ namespace RE::ID
 		inline constexpr REL::VariantID UpdateCamerasI{ 472256, 2319646 };
 		inline constexpr REL::VariantID Accumulate{ 656208, 2319647 };
 		inline constexpr REL::VariantID Render{ 973717, 2319648 };
+		inline constexpr REL::VariantID Radius{ 334061, 2678337, 4785005 };
+		inline constexpr REL::VariantID Pole{ 1234987, 2678338, 4785006 };
 	}
 
 	namespace BSSmallBlockAllocatorUtil
@@ -2174,6 +2179,9 @@ namespace RE::ID
 		inline constexpr REL::VariantID SetCompanionLocalMapRenderFunc{ 1182240, 2318360 };
 		inline constexpr REL::VariantID Move1stPersonToOrigin{ 76526, 2318293 };
 		inline constexpr REL::VariantID EndOfFrameImagespaceEffectsEnabled{ 1327954, 2677855, 4784523 };
+		inline constexpr REL::VariantID FrozenFrameCached{ 92080, 2698041 };
+		inline constexpr REL::VariantID FirstPersonCamera{ 380177, 2712915 };
+		inline constexpr REL::VariantID WorldAccum{ 1211381, 2712931 };
 	}
 
 	namespace DynamicNavmesh
@@ -4328,6 +4336,61 @@ namespace RE::ID
 	inline constexpr REL::VariantID IsPlayerInDialogue{ 60126, 2188686 };
 	inline constexpr REL::VariantID inflate{ 224011, 2168026 };
 	inline constexpr REL::VariantID WinMain{ 668528, 2718225, 4812562 };
+
+	namespace BSTreeManager
+	{
+		inline constexpr REL::VariantID Update{ 148464, 2209606 };
+		inline constexpr REL::VariantID Singleton{ 328972, 2689029, 4796315 };
+	}
+
+	namespace BSFadeNode
+	{
+		inline constexpr REL::VariantID OnVisible{ 1463866, 2316459 };
+		inline constexpr REL::VariantID FadeLodEnabled{ 1220201, 2677766, 4784434 };
+		inline constexpr REL::VariantID FadesEnabled{ 1445134, 2677767, 4784435 };
+		inline constexpr REL::VariantID FadeTypeDivisors{ 804710, 2677769, 4784437 };
+		inline constexpr REL::VariantID FadeInTime{ 538734, 2677779, 4784447 };
+		inline constexpr REL::VariantID FadeOutTime{ 1439224, 2677780, 4784448 };
+		inline constexpr REL::VariantID FadeInAbove{ 758162, 2677781, 4784449 };
+		inline constexpr REL::VariantID FadeOutThreshold{ 76491, 2677782, 4784450 };
+		inline constexpr REL::VariantID MeshLODFadeTime{ 977104, 2677783, 4784451 };
+		inline constexpr REL::VariantID FadeDistanceMultiplier{ 515159, 2677786, 4784454 };
+		inline constexpr REL::VariantID FadeStepMax{ 1415799, 2677787, 4784455 };
+		inline constexpr REL::VariantID FadeFrameCounter{ 734919, 2677788, 4784456 };
+		inline constexpr REL::VariantID FadeAmountTime{ 47884, 2712401 };
+		inline constexpr REL::VariantID ForcedShaderLODLevel{ 846038, 2712410 };
+		inline constexpr REL::VariantID EmptyFadeNode{ 244120, 2712432 };
+	}
+
+	namespace BGSDistantTreeBlock
+	{
+		inline constexpr REL::VariantID TreeTypeCount{ 741953, 2693245, 4800537 };
+	}
+
+	namespace BSThreadStagesManager
+	{
+		inline constexpr REL::VariantID Singleton{ 1089937, 2697726 };
+	}
+
+	namespace BSLightingShader
+	{
+		inline constexpr REL::VariantID Singleton{ 482744, 2713251 };
+	}
+
+	namespace BSDistantTreeShader
+	{
+		inline constexpr REL::VariantID Singleton{ 929885, 2713129 };
+	}
+
+	namespace BSLightingShaderPropertyFloatController
+	{
+		inline constexpr REL::VariantID TargetFloatIndices{ 1173828, 2713266 };
+	}
+
+	namespace BSLightingShaderPropertyColorController
+	{
+		inline constexpr REL::VariantID TargetByteOffsets{ 156556, 2713293 };
+	}
 }
 
 namespace Scaleform::ID
