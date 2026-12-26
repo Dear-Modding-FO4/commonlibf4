@@ -1738,6 +1738,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID SetCurrentAccumulator{ 412086, 2316564 };
 		inline constexpr REL::VariantID CurrentAccumulator{ 809145, 2712471 };
 		inline constexpr REL::VariantID CurrentCamera{ 543218, 2712461 };
+		inline constexpr REL::VariantID ShaderTimerCallback{ 1247963, 2712455 };
 		namespace State
 		{
 			inline constexpr REL::VariantID Singleton{ 1327069, 2712479 };
@@ -1944,6 +1945,7 @@ namespace RE::ID
 	namespace BSThreadEvent
 	{
 		inline constexpr REL::VariantID InitSDM{ 1425097, 2268180 };
+		inline constexpr REL::VariantID Source{ 781637, 2703221 };
 	}
 
 	namespace BSTimer
@@ -1953,6 +1955,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID QGlobalTimeMultiplier{ 365546, 2666307 };
 		inline constexpr REL::VariantID QGlobalTimeMultiplierTarget{ 1266509, 2666308 };
 		inline constexpr REL::VariantID SetGlobalTimeMultiplier{ 1419977, 2267970 };
+		inline constexpr REL::VariantID RealTimeDelta{ 1013228, 2703182 };
 	}
 
 	namespace BSTSmallIndexScatterTable
@@ -2724,6 +2727,7 @@ namespace RE::ID
 	{
 		// Per-frame job list thread count; OG is a lazily initialized static
 		inline constexpr REL::VariantID ListThreadCount{ 212659, 2664028 };
+		inline constexpr REL::VariantID VMRenderSafe{ 852745, 2227571 };
 	}
 
 	namespace JobListManager::ServingThread
@@ -2818,6 +2822,8 @@ namespace RE::ID
 		inline constexpr REL::VariantID DrawWorld_And_UI{ 408683, 2228969 };
 		inline constexpr REL::VariantID DrawGamePause{ 572620, 2228977 };
 		inline constexpr REL::VariantID RunCameraPath{ 635170, 2228936 };
+		inline constexpr REL::VariantID SetActive{ 836908, 2228955, 4484198 };
+		inline constexpr REL::VariantID SceneComplexCount{ 1460914, 2698034 };
 	}
 
 	namespace MapMarkerData
@@ -4241,6 +4247,7 @@ namespace RE::ID
 	{
 		inline constexpr REL::VariantID Singleton{ 82123, 2689091, 4796377 };
 		inline constexpr REL::VariantID AddMessage{ 1182019, 2284929 };
+		inline constexpr REL::VariantID HasMessage{ 290538, 2284930 };
 	}
 
 	namespace UIUtils
@@ -4375,6 +4382,7 @@ namespace RE::ID
 	namespace BSLightingShader
 	{
 		inline constexpr REL::VariantID Singleton{ 482744, 2713251 };
+		inline constexpr REL::VariantID IncrementFrameID{ 427668, 2318998, 4505695 };
 	}
 
 	namespace BSDistantTreeShader
@@ -4390,6 +4398,22 @@ namespace RE::ID
 	namespace BSLightingShaderPropertyColorController
 	{
 		inline constexpr REL::VariantID TargetByteOffsets{ 156556, 2713293 };
+	}
+
+	namespace BSSystemMonitor
+	{
+		inline constexpr REL::VariantID StopTimer{ 986990, 2320192, 4506295 };
+	}
+
+	namespace BSJobs::JobThread
+	{
+		inline constexpr REL::VariantID RunJob{ 194800, 2268899 };
+	}
+
+	namespace BSJobs
+	{
+		inline constexpr REL::VariantID NumJobThreads{ 9314, 2787929 };
+		inline constexpr REL::VariantID ThreadEntryCallback{ 1569040, 2703339 };
 	}
 }
 
