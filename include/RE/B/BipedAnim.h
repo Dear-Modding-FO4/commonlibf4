@@ -6,6 +6,7 @@
 #include "RE/B/BSFixedString.h"
 #include "RE/B/BSIntrusiveRefCounted.h"
 #include "RE/B/BSPointerHandle.h"
+#include "RE/B/BSTSmartPointer.h"
 
 namespace RE
 {
@@ -61,11 +62,32 @@ namespace RE
 			return func(this);
 		}
 
+		NiAVObject* ApplySkinnedObjects(NiNode* a_originalModelRoot, BIPED_OBJECT a_bipedObject, bool a_firstPerson)
+		{
+			using func_t = decltype(&BipedAnim::ApplySkinnedObjects);
+			static REL::Relocation<func_t> func{ ID::BipedAnim::ApplySkinnedObjects };
+			return func(this, a_originalModelRoot, a_bipedObject, a_firstPerson);
+		}
+
 		NiAVObject* AttachSkinnedObject(NiNode* a_root, NiNode* a_parent, BIPED_OBJECT a_bipedObject, bool a_firstPerson)
 		{
 			using func_t = decltype(&BipedAnim::AttachSkinnedObject);
 			static REL::Relocation<func_t> func{ ID::BipedAnim::AttachSkinnedObject };
 			return func(this, a_root, a_parent, a_bipedObject, a_firstPerson);
+		}
+
+		static void AttachToParent(NiNode* a_parent, NiNode* a_attachedObject, NiNode* a_sourceObject, BSTSmartPointer<BipedAnim>& a_biped, BIPED_OBJECT a_bipedObject)
+		{
+			using func_t = decltype(&BipedAnim::AttachToParent);
+			static REL::Relocation<func_t> func{ ID::BipedAnim::AttachToParent };
+			func(a_parent, a_attachedObject, a_sourceObject, a_biped, a_bipedObject);
+		}
+
+		void RemovePart(BIPOBJECT* a_bipObject, bool a_queueDetach)
+		{
+			using func_t = decltype(&BipedAnim::RemovePart);
+			static REL::Relocation<func_t> func{ ID::BipedAnim::RemovePart };
+			func(this, a_bipObject, a_queueDetach);
 		}
 
 		void HideHeadExtraGeometry(BIPED_OBJECT a_bipedObject)

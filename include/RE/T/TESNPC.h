@@ -71,6 +71,20 @@ namespace RE
 
 		[[nodiscard]] bool ContainsKeyword(std::string_view a_editorID) const;
 
+		[[nodiscard]] static BGSHeadPart** GetAlternateHeadPartList(const TESNPC* a_npc)
+		{
+			using func_t = decltype(&TESNPC::GetAlternateHeadPartList);
+			static REL::Relocation<func_t> func{ ID::TESNPC::GetAlternateHeadPartList };
+			return func(a_npc);
+		}
+
+		[[nodiscard]] static std::uint32_t GetAlternateHeadPartListSize(const TESNPC* a_npc)
+		{
+			using func_t = decltype(&TESNPC::GetAlternateHeadPartListSize);
+			static REL::Relocation<func_t> func{ ID::TESNPC::GetAlternateHeadPartListSize };
+			return func(a_npc);
+		}
+
 		[[nodiscard]] static BSTHashMap<const TESNPC*, BSTArray<BGSHeadPart*>>& GetAlternateHeadPartListMap()
 		{
 			static REL::Relocation<BSTHashMap<const TESNPC*, BSTArray<BGSHeadPart*>>*> map{ ID::TESNPC::AlternateHeadPartListMap, -0x8 };

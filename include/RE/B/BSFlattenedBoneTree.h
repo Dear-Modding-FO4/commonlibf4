@@ -52,6 +52,20 @@ namespace RE
 			func(this);
 		}
 
+		[[nodiscard]] static BSFlattenedBoneTree* Find(NiAVObject* a_root, std::int32_t a_maxDepth)
+		{
+			using func_t = decltype(&BSFlattenedBoneTree::Find);
+			static REL::Relocation<func_t> func{ ID::BSFlattenedBoneTree::Find };
+			return func(a_root, a_maxDepth);
+		}
+
+		[[nodiscard]] NiNode* GetOrCreateBoneNode(const BSFixedString& a_boneName, bool& a_deferredAttach)
+		{
+			using func_t = decltype(&BSFlattenedBoneTree::GetOrCreateBoneNode);
+			static REL::Relocation<func_t> func{ ID::BSFlattenedBoneTree::GetOrCreateBoneNode };
+			return func(this, a_boneName, a_deferredAttach);
+		}
+
 		// members
 		std::int32_t                            boneCount{ 0 };
 		std::int32_t                            boneCountExpanded{ 0 };
