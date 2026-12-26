@@ -1159,6 +1159,7 @@ namespace RE::ID
 	{
 		inline constexpr REL::VariantID SetupGeometry{ 1089917, 2318786 };
 		inline constexpr REL::VariantID SetupMaterial{ 695910, 2318784 };
+		inline constexpr REL::VariantID Singleton{ 52340, 2713125 };
 	}
 
 	namespace BSEffectShaderProperty
@@ -2647,6 +2648,7 @@ namespace RE::ID
 	namespace ImageSpaceShaderParam
 	{
 		inline constexpr REL::VariantID SetPixelConstant{ 959652, 2317840 };
+		inline constexpr REL::VariantID Dtor{ 893999, 2317836 };
 	}
 
 	namespace IMenu
@@ -3983,6 +3985,7 @@ namespace RE::ID
 	namespace TESObjectLAND
 	{
 		inline constexpr REL::VariantID CreateGeometry{ 624032, 2200097 };
+		inline constexpr REL::VariantID DefaultTexture{ 1564407, 2690823, 4798112 };
 	}
 
 	namespace TESObjectREFR
@@ -4375,6 +4378,9 @@ namespace RE::ID
 		inline constexpr REL::VariantID FadeAmountTime{ 47884, 2712401 };
 		inline constexpr REL::VariantID ForcedShaderLODLevel{ 846038, 2712410 };
 		inline constexpr REL::VariantID EmptyFadeNode{ 244120, 2712432 };
+		inline constexpr REL::VariantID MeshLODRadiusBase{ 295623, 2677784, 4784452 };
+		inline constexpr REL::VariantID MeshLODPowerBase{ 1196751, 2677785, 4784453 };
+		inline constexpr REL::VariantID MeshLODExponentScale{ 463159, 2677789, 4784457 };
 	}
 
 	namespace BGSDistantTreeBlock
@@ -4391,6 +4397,8 @@ namespace RE::ID
 	{
 		inline constexpr REL::VariantID Singleton{ 482744, 2713251 };
 		inline constexpr REL::VariantID IncrementFrameID{ 427668, 2318998, 4505695 };
+		inline constexpr REL::VariantID SetupGeometry{ 1163207, 2318996 };
+		inline constexpr REL::VariantID LandscapeTextureParamsZFlag{ 713352, 2677831, 4784497 };
 	}
 
 	namespace BSDistantTreeShader
@@ -4427,6 +4435,33 @@ namespace RE::ID
 	namespace MemoryLevelManager
 	{
 		inline constexpr REL::VariantID Singleton{ 1519339, 2689022, 4796308 };
+	}
+
+	namespace BSBloodSplatterShader
+	{
+		inline constexpr REL::VariantID FlareAlphaScale{ 839500, 2677942, 4784610 };
+		inline constexpr REL::VariantID AlphaScale{ 158183, 2677943, 4784611 };
+		inline constexpr REL::VariantID Singleton{ 1331738, 2712800 };
+		inline constexpr REL::VariantID FlareScale{ 1551409, 2712801 };
+		inline constexpr REL::VariantID FlareOffsetScale{ 869626, 2712802 };
+		inline constexpr REL::VariantID FlareRenderTarget{ 188652, 2712803 };
+		inline constexpr REL::VariantID LightLocation{ 627371, 2712805 };
+	}
+
+	namespace BSParticleShader
+	{
+		inline constexpr REL::VariantID ParticleScale{ 1306574, 2678289, 4784957 };
+		inline constexpr REL::VariantID Singleton{ 735361, 2713264 };
+	}
+
+	namespace BSParticleSystemManager
+	{
+		inline constexpr REL::VariantID Singleton{ 1354247, 2704309 };
+	}
+
+	namespace ImageSpaceEffectRefraction
+	{
+		inline constexpr REL::VariantID NormalsDrawn{ 1417877, 2713324 };
 	}
 }
 
