@@ -76,7 +76,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID IsJumping{ 1041558, 2229640 };
 		inline constexpr REL::VariantID IsOverEncumbered{ 973774, 2229869 };
 		inline constexpr REL::VariantID IsPassengerOnMount{ 946278, 2231245 };
-		inline constexpr REL::VariantID IsPathValid{ 1522194, 2230279 };
+		inline constexpr REL::VariantID IsPathValid{ 1522194, 2230273 };
 		inline constexpr REL::VariantID IsPathing{ 989661, 2230276 };
 		inline constexpr REL::VariantID IsPathingComplete{ 817283, 2230274 };
 		inline constexpr REL::VariantID IsQuadruped{ 1552322, 2229614 };
