@@ -2465,6 +2465,7 @@
 #include "RE/T/TESRegionData.h"
 #include "RE/T/TESRegionList.h"
 #include "RE/T/TESRegionPoint.h"
+#include "RE/T/TESRegionPointList.h"
 #include "RE/T/TESResponse.h"
 #include "RE/T/TESSceneActionEvent.h"
 #include "RE/T/TESSceneEvent.h"
