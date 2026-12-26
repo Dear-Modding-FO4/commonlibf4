@@ -763,6 +763,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID InitForms{ 1370961, 2227888 };
 		inline constexpr REL::VariantID LoadGame{ 1328347, 2227920 };
 		inline constexpr REL::VariantID PrepareReferenceLoad{ 244754, 2227923 };
+		inline constexpr REL::VariantID HasReferenceChangedCells{ 702107, 2227895 };
 	}
 
 	namespace BGSSaveLoadInitialData
@@ -3983,6 +3984,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID GetExteriorWaterHeight{ 1457825, 2200267 };
 		inline constexpr REL::VariantID GetNorthRotation{ 915649, 2200402 };
 		inline constexpr REL::VariantID PerformCellNodeAttach{ 90562, 2200656 };
+		inline constexpr REL::VariantID Dtor{ 33733, 2200160, 4478242 };
 	}
 
 	namespace TESObjectCONT
@@ -4542,6 +4544,24 @@ namespace RE::ID
 	namespace BSMultiStreamInstanceTriShape
 	{
 		inline constexpr REL::VariantID GroupAttachLock{ 1541750, 2704267 };
+	}
+
+	namespace BGSSaveLoadReferencesMap
+	{
+		inline constexpr REL::VariantID AddMovedReference{ 1128361, 2227939 };
+		inline constexpr REL::VariantID RemoveMovedReference{ 1295060, 2227948 };
+		inline constexpr REL::VariantID AddReference{ 503212, 2227940 };
+		inline constexpr REL::VariantID RemoveReference{ 1547534, 2227949 };
+	}
+
+	namespace BGSSaveLoadChangesMap
+	{
+		inline constexpr REL::VariantID GetChanges{ 1464379, 2227811 };
+	}
+
+	namespace BSCompoundFrustum
+	{
+		inline constexpr REL::VariantID PrethreadOpList{ 1340891, 2276387 };
 	}
 }
 
