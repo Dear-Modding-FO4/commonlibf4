@@ -3810,6 +3810,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID Singleton{ 711558, 2688883, 4796135 };
 		inline constexpr REL::VariantID AddFormToDataHandler{ 350112, 2192271 };
 		inline constexpr REL::VariantID CheckModsLoaded{ 1432894, 2192323 };
+		inline constexpr REL::VariantID CloseAllTES{ 1575553, 2192325 };
 		inline constexpr REL::VariantID CreateReferenceAtLocation{ 500304, 2192301 };
 		inline constexpr REL::VariantID IsFormIDInuse{ 1448838, 2192351 };
 	}
@@ -4535,15 +4536,29 @@ namespace RE::ID
 		inline constexpr REL::VariantID CloudUVOffsets{ 831349, 2713080 };
 	}
 
+	namespace BSGrassShaderProperty
+	{
+		inline constexpr REL::VariantID SetFadeParameters{ 963819, 2317648 };
+	}
+
 	namespace BGSGrassManager
 	{
+		inline constexpr REL::VariantID AddCellGrass{ 171173, 2193854 };
+		inline constexpr REL::VariantID CheckCreateFromDensity{ 459647, 2193865 };  // NG and AE never call it; CreateGrass inlines it
+		inline constexpr REL::VariantID Clear{ 531951, 2193859 };
+		inline constexpr REL::VariantID CreateGrass{ 583964, 2193864 };
 		inline constexpr REL::VariantID LoadGrassType{ 273529, 2193866 };
 		inline constexpr REL::VariantID Singleton{ 347939, 2689083, 4796369 };
 	}
 
 	namespace BSMultiStreamInstanceTriShape
 	{
+		inline constexpr REL::VariantID AddGroupQueued{ 1074038, 2275770 };
+		inline constexpr REL::VariantID CullGroupsInCullerArena{ 696323, 2666576 };
+		inline constexpr REL::VariantID CullGroupsInSubGroupArena{ 14055, 2666577 };
 		inline constexpr REL::VariantID GroupAttachLock{ 1541750, 2704267 };
+		inline constexpr REL::VariantID RemoveFromGroupAttachQueue{ 442504, 2275779 };
+		inline constexpr REL::VariantID RemoveGroup{ 818865, 2275773 };
 	}
 
 	namespace BGSSaveLoadReferencesMap
