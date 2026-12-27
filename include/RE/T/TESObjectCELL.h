@@ -90,6 +90,7 @@ namespace RE
 		{
 			kInterior = 1u << 0,
 			kHasWater = 1u << 1,
+			kShowSky = 1u << 7,
 			kUseSkyLighting = 1u << 8,
 			kWarnToLeave = 1u << 9,
 			// Interior sun shadows need kUseSkyLighting too.
