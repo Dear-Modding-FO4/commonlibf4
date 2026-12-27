@@ -71,6 +71,14 @@ namespace RE
 			return GetChunkData(a_data, 0);
 		}
 
+		// False when another plugin's ONAM list claims the temporary form
+		[[nodiscard]] static bool GetTempIDCanLoadFromFile(TESFormID a_formID, const TESFile* a_file)
+		{
+			using func_t = decltype(&TESFile::GetTempIDCanLoadFromFile);
+			static REL::Relocation<func_t> func{ ID::TESFile::GetTempIDCanLoadFromFile };
+			return func(a_formID, a_file);
+		}
+
 		[[nodiscard]] bool IsFormInMod(TESFormID a_formID) const
 		{
 			if (!IsLight() && (a_formID >> 24) == compileIndex) {

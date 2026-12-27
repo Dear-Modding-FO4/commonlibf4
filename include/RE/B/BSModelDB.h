@@ -102,5 +102,16 @@ namespace RE
 			static REL::Relocation<func_t> func{ ID::BSModelDB::Demand2 };
 			return func(a_name, a_result, a_args);
 		}
+
+		// Drops the reference Demand took and clears the handle
+		static void Release(Handle& a_handle)
+		{
+			static REL::Relocation<std::uintptr_t> func{ ID::BSModelDB::ReleaseHandle };
+			if (REX::FModule::IsRuntimeOG()) {
+				reinterpret_cast<void (*)(Handle)>(func.address())(std::exchange(a_handle, nullptr));
+			} else {
+				reinterpret_cast<Handle& (*)(Handle&, Handle)>(func.address())(a_handle, nullptr);
+			}
+		}
 	};
 }

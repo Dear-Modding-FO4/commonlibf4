@@ -25,6 +25,13 @@ namespace RE
 			return func();
 		}
 
+		// Filled at startup, then constant; Float0To1Seed masks its seed into it
+		[[nodiscard]] inline std::span<const float, 512> GetFloat0To1Table()
+		{
+			static REL::Relocation<const float*> table{ ID::BSRandom::Float0To1Table };
+			return std::span<const float, 512>{ table.get(), 512 };
+		}
+
 		inline std::int32_t Int(std::int32_t a_min, std::int32_t a_max)
 		{
 			using func_t = decltype(&BSRandom::Int);

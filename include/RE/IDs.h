@@ -1437,6 +1437,7 @@ namespace RE::ID
 	{
 		inline constexpr REL::VariantID Demand1{ 1066398, 2275153 };
 		inline constexpr REL::VariantID Demand2{ 1225688, 2275154 };
+		inline constexpr REL::VariantID ReleaseHandle{ 822391, 2197682 };  // OG takes the handle; NG and AE assign a new one over it
 		inline constexpr REL::VariantID TESProcessor{ 684147, 2689142, 4796429 };
 	}
 
@@ -1511,6 +1512,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID UnsignedInt{ 694400, 2267950 };
 		inline constexpr REL::VariantID Float{ 1118937, 2267953 };
 		inline constexpr REL::VariantID Float0To1{ 1025602, 2267954 };
+		inline constexpr REL::VariantID Float0To1Table{ 1179607, 2703177 };
 		inline constexpr REL::VariantID Int{ 1212543, 2267952 };
 	}
 
@@ -3027,6 +3029,11 @@ namespace RE::ID
 		inline constexpr REL::VariantID RotateToCamera{ 933914, 2270559 };
 	}
 
+	namespace NiMath
+	{
+		inline constexpr REL::VariantID CosTable{ 1570129, 2703505 };
+	}
+
 	namespace NiParticleSystem
 	{
 		inline constexpr REL::VariantID UpdateSystemTransform{ 965631, 2273759, 2273759 };
@@ -3841,6 +3848,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID CloseTES{ 766555, 2192491 };
 		inline constexpr REL::VariantID GetChunkData{ 188910, 2192538 };
 		inline constexpr REL::VariantID GetTESChunk{ 641361, 2192536 };
+		inline constexpr REL::VariantID GetTempIDCanLoadFromFile{ 1268081, 2192572 };
 		inline constexpr REL::VariantID NextChunk{ 1252764, 2192537 };
 		inline constexpr REL::VariantID NextForm{ 644374, 2192527 };
 		inline constexpr REL::VariantID NextGroup{ 339855, 2192522 };
@@ -4548,7 +4556,9 @@ namespace RE::ID
 		inline constexpr REL::VariantID Clear{ 531951, 2193859 };
 		inline constexpr REL::VariantID CreateGrass{ 583964, 2193864 };
 		inline constexpr REL::VariantID LoadGrassType{ 273529, 2193866 };
+		inline constexpr REL::VariantID ProcessAttachQueue{ 784267, 2193860 };
 		inline constexpr REL::VariantID Singleton{ 347939, 2689083, 4796369 };
+		inline constexpr REL::VariantID UpdateFadeParameters{ 504262, 2193862 };
 	}
 
 	namespace BSMultiStreamInstanceTriShape

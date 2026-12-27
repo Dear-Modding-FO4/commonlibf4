@@ -41,6 +41,22 @@ namespace RE
 			return func(this, a_param, a_blockX, a_blockY, a_key, a_model);
 		}
 
+		// Attaches the queued shapes, then every shape's queued groups
+		void ProcessAttachQueue()
+		{
+			using func_t = decltype(&BGSGrassManager::ProcessAttachQueue);
+			static REL::Relocation<func_t> func{ ID::BGSGrassManager::ProcessAttachQueue };
+			return func(this);
+		}
+
+		// Sets the radius and the shader fade from the INI and uGridsToLoad
+		void UpdateFadeParameters()
+		{
+			using func_t = decltype(&BGSGrassManager::UpdateFadeParameters);
+			static REL::Relocation<func_t> func{ ID::BGSGrassManager::UpdateFadeParameters };
+			return func(this);
+		}
+
 		// members
 		bool                                  generateGrassDataFiles;  // 01
 		BSTHashMap<std::uint64_t, GrassType*> grassTypes;              // 08
@@ -50,9 +66,9 @@ namespace RE
 		float                                 grassRadius;             // 58
 		std::uint32_t                         pad5C;                   // 5C
 		NiPointer<NiNode>                     grassNode;               // 60
-		std::uint32_t                         unk68;                   // 68
+		std::uint32_t                         patchStep;               // 68, half a patch in land vertices
 		std::uint32_t                         unk6C;                   // 6C
-		std::uint32_t                         unk70;                   // 70
+		std::uint32_t                         patchHalfSize;           // 70, half a patch in units
 		std::uint32_t                         pad74;                   // 74
 		std::uint16_t*                        instanceScratch;         // 78
 		bool                                  enabled;                 // 80
