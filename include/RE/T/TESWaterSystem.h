@@ -97,7 +97,8 @@ namespace RE
 		bool                                      underwater;                // 0B0
 		std::byte                                 unkB1[0x7];                // 0B1
 		float                                     underwaterHeight;          // 0B8
-		std::byte                                 unkBC[0x4];                // 0BC
+		std::byte                                 unkBC[0x3];                // 0BC
+		bool                                      ripplesActive;             // 0BF
 		bool                                      displacementClearPending;  // 0C0
 		std::byte                                 unkC1[0xB];                // 0C1
 		float                                     displacementIdleTime;      // 0CC
@@ -119,6 +120,7 @@ namespace RE
 	static_assert(offsetof(TESWaterSystem, enabled) == 0xA8);
 	static_assert(offsetof(TESWaterSystem, underwater) == 0xB0);
 	static_assert(offsetof(TESWaterSystem, underwaterHeight) == 0xB8);
+	static_assert(offsetof(TESWaterSystem, ripplesActive) == 0xBF);
 	static_assert(offsetof(TESWaterSystem, wadingWaterData) == 0xD0);
 	static_assert(offsetof(TESWaterSystem, skipNextUpdate) == 0x108);
 	static_assert(offsetof(TESWaterSystem, lock) == 0x118);

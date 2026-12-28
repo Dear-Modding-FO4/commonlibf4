@@ -42,6 +42,7 @@ namespace RE
 		enum class Flags
 		{
 			kNone = 0,
+			kAccelerateWeather = 1 << 3,
 			kFastTravel = 1 << 4,
 			kHideSky = 1 << 7,
 			kUpdateSunriseBegin = 1 << 9,
