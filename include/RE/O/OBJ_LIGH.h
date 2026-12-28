@@ -12,6 +12,7 @@ namespace RE
 			kFlicker = 1 << 3,
 			kOffByDefault = 1 << 5,
 			kPulse = 1 << 7,
+			kPulseSlow = 1 << 8,
 			kShadowSpotlight = 1 << 10,
 			kShadowHemisphere = 1 << 11,
 			kShadowOmnidirectional = 1 << 12,
