@@ -7,6 +7,29 @@ namespace RE::ID
 		inline constexpr REL::VariantID CheckDisplacementSpellOnTarget{ 1415178, 2226001 };
 		inline constexpr REL::VariantID Dtor{ 195712, 2225990 };
 		inline constexpr REL::VariantID EvaluateConditions{ 1228998, 2226003 };
+		inline constexpr REL::VariantID GetMagnitude{ 1349415, 2225998 };
+	}
+
+	namespace ActorKnowledge
+	{
+		inline constexpr REL::VariantID UpdateDetectionListeners{ 1387970, 2235126 };
+		inline constexpr REL::VariantID ConditionalRemoveListener{ 0, 2235130 };
+	}
+
+	namespace AttackBlockHandler
+	{
+		inline constexpr REL::VariantID PerformDualAttackCheck{ 1026229, 0 };
+		inline constexpr REL::VariantID OnButtonEvent{ 153517, 2234877 };
+	}
+
+	namespace BGSEquipType
+	{
+		inline constexpr REL::VariantID GetEquipSlot{ 1068313, 2192733 };
+	}
+
+	namespace BGSProcedureSandbox
+	{
+		inline constexpr REL::VariantID InitExecState{ 655316, 2211205 };
 	}
 
 	namespace BSPathingLocation
@@ -14,9 +37,29 @@ namespace RE::ID
 		inline constexpr REL::VariantID ResolveToClosestNavmeshAndTriangle{ 725364, 2300658 };
 	}
 
+	namespace BSPCGamepadDevice
+	{
+		inline constexpr REL::VariantID SetVibration{ 633290, 2268524 };
+	}
+
 	namespace FindTriangleForLocationTraversableFilter
 	{
 		inline constexpr REL::VariantID Ctor{ 523393, 2300685 };
+	}
+
+	namespace MovementAgentPathFollowerFlight
+	{
+		inline constexpr REL::VariantID UpdateLargeDelta{ 427588, 2302924 };
+	}
+
+	namespace MovementAgentPathFollowerVirtual
+	{
+		inline constexpr REL::VariantID UpdateLargeDelta{ 637498, 2302980 };
+	}
+
+	namespace PackageList
+	{
+		inline constexpr REL::VariantID InitItem{ 739132, 2211904 };
 	}
 
 	namespace Pathing
@@ -118,6 +161,8 @@ namespace RE::ID
 		inline constexpr REL::VariantID SetPathfindingGoal_REFR{ 612394, 2230246, 2230246 };
 		inline constexpr REL::VariantID ClearPath{ 927158, 2230263, 2230263 };
 		inline constexpr REL::VariantID CalculateLOSLocation{ 512727, 2230202 };
+		inline constexpr REL::VariantID UnequipAll{ 1260317, 2229944 };
+		inline constexpr REL::VariantID Resurrect{ 1399519, 2229722 };
 	}
 
 	namespace ActorMover
@@ -204,6 +249,8 @@ namespace RE::ID
 		inline constexpr REL::VariantID Update{ 941936, 2232097 };
 		inline constexpr REL::VariantID UpdateDetection{ 45687, 2231992 };
 		inline constexpr REL::VariantID FadeUpdate{ 175926, 2231941 };
+		inline constexpr REL::VariantID GetPackedDate{ 558252, 2231635 };
+		inline constexpr REL::VariantID GameHour{ 1341344, 2698570 };
 	}
 
 	namespace BGSAIOperationsMeter
@@ -486,6 +533,10 @@ namespace RE::ID
 		inline constexpr REL::VariantID GetStackCount{ 82050, 2194107 };
 		inline constexpr REL::VariantID IsQuestObject{ 823447, 2194076 };
 		inline constexpr REL::VariantID GetTotalWeight{ 571297, 2194074 };
+		namespace StackDataWriteFunctor
+		{
+			inline constexpr REL::VariantID WriteData{ 1170479, 2194116 };
+		}
 	}
 
 	namespace BGSInventoryItemUtils
@@ -1054,6 +1105,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID AttachSkinnedObject{ 1575810, 2194388 };
 		inline constexpr REL::VariantID SetObjectGraphVariableInt{ 831035, 2194367 };
 		inline constexpr REL::VariantID Dtor{ 1494601, 2194337 };
+		inline constexpr REL::VariantID RunBiped3DDetach{ 589483, 2194341 };
 	}
 
 	namespace BIPOBJECT
@@ -2972,6 +3024,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID OnIdle_PollControls{ 1065935, 2228927 };
 		inline constexpr REL::VariantID UpdateNonRenderSafeAITasks{ 338354, 2228937 };
 		inline constexpr REL::VariantID IsRoomVisible{ 1393094, 2228962 };
+		inline constexpr REL::VariantID DrawWorld_PreRender{ 378257, 2228974 };
 	}
 
 	namespace MapMarkerData
@@ -3274,6 +3327,12 @@ namespace RE::ID
 		inline constexpr REL::VariantID GetEventSource{ 685859, 2697359, 4804734 };
 	}
 
+	namespace Perks
+	{
+		inline constexpr REL::VariantID AddPerkImpl{ 666165, 2219389 };
+		inline constexpr REL::VariantID LoadGame{ 893773, 2219388 };
+	}
+
 	namespace PerkUtilities
 	{
 		inline constexpr REL::VariantID RemoveGrenadeTrajectory{ 672186, 2233303 };
@@ -3489,6 +3548,8 @@ namespace RE::ID
 
 	namespace PlayerCharacter
 	{
+		inline constexpr REL::VariantID UpdateTopicInfoSayOnce{ 726645, 2233177 };
+		inline constexpr REL::VariantID UpdateRepeatableSpeechChallengeTopicInfo{ 59684, 2233179 };
 		namespace ScopedInventoryChangeMessageContext
 		{
 			inline constexpr REL::VariantID ctor{ 1512872, 2233292 };
@@ -3533,6 +3594,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID UpdateActor3DPosition{ 566261, 2233255 };
 		inline constexpr REL::VariantID AddQuestStageItem{ 272757, 2232994 };
 		inline constexpr REL::VariantID LoadGame{ 11049, 2233029 };
+		inline constexpr REL::VariantID SayOnceTopicInfoLock{ 251267, 2698641 };
 	}
 
 	namespace PlayerControls
@@ -3609,6 +3671,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID IsActorTargetingREFinPackage{ 559542, 2234033 };
 		inline constexpr REL::VariantID NullOutActorInCrimeList{ 1071518, 2234041 };
 		inline constexpr REL::VariantID RequestHighestDetectionLevelAgainstActor{ 1036693, 2234111 };
+		inline constexpr REL::VariantID UpdateProcessLists{ 284022, 2233998 };
 	}
 
 	namespace Projectile
@@ -3777,6 +3840,12 @@ namespace RE::ID
 		inline constexpr REL::VariantID SunGlareColor{ 934365, 2712687 };
 		inline constexpr REL::VariantID UpdateWeather{ 1278859, 2208848 };
 		inline constexpr REL::VariantID UpdateFog{ 153929, 2208850 };
+	}
+
+	namespace SlowTimeEffect
+	{
+		inline constexpr REL::VariantID Finish{ 288372, 2226789 };
+		inline constexpr REL::VariantID Dtor{ 77625, 2226792 };
 	}
 
 	namespace SplineUtils
@@ -4047,6 +4116,11 @@ namespace RE::ID
 	{
 		inline constexpr REL::VariantID Load{ 231868, 2199987 };
 		inline constexpr REL::VariantID LoadChunk{ 360105, 2199996 };
+	}
+
+	namespace TESLandTexture
+	{
+		inline constexpr REL::VariantID InitItemImpl{ 111900, 2200131 };
 	}
 
 	namespace TESLeveledList
@@ -4351,6 +4425,8 @@ namespace RE::ID
 		inline constexpr REL::VariantID GetScene{ 820897, 2208453 };
 		inline constexpr REL::VariantID StartScene{ 269139, 2208469 };
 		inline constexpr REL::VariantID GetSpeaker{ 1048628, 2208449 };
+		inline constexpr REL::VariantID SetSuccessLevel{ 665111, 2208445 };
+		inline constexpr REL::VariantID SetHasPlayerHeardAlready{ 1573154, 2208434 };
 	}
 
 	namespace TESTopicInfoEvent
@@ -4467,6 +4543,8 @@ namespace RE::ID
 		inline constexpr REL::VariantID SetMagicTimeSlowdown{ 249054, 2237201 };
 		inline constexpr REL::VariantID GetPlayerUpdateMult{ 767429, 2237202 };
 		inline constexpr REL::VariantID GetUpdateMult{ 819285, 2237204 };
+		inline constexpr REL::VariantID SetMode{ 602086, 2237182 };
+		inline constexpr REL::VariantID PlayerMagicTimeSlowdownMult{ 275712 };
 	}
 
 	namespace WorkbenchMenuBase

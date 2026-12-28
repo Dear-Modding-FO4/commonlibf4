@@ -1,7 +1,15 @@
 #pragma once
 
+#include "RE/A/AITimer.h"
+#include "RE/A/ActorMovementData.h"
+#include "RE/A/AnimationSpeedInformationTypes.h"
+#include "RE/B/BGSAnimationSequencer.h"
+#include "RE/B/BGSAttackData.h"
+#include "RE/B/BSPathingLocation.h"
 #include "RE/B/BSPointerHandle.h"
 #include "RE/B/BSTArray.h"
+#include "RE/D/DEFAULT_OBJECT.h"
+#include "RE/G/GunStateData.h"
 #include "RE/I/IDLE_REPLAY_DELAY.h"
 #include "RE/M/MovementLargeDelta.h"
 #include "RE/N/NiBillboardNode.h"
@@ -14,6 +22,9 @@ namespace RE
 {
 	class ActorKnowledge;
 	class AvoidAreaStruct;
+	class BSNavmesh;
+	class Crime;
+	class DetectionEvent;
 	class DialogueItem;
 	class IAIWorldLocation;
 	class PathingRequest;
