@@ -32,6 +32,7 @@ namespace RE::ID
 
 	namespace Actor
 	{
+		inline constexpr REL::VariantID InitializeChairBedQuickPosition{ 916591, 2229727 };
 		inline constexpr REL::VariantID GetCurrentPackage{ 1578278, 2230164 };
 		inline constexpr REL::VariantID GetMoving{ 825392, 2230406 };
 		inline constexpr REL::VariantID AddFaction{ 1407968, 2230113 };
@@ -370,6 +371,8 @@ namespace RE::ID
 	{
 		inline constexpr REL::VariantID AddDecal{ 550968, 2193648 };
 		inline constexpr REL::VariantID InitializeNonSkinnedDecal{ 1228078, 2193650 };
+		inline constexpr REL::VariantID ProcessQueuedSkinnedDecals{ 171892, 2193652 };
+		inline constexpr REL::VariantID UpdateDecals{ 423727, 2193653 };
 	}
 
 	namespace BGSDefaultObject
@@ -706,6 +709,8 @@ namespace RE::ID
 	{
 		namespace ParameterArray
 		{
+			inline constexpr REL::VariantID PresizeAndNull{ 1224210, 2210482 };
+			inline constexpr REL::VariantID SetIndexMode{ 1317111, 2210481 };
 			inline constexpr REL::VariantID SetParamByUID{ 1037347, 2210484 };
 		}
 	}
@@ -918,6 +923,14 @@ namespace RE::ID
 		inline constexpr REL::VariantID SetMotionType{ 200912, 2277913 };
 		inline constexpr REL::VariantID SetTransform{ 178085, 2277945 };
 		inline constexpr REL::VariantID Getbhk{ 730034, 2277920 };
+	}
+
+	namespace bnet
+	{
+		namespace HttpConnection
+		{
+			inline constexpr REL::VariantID Connect{ 1085707, 2311051 };
+		}
 	}
 
 	namespace BSEffectShaderProperty
@@ -1550,7 +1563,13 @@ namespace RE::ID
 			inline constexpr REL::VariantID CreateHandle_Projectile{ 505174, 2228633 };
 			inline constexpr REL::VariantID GetHandle{ 901626, 2188676 };
 			inline constexpr REL::VariantID GetSmartPointer{ 967277, 2188681 };
+			inline constexpr REL::VariantID KillSDM{ 161094, 2194607 };
 		}
+	}
+
+	namespace BSPrecisionTimer
+	{
+		inline constexpr REL::VariantID GetTimer{ 1300983, 2267999 };
 	}
 
 	namespace BSRandom
@@ -1625,8 +1644,14 @@ namespace RE::ID
 			inline constexpr REL::VariantID GenerateFromPath{ 570861, 2269259 };
 		}
 
+		namespace LooseFileStream
+		{
+			inline constexpr REL::VariantID DoOpen{ 912872, 2269636 };
+		}
+
 		namespace SDirectory2
 		{
+			inline constexpr REL::VariantID ReplicateDirTo{ 338420, 2269319 };
 			inline constexpr REL::VariantID Retrieve_AsyncStream{ 788223, 2269323 };
 			inline constexpr REL::VariantID Retrieve_Stream{ 1298455, 2269311 };
 		}
@@ -1663,6 +1688,11 @@ namespace RE::ID
 	namespace PathingTaskData
 	{
 		inline constexpr REL::VariantID Process{ 877770, 2300915 };
+	}
+
+	namespace BSScaleformExternalTexture
+	{
+		inline constexpr REL::VariantID SetTexture{ 119731, 2287494 };
 	}
 
 	namespace BSScaleformManager
@@ -2006,6 +2036,8 @@ namespace RE::ID
 		namespace Manager
 		{
 			inline constexpr REL::VariantID LoadChunks{ 979945, 2275550 };
+			inline constexpr REL::VariantID DecompressStreamedLoad{ 1296411, 0 };  // Inlined in NG/AE into ThreadProc
+			inline constexpr REL::VariantID ProcessEvent{ 1388147, 2275558 };
 			inline constexpr REL::VariantID StartStreamingChunks{ 844246, 2275576 };
 			inline constexpr REL::VariantID ThreadProc{ 989173, 2275577 };
 		}
@@ -2119,6 +2151,12 @@ namespace RE::ID
 	namespace ColorUpdateEvent
 	{
 		inline constexpr REL::VariantID GetEventSource{ 1226590, 2695540, 4802831 };
+	}
+
+	namespace CombatAIFormulas
+	{
+		inline constexpr REL::VariantID CalcGroupOffensiveMult{ 1468495, 2248134 };
+		inline constexpr REL::VariantID CalcModifiedOffensiveMult{ 1043255, 2248131 };
 	}
 
 	namespace CombatBehaviorFindObject
@@ -2306,6 +2344,9 @@ namespace RE::ID
 	namespace ExtraDataList
 	{
 		inline constexpr REL::VariantID CreateInstanceData{ 1280130, 2190185 };
+		inline constexpr REL::VariantID GetEncounterZone{ 1520699, 2190356 };
+		inline constexpr REL::VariantID GetLocation{ 270059, 2190358 };
+		inline constexpr REL::VariantID RemovePlayerCrimeListExtra{ 280860, 2190460 };
 		inline constexpr REL::VariantID GetLegendaryMod{ 178075, 2190180 };
 		inline constexpr REL::VariantID SetBendableSplineInfo{ 894306, 2190623 };
 		inline constexpr REL::VariantID SetDisplayNameFromInstanceData{ 457340, 2190179 };
@@ -2351,6 +2392,8 @@ namespace RE::ID
 	namespace FirstPersonState
 	{
 		inline constexpr REL::VariantID CalculatePitchOffsetChaseValue{ 1262531, 2248276 };
+		inline constexpr REL::VariantID GetGeometryOffset{ 1344794, 2248270 };
+		inline constexpr REL::VariantID GetTranslation{ 45357, 2248262 };
 	}
 
 	namespace FlatScreenModel
@@ -2407,7 +2450,9 @@ namespace RE::ID
 			inline constexpr REL::VariantID Singleton{ 996227, 2689134, 4796420 };
 			inline constexpr REL::VariantID DumpPersistenceInformationToLog{ 1238017, 2251336 };
 			inline constexpr REL::VariantID DumpRunningStacksToLog{ 308336, 2251333 };
+			inline constexpr REL::VariantID EndSaveLoad{ 17473, 2251329 };
 			inline constexpr REL::VariantID ForceFullUpdate{ 438003, 2251307 };
+			inline constexpr REL::VariantID Freeze{ 553153, 2251315 };
 			inline constexpr REL::VariantID HandleOverflows{ 857394, 2251364 };
 			inline constexpr REL::VariantID LoadGame{ 428960, 2251331 };
 			// ProcessEvent(PositionPlayerEvent&), the only caller of ForceFullUpdate
@@ -2897,6 +2942,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID Singleton{ 756304, 2698043 };
 		inline constexpr REL::VariantID InitGameData{ 407290, 2229085 };
 		inline constexpr REL::VariantID InitGameDataThreadProc{ 1085735, 2229111 };
+		inline constexpr REL::VariantID CreatePlayerCharacter{ 1142639, 2229084 };
 		inline constexpr REL::VariantID InitStartUpArchive{ 1205595, 0 };  // Inlined in NG/AE StartUp
 		inline constexpr REL::VariantID WorldRootCamera{ 384264, 2228956 };
 		inline constexpr REL::VariantID WorldRootNode{ 569647, 2698065 };
@@ -2916,6 +2962,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID OnIdle_UpdateVegetationCollisions{ 876338, 2228934 };
 		inline constexpr REL::VariantID PerformGameReset{ 124452, 2228945 };
 		inline constexpr REL::VariantID StartUp{ 665510, 2228907 };
+		inline constexpr REL::VariantID Shutdown{ 234348, 2228909 };
 		inline constexpr REL::VariantID GetCanLoad{ 1130242, 2228953 };
 		inline constexpr REL::VariantID DrawWorld_And_UI{ 408683, 2228969 };
 		inline constexpr REL::VariantID DrawGamePause{ 572620, 2228977 };
@@ -3560,6 +3607,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID RunActorUpdates{ 578132, 2234075 };
 		inline constexpr REL::VariantID AreHostileActorsNear{ 1053584, 2234105 };
 		inline constexpr REL::VariantID IsActorTargetingREFinPackage{ 559542, 2234033 };
+		inline constexpr REL::VariantID NullOutActorInCrimeList{ 1071518, 2234041 };
 		inline constexpr REL::VariantID RequestHighestDetectionLevelAgainstActor{ 1036693, 2234111 };
 	}
 
@@ -3890,6 +3938,7 @@ namespace RE::ID
 
 	namespace TESCustomPackageData
 	{
+		inline constexpr REL::VariantID BuildWaitForDialogueProcedureTree{ 1501769, 2211792 };
 		inline constexpr REL::VariantID BuildWarnToLeaveProcedureTree{ 399038, 2211790 };
 	}
 
@@ -3994,6 +4043,12 @@ namespace RE::ID
 		inline constexpr REL::VariantID GetEventSource{ 1542080, 2201846 };
 	}
 
+	namespace TESImageSpaceModifier
+	{
+		inline constexpr REL::VariantID Load{ 231868, 2199987 };
+		inline constexpr REL::VariantID LoadChunk{ 360105, 2199996 };
+	}
+
 	namespace TESLeveledList
 	{
 		inline constexpr REL::VariantID AddLeveledObject{ 1163308, 2193258 };
@@ -4027,6 +4082,8 @@ namespace RE::ID
 	namespace TESNPC
 	{
 		inline constexpr REL::VariantID AlternateHeadPartListMap{ 1306546, 2662368 };
+		inline constexpr REL::VariantID Load{ 588473, 2207355 };
+		inline constexpr REL::VariantID LoadGame{ 1411152, 2207485 };
 		inline constexpr REL::VariantID GetSex{ 1257181, 2207107 };
 		inline constexpr REL::VariantID GetFacialBoneMorphIntensity{ 272217, 2207416 };
 		inline constexpr REL::VariantID SetHairColor{ 1201742, 2207426 };
@@ -4113,6 +4170,8 @@ namespace RE::ID
 	{
 		inline constexpr REL::VariantID MoveToImpl{ 1332434, 2254251 };
 		inline constexpr REL::VariantID GetNeverFades{ 689506, 2200779 };
+		inline constexpr REL::VariantID GetScale{ 911188, 2200892 };
+		inline constexpr REL::VariantID CreateReference{ 744432, 2200771 };
 		inline constexpr REL::VariantID ctor{ 198196, 2200719 };
 		inline constexpr REL::VariantID ActivateRef{ 753531, 2201147 };
 		inline constexpr REL::VariantID AddInventoryItem{ 78185, 2200949 };
@@ -4434,6 +4493,7 @@ namespace RE::ID
 			inline constexpr REL::VariantID AddRecipe{ 972821, 2195494 };
 			inline constexpr REL::VariantID AddRecipesForFilter{ 0, 2195247 };   // Inlined in OG into BuildChildNodes
 			inline constexpr REL::VariantID BuildChildNodes{ 934716, 2195480 };  // BGSListForm::ForEachInList callback
+			inline constexpr REL::VariantID CheckForValidChildren{ 1496301, 2195021 };
 			inline constexpr REL::VariantID FindAndSetSelectedNode{ 1309368, 2195022 };
 			inline constexpr REL::VariantID TryAddRecipe{ 281929, 0 };  // Inlined in NG/AE into AddRecipesForFilter
 		}
