@@ -4239,6 +4239,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID CreateGeometry{ 624032, 2200097 };
 		inline constexpr REL::VariantID DefaultTexture{ 1564407, 2690823, 4798112 };
 		inline constexpr REL::VariantID Attach3D{ 40873, 2200047 };
+		inline constexpr REL::VariantID Detach3D{ 1274831, 2200048 };
 	}
 
 	namespace TESObjectREFR
