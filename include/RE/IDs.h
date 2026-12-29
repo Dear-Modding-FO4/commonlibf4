@@ -1747,7 +1747,7 @@ namespace RE::ID
 	namespace BSScaleformExternalTexture
 	{
 		inline constexpr REL::VariantID SetTexture{ 119731, 2287494 };
-		inline constexpr REL::VariantID ReleaseTexture{ 651971, 1b1ddf0 };
+		inline constexpr REL::VariantID ReleaseTexture{ 651971, 2287493 };
 	}
 
 	namespace BSScaleformManager
