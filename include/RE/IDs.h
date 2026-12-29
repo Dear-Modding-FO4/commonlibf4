@@ -1854,6 +1854,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID RenderOpaqueDecals{ 163409, 2317871 };
 		inline constexpr REL::VariantID Ctor{ 690952, 2317851 };
 		inline constexpr REL::VariantID EvaluateSunOcclusionResults{ 223119, 2317902 };
+		inline constexpr REL::VariantID ResetSunOcclusion{ 371166, 2317889 };
 	}
 
 	namespace BSShaderData
