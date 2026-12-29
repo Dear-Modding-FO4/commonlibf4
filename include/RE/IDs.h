@@ -1355,8 +1355,8 @@ namespace RE::ID
 
 	namespace BSGraphics
 	{
-		inline constexpr REL::ID CreateTexture{ 270276 };
-		inline constexpr REL::ID LoadTextureData{ 415185 };
+		inline constexpr REL::VariantID CreateTexture{ 270276, 2277286 };
+		inline constexpr REL::VariantID LoadTextureData{ 415185, 2277289 };
 		inline constexpr REL::VariantID CreateRasterStateObjects{ 286739, 2277495 };
 		inline constexpr REL::VariantID CreateTextureArrayHelper{ 864559, 2277031 };
 		inline constexpr REL::VariantID RasterStateTable{ 1297949, 2704453 };
@@ -1747,6 +1747,7 @@ namespace RE::ID
 	namespace BSScaleformExternalTexture
 	{
 		inline constexpr REL::VariantID SetTexture{ 119731, 2287494 };
+		inline constexpr REL::VariantID ReleaseTexture{ 651971, 1b1ddf0 };
 	}
 
 	namespace BSScaleformManager
@@ -3292,9 +3293,9 @@ namespace RE::ID
 
 	namespace NiTexture
 	{
-		inline constexpr REL::ID CreateFromPath{ 1071950 };
-		inline constexpr REL::ID CreateFromBinaryStream{ 964969 };
-		inline constexpr REL::ID CreateFromStream{ 685580 };
+		inline constexpr REL::VariantID CreateFromPath{ 1071950, 2270134 };
+		inline constexpr REL::VariantID CreateFromBinaryStream{ 964969, 2270135 };
+		inline constexpr REL::VariantID CreateFromStream{ 685580, 2270136 };
 		inline constexpr REL::VariantID SetAllowDegrade{ 948181, 2270148 };
 	}
 
