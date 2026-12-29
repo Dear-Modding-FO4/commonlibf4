@@ -44,6 +44,20 @@ namespace RE
 		class RHandleType
 		{
 		public:
+			RHandleType& operator=(Entry* a_entry)
+			{
+				using func_t = RHandleType* (*)(RHandleType*, Entry*);
+				static REL::Relocation<func_t> func{ ID::BSTextureDB::RHandleType::Assign };
+				return *func(this, a_entry);
+			}
+
+			void Reset()
+			{
+				if (entry) {
+					*this = nullptr;
+				}
+			}
+
 			// members
 			Entry* entry;  // 0
 		};

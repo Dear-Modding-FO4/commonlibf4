@@ -2085,6 +2085,11 @@ namespace RE::ID
 	{
 		inline constexpr REL::VariantID Request{ 721878, 2274874 };  // path overload
 		inline constexpr REL::VariantID GetTextureFromHandle{ 937036, 2274892 };
+
+		namespace RHandleType
+		{
+			inline constexpr REL::VariantID Assign{ 1452325, 2274911 };
+		}
 	}
 
 	namespace BSTextureStreamer
