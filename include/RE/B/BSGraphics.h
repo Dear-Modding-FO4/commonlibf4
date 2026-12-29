@@ -353,6 +353,20 @@ namespace RE
 		static_assert(offsetof(Texture, creationFrame) == 0x38);
 		static_assert(offsetof(Texture, minLOD) == 0x3C);
 
+		inline Texture* CreateTexture(TextureHeader& a_header, bool a_srgb)
+		{
+			using func_t = decltype(&CreateTexture);
+			static REL::Relocation<func_t> func{ ID::BSGraphics::CreateTexture };
+			return func(a_header, a_srgb);
+		}
+
+		inline void LoadTextureData(Texture* a_texture, char* a_data, std::uint32_t a_size, std::uint32_t a_mipLevel)
+		{
+			using func_t = decltype(&LoadTextureData);
+			static REL::Relocation<func_t> func{ ID::BSGraphics::LoadTextureData };
+			return func(a_texture, a_data, a_size, a_mipLevel);
+		}
+
 		class ConstantGroup
 		{
 		public:
