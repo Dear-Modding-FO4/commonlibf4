@@ -9,6 +9,20 @@ namespace RE
 	public:
 		constexpr BSNonReentrantSpinLock() noexcept {}  // NOLINT(modernize-use-equals-default)
 
+		// The engine inlines both; unlock is its exchange to 0.
+		[[nodiscard]] bool try_lock()
+		{
+			REX::TAtomicRef value{ lock };
+			std::uint32_t   expected{ 0 };
+			return value.compare_exchange_strong(expected, 1);
+		}
+
+		void unlock()
+		{
+			REX::TAtomicRef value{ lock };
+			value.exchange(0);
+		}
+
 		// members
 		std::uint32_t lock{ 0 };  // 0
 	};
