@@ -126,6 +126,14 @@ namespace RE
 			return func(this, a_out, std::addressof(a_blend), a_flash);
 		}
 
+		// Null, or the template that replaces the cell's lighting in this room.
+		BGSLightingTemplate* GetCurrentRoomLightingTemplate()
+		{
+			using func_t = decltype(&Sky::GetCurrentRoomLightingTemplate);
+			static REL::Relocation<func_t> func{ ID::Sky::GetCurrentRoomLightingTemplate };
+			return func(this);
+		}
+
 		void GetGodraysSettings(NVGodrays::MediumSettings* a_medium, NVGodrays::PostprocessSettings* a_postprocess)
 		{
 			using func_t = decltype(&Sky::GetGodraysSettings);

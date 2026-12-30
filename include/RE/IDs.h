@@ -3857,6 +3857,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID UpdateColors{ 1037177, 2208849 };
 		inline constexpr REL::VariantID SetColor{ 1447162, 2208855 };
 		inline constexpr REL::VariantID GetGodraysSettings{ 1156439, 2208841 };
+		inline constexpr REL::VariantID GetCurrentRoomLightingTemplate{ 510418, 2208922 };
 		inline constexpr REL::VariantID SunGlareColor{ 934365, 2712687 };
 		inline constexpr REL::VariantID UpdateWeather{ 1278859, 2208848 };
 		inline constexpr REL::VariantID UpdateFog{ 153929, 2208850 };
