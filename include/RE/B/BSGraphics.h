@@ -343,13 +343,16 @@ namespace RE
 			REX::W32::ID3D11UnorderedAccessView* uaView;         // 10
 			std::byte                            pad18[0x10];    // 18
 			TextureHeader                        header;         // 28 - format is the created DXGI format
-			std::byte                            pad30[0x8];     // 30
+			std::uint32_t                        pendingUploads; // 30 - requests the resource creator has not consumed
+			std::uint32_t                        refCount;       // 34
 			std::uint32_t                        creationFrame;  // 38 - State frameCount stamped at allocation
 			std::uint8_t                         minLOD;         // 3C - streamed mip floor, read by SetTexture
 			std::byte                            pad3D[0x3];     // 3D
 		};
 		static_assert(sizeof(Texture) == 0x40);
 		static_assert(offsetof(Texture, header) == 0x28);
+		static_assert(offsetof(Texture, pendingUploads) == 0x30);
+		static_assert(offsetof(Texture, refCount) == 0x34);
 		static_assert(offsetof(Texture, creationFrame) == 0x38);
 		static_assert(offsetof(Texture, minLOD) == 0x3C);
 

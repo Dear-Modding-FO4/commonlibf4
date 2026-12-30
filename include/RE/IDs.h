@@ -1362,6 +1362,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID RasterStateTable{ 1297949, 2704453 };
 		inline constexpr REL::VariantID SamplerStateTable{ 44312, 2704455 };
 		inline constexpr REL::VariantID UnregisterD3DTexture{ 602032, 2277288 };
+		inline constexpr REL::VariantID WaitTextureUntilReady{ 1057917, 2276806 };
 		inline constexpr REL::VariantID D3DDevice{ 1454788, 2704430 };
 		inline constexpr REL::VariantID CreateInputLayout{ 578780, 2277009 };
 
