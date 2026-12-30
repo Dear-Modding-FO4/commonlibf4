@@ -3859,6 +3859,8 @@ namespace RE::ID
 		inline constexpr REL::VariantID SunGlareColor{ 934365, 2712687 };
 		inline constexpr REL::VariantID UpdateWeather{ 1278859, 2208848 };
 		inline constexpr REL::VariantID UpdateFog{ 153929, 2208850 };
+		inline constexpr REL::VariantID UpdateWind{ 1107667, 2208851 };
+		inline constexpr REL::VariantID ShaderWindAngle{ 1004883, 2712459 };
 		inline constexpr REL::VariantID UpdateSound{ 361549, 2208852 };
 	}
 
