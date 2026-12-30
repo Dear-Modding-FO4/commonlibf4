@@ -43,6 +43,9 @@ namespace RE
 		enum class Flags
 		{
 			kNone = 0,
+			// Sky::Update rebuilds clouds, precipitation and effects, then clears both.
+			kWeatherChanged = 1 << 0,
+			kWeatherForced = 1 << 1,
 			kAccelerateWeather = 1 << 3,
 			kFastTravel = 1 << 4,
 			kHideSky = 1 << 7,

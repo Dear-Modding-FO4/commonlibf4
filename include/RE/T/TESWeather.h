@@ -42,6 +42,7 @@ namespace RE
 			kAmbient = 3,
 			kSunlight = 4,
 			kSun = 5,
+			kStars = 6,
 			kSkyLower = 7,
 			kHorizon = 8,
 			kEffectLighting = 9,
