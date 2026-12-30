@@ -41,7 +41,7 @@ namespace RE
 			return *value;
 		}
 
-		BSParticleShaderCubeEmitter*  emitter;                    // 70 - pointee type is unestablished
+		BSParticleShaderCubeEmitter*  emitter;                    // 70 - rain and snow only
 		NiColor*                      externalEmittance;          // 78 - borrowed storage
 		std::uint32_t                 baseTextureIndex;           // 80
 	};

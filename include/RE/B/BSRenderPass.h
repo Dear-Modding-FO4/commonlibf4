@@ -45,7 +45,7 @@ namespace RE
 		BSRenderPass*                              batchNext;                // 40, batch/persistent replay chain
 		std::uint32_t                              passEnum;                 // 48
 		std::uint8_t                               passType;                 // 4C
-		std::uint8_t                               unk4D;                    // 4D
+		std::uint8_t                               weatherDrawIndex;         // 4D, for rain and snow
 		std::int8_t                                lodMode;                  // 4E
 		std::uint8_t                               unk4F;                    // 4F
 		std::uint8_t                               numLights;                // 50
@@ -53,7 +53,7 @@ namespace RE
 	};
 	static_assert(offsetof(BSRenderPass, sceneLights) == 0x30);
 	static_assert(offsetof(BSRenderPass, passEnum) == 0x48);
-	static_assert(offsetof(BSRenderPass, unk4D) == 0x4D);
+	static_assert(offsetof(BSRenderPass, weatherDrawIndex) == 0x4D);
 	static_assert(offsetof(BSRenderPass, lodMode) == 0x4E);
 	static_assert(offsetof(BSRenderPass, unk4F) == 0x4F);
 	static_assert(offsetof(BSRenderPass, numLights) == 0x50);

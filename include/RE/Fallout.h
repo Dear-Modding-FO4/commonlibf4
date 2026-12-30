@@ -449,6 +449,8 @@
 #include "RE/B/BSOcclusionShape.h"
 #include "RE/B/BSPackedTaskQueue.h"
 #include "RE/B/BSParticleShader.h"
+#include "RE/B/BSParticleShaderCubeEmitter.h"
+#include "RE/B/BSParticleShaderEmitter.h"
 #include "RE/B/BSPathingActorAttributes.h"
 #include "RE/B/BSPathingAvoidNode.h"
 #include "RE/B/BSPathingAvoidNodeArray.h"

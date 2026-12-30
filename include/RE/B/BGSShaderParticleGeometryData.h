@@ -8,6 +8,9 @@
 
 namespace RE
 {
+	class BSGeometry;
+	class NiCamera;
+
 	class __declspec(novtable) BGSShaderParticleGeometryData :
 		public TESForm  // 00
 	{
@@ -38,6 +41,15 @@ namespace RE
 			kBoxSize = 10,
 			kParticleDensity = 11
 		};
+
+		// Density arrives pre-faded; either wind argument at -1 keeps the old wind.
+		static void UpdateShaderGeometry(BSGeometry* a_geometry, NiCamera* a_camera, float a_seconds, float a_boxSize,
+			float a_density, float a_windSpeed, float a_windAngle)
+		{
+			using func_t = decltype(&BGSShaderParticleGeometryData::UpdateShaderGeometry);
+			static REL::Relocation<func_t> func{ ID::BGSShaderParticleGeometryData::UpdateShaderGeometry };
+			return func(a_geometry, a_camera, a_seconds, a_boxSize, a_density, a_windSpeed, a_windAngle);
+		}
 
 		// members
 		BSTArray<SETTING_VALUE> data;             // 20

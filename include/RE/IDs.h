@@ -863,6 +863,11 @@ namespace RE::ID
 		inline constexpr REL::VariantID EventIndex{ 1453033, 2663423 };
 	}
 
+	namespace BGSShaderParticleGeometryData
+	{
+		inline constexpr REL::VariantID UpdateShaderGeometry{ 664025, 2199832 };
+	}
+
 	namespace BGSStartQuestEvent
 	{
 		inline constexpr REL::VariantID EventIndex{ 1429380, 2663429 };
