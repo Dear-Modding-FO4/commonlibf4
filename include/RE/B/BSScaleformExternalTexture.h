@@ -10,7 +10,7 @@ namespace RE
 	class BSScaleformExternalTexture
 	{
 	public:
-		void SetTexture(NiTexture* a_texture)
+		bool SetTexture(NiTexture* a_texture)
 		{
 			using func_t = decltype(&BSScaleformExternalTexture::SetTexture);
 			static REL::Relocation<func_t> func{ ID::BSScaleformExternalTexture::SetTexture };

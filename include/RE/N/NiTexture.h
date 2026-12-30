@@ -8,7 +8,7 @@
 namespace RE
 {
 	class BSResourceNiBinaryStream;
-	
+
 	namespace BSGraphics
 	{
 		class Texture;
