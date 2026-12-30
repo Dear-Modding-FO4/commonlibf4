@@ -2335,6 +2335,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID QGeometryListCullingProcess{ 1302830, 2318325 };
 
 		inline constexpr REL::VariantID SetDoTiledLighting{ 716351, 2318370 };
+		inline constexpr REL::VariantID SetGodraySettings{ 822998, 2318367 };
 		inline constexpr REL::VariantID LightUpdate{ 102390, 2318287 };
 		inline constexpr REL::VariantID MainAccum{ 718911, 2318292 };
 		inline constexpr REL::VariantID BuildSceneLists{ 1138818, 2318289 };

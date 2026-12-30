@@ -1,6 +1,7 @@
 #pragma once
 
 #include "RE/B/BSTArray.h"
+#include "RE/N/NVGodrays.h"
 
 namespace RE
 {
@@ -39,6 +40,14 @@ namespace RE
 			using func_t = decltype(&SetDoTiledLighting);
 			static REL::Relocation<func_t> func{ ID::DrawWorld::SetDoTiledLighting };
 			func(a_enabled);
+		}
+
+		// Copies the medium and intensity that the next frames' godrays use.
+		inline void SetGodraySettings(const NVGodrays::MediumSettings* a_medium, const NVGodrays::PostprocessSettings* a_postprocess)
+		{
+			using func_t = decltype(&DrawWorld::SetGodraySettings);
+			static REL::Relocation<func_t> func{ ID::DrawWorld::SetGodraySettings };
+			func(a_medium, a_postprocess);
 		}
 
 		inline void LightUpdate()

@@ -4,6 +4,7 @@
 #include "RE/B/BSSimpleList.h"
 #include "RE/B/BSTArray.h"
 #include "RE/B/BSTTuple.h"
+#include "RE/N/NVGodrays.h"
 #include "RE/N/NiColor.h"
 #include "RE/N/NiPointer.h"
 #include "RE/S/SkyEffectController.h"
@@ -122,6 +123,13 @@ namespace RE
 			return func(this, a_out, std::addressof(a_blend), a_flash);
 		}
 
+		void GetGodraysSettings(NVGodrays::MediumSettings* a_medium, NVGodrays::PostprocessSettings* a_postprocess)
+		{
+			using func_t = decltype(&Sky::GetGodraysSettings);
+			static REL::Relocation<func_t> func{ ID::Sky::GetGodraysSettings };
+			return func(this, a_medium, a_postprocess);
+		}
+
 		void ResetWeather()
 		{
 			using func_t = decltype(&Sky::ResetWeather);
@@ -135,6 +143,13 @@ namespace RE
 			using func_t = decltype(&Sky::SetWeather);
 			static REL::Relocation<func_t> func{ ID::Sky::SetWeather };
 			return func(this, a_weather, a_override, a_accelerate);
+		}
+
+		void Update(float a_secondsPassed)
+		{
+			using func_t = decltype(&Sky::Update);
+			static REL::Relocation<func_t> func{ ID::Sky::Update };
+			return func(this, a_secondsPassed);
 		}
 
 		// members
