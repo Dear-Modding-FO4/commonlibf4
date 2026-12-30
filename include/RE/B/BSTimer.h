@@ -58,6 +58,12 @@ namespace RE
 			return *value;
 		}
 
+		[[nodiscard]] static float QRealTimeDelta()
+		{
+			static REL::Relocation<float*> value{ ID::BSTimer::RealTimeDelta };
+			return *value;
+		}
+
 		[[nodiscard]] static float QGlobalTimeMultiplier()
 		{
 			static REL::Relocation<float*> value{ ID::BSTimer::QGlobalTimeMultiplier };

@@ -27,6 +27,13 @@ namespace RE
 			return func(this, a_markerID);
 		}
 
+		void OnRightStickInput(float a_x, float a_y)
+		{
+			using func_t = decltype(&PipboyMapMenu::OnRightStickInput);
+			static REL::Relocation<func_t> func{ ID::PipboyMapMenu::OnRightStickInput };
+			return func(this, a_x, a_y);
+		}
+
 		// members
 		BSScaleformExternalTexture worldMapTexture;                 // 18
 		Scaleform::GFx::Value      mapPageObj;                      // 30

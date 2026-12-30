@@ -2238,6 +2238,11 @@ namespace RE::ID
 		inline constexpr REL::VariantID CalcResistedPercentage{ 420470, 2209007 };
 	}
 
+	namespace CombatManager
+	{
+		inline constexpr REL::VariantID ShouldPlayCombatMusic{ 1280640, 2240017 };
+	}
+
 	namespace CombatUtilities
 	{
 		inline constexpr REL::VariantID CalculateProjectileLOS1{ 798616, 2240617 };
@@ -3435,6 +3440,7 @@ namespace RE::ID
 	namespace PipboyMapMenu
 	{
 		inline constexpr REL::VariantID CheckFastTravel{ 465406, 2224072 };
+		inline constexpr REL::VariantID OnRightStickInput{ 623399, 2224089 };
 		inline constexpr REL::VariantID UpdateData{ 92696, 2224074 };
 	}
 
@@ -3852,6 +3858,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID SunGlareColor{ 934365, 2712687 };
 		inline constexpr REL::VariantID UpdateWeather{ 1278859, 2208848 };
 		inline constexpr REL::VariantID UpdateFog{ 153929, 2208850 };
+		inline constexpr REL::VariantID UpdateSound{ 361549, 2208852 };
 	}
 
 	namespace SlowTimeEffect
@@ -4962,6 +4969,7 @@ namespace RE::ID
 
 	namespace SkySound
 	{
+		inline constexpr REL::VariantID HandleCheckTime{ 429989, 2208832 };
 		inline constexpr REL::VariantID Play{ 1480842, 2208833 };
 	}
 }
