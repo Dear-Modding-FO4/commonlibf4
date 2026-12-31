@@ -2913,7 +2913,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID Copy{ 1386071, 2316602 };
 		inline constexpr REL::VariantID RenderEffectTexture{ 788799, 2316599 };
 		inline constexpr REL::VariantID Gamma{ 1559229, 2316604 };
-		inline constexpr REL::VariantID RenderEffect__ImageSpaceEffectPtr_int_int_ImageSpaceEffectParamPtr{ 325252, 2316595 };
+		inline constexpr REL::VariantID RenderEffect__ImageSpaceEffectPtr_int_int_ImageSpaceEffectParamPtr{ 325252, 2316595 };  // NG/AE resolve to the enum overload
 		inline constexpr REL::VariantID RenderEndOfFrameEffects{ 1576016, 2316594 };
 		inline constexpr REL::VariantID UpdateDynamicGeometry{ 322222, 2316605 };
 	}
@@ -3062,7 +3062,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID StartTestingLoadMenu{ 933696, 2249224 };
 		inline constexpr REL::VariantID PopulateLoadScreens{ 316170, 2249232 };
 		inline constexpr REL::VariantID CollectLoadScreens{ 259735, 2249240 };  // OG never calls it; hooks fire on NG/AE only
-		inline constexpr REL::VariantID ProcessMessage{ 991513, 2249217 };      // NG/AE only
+		inline constexpr REL::VariantID ProcessMessage{ 991513, 2249217 };
 		inline constexpr REL::VariantID Render{ 135719, 2249225 };
 	}
 
