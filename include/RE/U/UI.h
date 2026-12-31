@@ -138,6 +138,14 @@ namespace RE
 			return func(this);
 		}
 
+		// Counts a menu in or out of the pause; the menu must be on the stack.
+		void UpdateMenuMode(const BSFixedString& a_menu, bool a_pausesGame)
+		{
+			using func_t = decltype(&UI::UpdateMenuMode);
+			static REL::Relocation<func_t> func{ ID::UI::UpdateMenuMode };
+			return func(this, a_menu, a_pausesGame);
+		}
+
 		template <class T>
 		void UnregisterSink(BSTEventSink<T>* a_sink)
 		{
