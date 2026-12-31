@@ -420,6 +420,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID InitializeNonSkinnedDecal{ 1228078, 2193650 };
 		inline constexpr REL::VariantID ProcessQueuedSkinnedDecals{ 171892, 2193652 };
 		inline constexpr REL::VariantID UpdateDecals{ 423727, 2193653 };
+		inline constexpr REL::VariantID InitializeSkinnedDecal__DECAL_CREATION_DATARef{ 451104, 2193651 };
 	}
 
 	namespace BGSDefaultObject
@@ -807,6 +808,8 @@ namespace RE::ID
 		inline constexpr REL::VariantID QueueSaveLoadTask{ 1487308, 2228080 };
 		inline constexpr REL::VariantID SaveGame{ 954817, 2228036 };
 		inline constexpr REL::VariantID Autosave{ 1280471, 2228043 };
+		inline constexpr REL::VariantID BufferSceneScreenShot{ 1234898, 2228079 };
+		inline constexpr REL::VariantID UpdateQueuedTasks{ 927422, 2228083 };
 	}
 
 	namespace BGSSaveLoadUtilities
@@ -866,6 +869,7 @@ namespace RE::ID
 	namespace BGSShaderParticleGeometryData
 	{
 		inline constexpr REL::VariantID UpdateShaderGeometry{ 664025, 2199832 };
+		inline constexpr REL::VariantID CreateShaderGeometry{ 1333148, 2199831 };
 	}
 
 	namespace BGSStartQuestEvent
@@ -922,6 +926,7 @@ namespace RE::ID
 	{
 		// NG/AE inline the callback into the enclosing resource-cache iteration.
 		inline constexpr REL::VariantID WaterRegistration{ 748921, 2213558 };
+		inline constexpr REL::VariantID entryDB{ 1136416, 2693272, 4800564 };
 	}
 
 	namespace BGSTypedFormValuePair
@@ -947,6 +952,9 @@ namespace RE::ID
 		inline constexpr REL::VariantID Update{ 1011681, 2213602 };
 		inline constexpr REL::VariantID SetNeedsImmediateUpdate{ 915544, 2213605 };
 		inline constexpr REL::VariantID RunUpdate{ 226343, 2213633 };
+		inline constexpr REL::VariantID FinishAllLoads{ 352916, 2213620 };
+		inline constexpr REL::VariantID Hide{ 567173, 2213614 };
+		inline constexpr REL::VariantID UnloadAll{ 594795, 2213612 };
 	}
 
 	namespace BGSTerrainNode
@@ -961,6 +969,9 @@ namespace RE::ID
 		inline constexpr REL::VariantID LeaveMapMode{ 526056, 2213667 };
 		inline constexpr REL::VariantID Show{ 578083, 2213669 };
 		inline constexpr REL::VariantID CheckNodeVisible{ 322648, 2213677 };
+		inline constexpr REL::VariantID StartFade{ 107144, 2213654 };
+		inline constexpr REL::VariantID StartFadeRecurse{ 359162, 2213655 };
+		inline constexpr REL::VariantID Update{ 921774, 2213650 };
 	}
 
 	namespace bhkCharacterController
@@ -979,6 +990,8 @@ namespace RE::ID
 		inline constexpr REL::VariantID SetMotionType{ 200912, 2277913 };
 		inline constexpr REL::VariantID SetTransform{ 178085, 2277945 };
 		inline constexpr REL::VariantID Getbhk{ 730034, 2277920 };
+		inline constexpr REL::VariantID SetAngularVelocity{ 287752, 2277935 };
+		inline constexpr REL::VariantID SetLinearVelocity{ 301531, 2277933 };
 	}
 
 	namespace bnet
@@ -1000,6 +1013,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID CreateClone{ 84568, 2316407 };
 		inline constexpr REL::VariantID LoadTextureSet{ 410015, 2316425 };
 		inline constexpr REL::VariantID SetLandscapeTextureSet{ 969591, 2316424 };
+		inline constexpr REL::VariantID CreateVatsMaskRenderPass{ 142765, 2316437 };
 	}
 
 	namespace BSLightingShaderMaterialBase
@@ -1040,6 +1054,8 @@ namespace RE::ID
 		inline constexpr REL::VariantID LoadBinary{ 621998, 2316346 };
 		inline constexpr REL::VariantID LoadFromJSONStream{ 656029, 2316348 };
 		inline constexpr REL::VariantID SetupDataLightingShader{ 559354, 2316342 };
+		inline constexpr REL::VariantID ApplyWetnessMaterialData{ 1490879, 2316353 };
+		inline constexpr REL::VariantID SetupShaderFlags{ 1253344, 2316339 };
 	}
 
 	namespace BSShaderMaterial
@@ -1098,6 +1114,8 @@ namespace RE::ID
 		inline constexpr REL::VariantID SetCollisionGroup{ 717116, 2277722 };
 		inline constexpr REL::VariantID SetDismemberedLimb{ 1566977, 2277726 };
 		inline constexpr REL::VariantID SetMotion{ 357289, 2277723 };
+		inline constexpr REL::VariantID SetDeltaTime{ 12890, 2277709 };
+		inline constexpr REL::VariantID Update{ 1395106, 2277710 };
 	}
 
 	namespace BipedAnim
@@ -1111,6 +1129,8 @@ namespace RE::ID
 		inline constexpr REL::VariantID SetObjectGraphVariableInt{ 831035, 2194367 };
 		inline constexpr REL::VariantID Dtor{ 1494601, 2194337 };
 		inline constexpr REL::VariantID RunBiped3DDetach{ 589483, 2194341 };
+		inline constexpr REL::VariantID ApplySkinnedObjects{ 224320, 2194381 };
+		inline constexpr REL::VariantID HideShowSkinParts{ 580514, 2194385 };
 	}
 
 	namespace BIPOBJECT
@@ -1189,6 +1209,7 @@ namespace RE::ID
 	namespace BSCullingGroup
 	{
 		inline constexpr REL::VariantID Add{ 1175493, 2275917 };
+		inline constexpr REL::VariantID AccumulatePasses{ 626862, 2275919 };
 	}
 
 	namespace BSCullingProcess
@@ -1202,6 +1223,8 @@ namespace RE::ID
 		inline constexpr REL::VariantID CreateBufferRequested{ 1579954, 2277441 };
 		inline constexpr REL::VariantID ReleaseBufferRequested{ 1283253, 2277450 };
 		inline constexpr REL::VariantID D3DBufferHeap_Dtor{ 44971, 2277467 };
+		inline constexpr REL::VariantID CreateTextureRequested{ 1165600, 2277444 };
+		inline constexpr REL::VariantID CreateUAVRequested__BSGraphics_TexturePtr{ 937715, 2277449 };
 	}
 
 	namespace BSDeferredDecal::BSDFDecal
@@ -1212,6 +1235,7 @@ namespace RE::ID
 	namespace BSDFCompositeShader
 	{
 		inline constexpr REL::VariantID SetupDecalGeometry{ 1107481, 2318629 };
+		inline constexpr REL::VariantID SetupGeometry{ 46377, 2318628 };
 	}
 
 	namespace BSDFCompositeShaderEnvmapAccumulator
@@ -1231,6 +1255,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID SetupGeometry{ 478025, 2318500 };
 		inline constexpr REL::VariantID CreateCommandBuffer{ 1285447, 2318501 };
 		inline constexpr REL::VariantID RestoreGeometry{ 1424400, 2318502 };
+		inline constexpr REL::VariantID Singleton{ 363334, 2712985 };
 	}
 
 	namespace BSDFTiledLighting
@@ -1243,6 +1268,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID LightBuffers{ 489494, 2713003 };
 		inline constexpr REL::VariantID ComputeShaderDeferredTiledLightingSetting{ 1268028, 2677971, 4784639 };
 		inline constexpr REL::VariantID TiledLightingMinLightsSetting{ 343723, 2677973, 4784641 };
+		inline constexpr REL::VariantID InitSDM{ 186923, 2318543 };
 	}
 
 	namespace BSDynamicTriShape
@@ -1370,6 +1396,13 @@ namespace RE::ID
 		inline constexpr REL::VariantID WaitTextureUntilReady{ 1057917, 2276806 };
 		inline constexpr REL::VariantID D3DDevice{ 1454788, 2704430 };
 		inline constexpr REL::VariantID CreateInputLayout{ 578780, 2277009 };
+		inline constexpr REL::VariantID AllocateAndMapDynamicVertexBuffer{ 776150, 2277010 };
+		inline constexpr REL::VariantID CreateAlphaBlendStateObjects{ 399813, 2277493 };
+		inline constexpr REL::VariantID CreateConstantBuffers{ 1309449, 2277021 };
+		inline constexpr REL::VariantID InitD3D{ 1106221, 2277024 };
+		inline constexpr REL::VariantID InitOcclusionQueries{ 121769, 2277025 };
+		inline constexpr REL::VariantID InitWindows{ 193854, 2277020 };
+		inline constexpr REL::VariantID DepthStencilStateTable{ 969201, 2704436 };
 
 		namespace Renderer
 		{
@@ -1428,6 +1461,12 @@ namespace RE::ID
 			inline constexpr REL::VariantID DrawDynamicLineShape{ 1140761, 2276866 };
 			inline constexpr REL::VariantID CreateIndexBuffer{ 1071944, 2276871 };
 			inline constexpr REL::VariantID GetOcclusionQueryResults{ 1030798, 2276965 };
+			inline constexpr REL::VariantID CreateTextureFromBuffer{ 1249629, 2276917 };
+			inline constexpr REL::VariantID SetPerFrameConstants{ 1434298, 2276957 };
+			inline constexpr REL::VariantID UnmapDynamicLineShapeDynamicData{ 529380, 2276865 };
+			inline constexpr REL::VariantID UnmapDynamicTriShapeDynamicData{ 719235, 2276856 };
+			inline constexpr REL::VariantID UpdateViewPort{ 689998, 2276826 };
+			inline constexpr REL::VariantID AlphaBlendStates{ 1256823, 2704454 };
 		}
 
 		namespace RenderTargetManager
@@ -1446,6 +1485,8 @@ namespace RE::ID
 			inline constexpr REL::VariantID AcquireRenderTarget{ 1468639, 2277219 };
 			inline constexpr REL::VariantID ReleaseRenderTarget{ 1374956, 2277220 };
 			inline constexpr REL::VariantID QShadowMapArrayDepthStencil{ 638475, 2277185, 2277185 };
+			inline constexpr REL::VariantID CopyRenderTargetToTexture{ 1561984, 2277216 };
+			inline constexpr REL::VariantID SaveRenderTargetToFile{ 1216468, 2277214 };
 		}
 
 		namespace State
@@ -1453,6 +1494,7 @@ namespace RE::ID
 			inline constexpr REL::VariantID Singleton{ 600795, 2704621 };
 			inline constexpr REL::VariantID UpdateTemporalData{ 376068, 2277095 };
 			inline constexpr REL::VariantID SetCameraData{ 185153, 2277087 };
+			inline constexpr REL::VariantID CreateDefaultTextures{ 1432129, 2277093 };
 		}
 
 		namespace Utility
@@ -1465,6 +1507,8 @@ namespace RE::ID
 			inline constexpr REL::VariantID CalculateBoneMatrices{ 795227, 2277105 };
 			inline constexpr REL::VariantID ApplySkinningToGeometry{ 44611, 2277131 };
 			inline constexpr REL::VariantID CreateTriShape{ 217367, 2277108 };
+			inline constexpr REL::VariantID CombineIntoCombinedTriShapes{ 1148525, 2277141 };
+			inline constexpr REL::VariantID PrepareSkinningData{ 821593, 2277148 };
 		}
 
 		inline constexpr REL::VariantID GetRendererData{ 1235449, 2704429 };
@@ -1480,6 +1524,12 @@ namespace RE::ID
 		namespace RendererShadowState
 		{
 			inline constexpr REL::VariantID Invalidate{ 1244391, 2277078 };
+		}
+
+		namespace Context
+		{
+			inline constexpr REL::VariantID GetConstantBuffer__BSGraphics_PixelShaderPtr_BSGraphics_ConstantGroupLevel{ 339438, 2276809 };
+			inline constexpr REL::VariantID GetConstantBuffer__BSGraphics_VertexShaderPtr_BSGraphics_ConstantGroupLevel{ 1137443, 2276808 };
 		}
 	}
 
@@ -1499,6 +1549,8 @@ namespace RE::ID
 		inline constexpr REL::VariantID RenderLensFlare{ 676108, 2317547 };
 		inline constexpr REL::VariantID SolarRenderData{ 775651, 2712675 };
 		inline constexpr REL::VariantID SpriteGeometry{ 1167540, 2712682 };
+		inline constexpr REL::VariantID RenderLensFlareSprite{ 1571940, 2317554 };
+		inline constexpr REL::VariantID SetupLensFlareSprite{ 815057, 2317553 };
 	}
 
 	namespace BSInputDeviceManager
@@ -1550,6 +1602,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID GetFlattenedBoneReference{ 73083, 2270469 };
 		inline constexpr REL::VariantID MakeBonesReal{ 497936, 2270470 };
 		inline constexpr REL::VariantID UpdateModelBound{ 1084965, 2270467 };
+		inline constexpr REL::VariantID LinkObject{ 183250, 2270459 };
 	}
 
 	namespace BSModelDB
@@ -1584,6 +1637,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID IsCellVisibilityActive{ 708710, 2317378 };
 		inline constexpr REL::VariantID RegisterDynamicObject{ 272586, 2317373 };
 		inline constexpr REL::VariantID UnregisterDynamicObject{ 697930, 2317374 };
+		inline constexpr REL::VariantID Update{ 1122344, 2317375 };
 	}
 
 	namespace Umbra::OcclusionBuffer
@@ -1610,6 +1664,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID SetTempDisabled{ 1263609, 2317326 };
 		inline constexpr REL::VariantID TrackVisibility{ 1167260, 2317331 };
 		inline constexpr REL::VariantID UpdateIDto3DMap{ 1162647, 2317305 };
+		inline constexpr REL::VariantID TrackVisibility__NiAVObjectPtr{ 1197955, 2317321 };
 	}
 
 	namespace BSPointerHandle
@@ -1864,6 +1919,8 @@ namespace RE::ID
 		inline constexpr REL::VariantID Ctor{ 690952, 2317851 };
 		inline constexpr REL::VariantID EvaluateSunOcclusionResults{ 223119, 2317902 };
 		inline constexpr REL::VariantID ResetSunOcclusion{ 371166, 2317889 };
+		inline constexpr REL::VariantID FinishAccumulating_Standard_PreResolveDepth{ 1361560, 2317869 };
+		inline constexpr REL::VariantID RegisterObject_VatsMask{ 525618, 2317863 };
 	}
 
 	namespace BSShaderData
@@ -1898,6 +1955,8 @@ namespace RE::ID
 		inline constexpr REL::VariantID ReceiverSecondSampleMultiplier{ 1251828, 2678302, 4784970 };
 		inline constexpr REL::VariantID GetFogProperty{ 497748, 2316548 };
 		inline constexpr REL::VariantID SetDirectionalAmbientColors{ 1427080, 2316552 };
+		inline constexpr REL::VariantID ClearAllRenderPasses{ 771715, 2316562 };
+		inline constexpr REL::VariantID ReceiverBiasMultiplier{ 96000, 2713321 };
 		namespace State
 		{
 			inline constexpr REL::VariantID Singleton{ 1327069, 2712479 };
@@ -1963,6 +2022,8 @@ namespace RE::ID
 	{
 		inline constexpr REL::VariantID Ctor{ 162780, 2319304 };
 		inline constexpr REL::VariantID RenderShadowMap{ 1144068, 2319309 };
+		inline constexpr REL::VariantID AccumulateShadowMap{ 998671, 2319308 };
+		inline constexpr REL::VariantID CachedOrthoFilterIndex{ 139786, 2678290, 4784958 };
 	}
 
 	namespace BSShadowParabolicLight
@@ -2072,6 +2133,7 @@ namespace RE::ID
 	{
 		inline constexpr REL::VariantID Ctor{ 907593, 2212074 };
 		inline constexpr REL::VariantID DecalProjection{ 825090, 2212077 };
+		inline constexpr REL::VariantID SkinningCS{ 1104765, 2212076 };
 	}
 
 	namespace BSTempEffectWeaponBlood
@@ -2124,6 +2186,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID QGlobalTimeMultiplierTarget{ 1266509, 2666308 };
 		inline constexpr REL::VariantID SetGlobalTimeMultiplier{ 1419977, 2267970 };
 		inline constexpr REL::VariantID RealTimeDelta{ 1013228, 2703182 };
+		inline constexpr REL::VariantID Update{ 462873, 2267969 };
 	}
 
 	namespace BSTSmallIndexScatterTable
@@ -2164,6 +2227,8 @@ namespace RE::ID
 		inline constexpr REL::VariantID ConvertHalfToFloat{ 1502141, 2195843 };
 		inline constexpr REL::VariantID GetObjectByName{ 843650, 2274841 };
 		inline constexpr REL::VariantID GetFlattenedBoneTree{ 1539401, 2274858 };
+		inline constexpr REL::VariantID ConvertFloatToHalf__void{ 1317445, 2274851 };
+		inline constexpr REL::VariantID ConvertHalfToFloat__void{ 174313, 2274852 };
 	}
 
 	namespace BSVisit
@@ -2275,6 +2340,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID GetPickRefs{ 875116, 2701391 };
 		inline constexpr REL::VariantID SetCurrentPickREFR{ 79066, 2248551 };
 		inline constexpr REL::VariantID DisplayRef{ 1107782, 2248550 };
+		inline constexpr REL::VariantID Call{ 809819, 2248536 };
 	}
 
 	namespace ConsoleLog
@@ -2369,6 +2435,19 @@ namespace RE::ID
 		inline constexpr REL::VariantID FocusAdmittedCount{ 174862, 2712863 };
 		inline constexpr REL::VariantID RefractionTargetInitialized{ 1192956, 2713323 };
 		inline constexpr REL::VariantID End{ 200894, 2318320 };
+		inline constexpr REL::VariantID DoUmbraQuery{ 1264353, 2318291 };
+		inline constexpr REL::VariantID Imagespace{ 587723, 2318318 };
+		inline constexpr REL::VariantID MainRenderSetup{ 339369, 2318298 };
+		inline constexpr REL::VariantID NotifyDoneRendering{ 414547, 2318317 };
+		inline constexpr REL::VariantID RenderDeferredDecals{ 223495, 2318310 };
+		inline constexpr REL::VariantID Camera{ 1444212, 2712877 };
+		inline constexpr REL::VariantID GeometryListCullingProcess{ 865470, 2712909 };
+		inline constexpr REL::VariantID cameraNear{ 57985, 2712882 };
+		inline constexpr REL::VariantID focusShadowBudget{ 1537643, 2712861 };
+		inline constexpr REL::VariantID focusWrapperArray{ 1318040, 2712860 };
+		inline constexpr REL::VariantID kCullingGroup{ 1117782, 2677980, 4784648 };
+		inline constexpr REL::VariantID mainDirectionalShadowEnabled{ 241042, 2677961, 4784629 };
+		inline constexpr REL::VariantID visibilityCamera{ 81406, 2712878 };
 	}
 
 	namespace DynamicNavmesh
@@ -2556,6 +2635,7 @@ namespace RE::ID
 	{
 		inline constexpr REL::VariantID Get{ 1330136, 2194566 };
 		inline constexpr REL::VariantID PerformQueuedCellAttachDetach{ 833533, 2194587 };
+		inline constexpr REL::VariantID UpdateManagedNodesJob{ 871584, 2194589 };
 	}
 
 	namespace HitData
@@ -2657,6 +2737,9 @@ namespace RE::ID
 		inline constexpr REL::VariantID SetBodyLinearVelocity{ 1552859, 2277671 };
 		inline constexpr REL::VariantID SetBodyStatic{ 1058828, 2277683 };
 		inline constexpr REL::VariantID SetBodyVelocity{ 1300379, 2277670 };
+		inline constexpr REL::VariantID ProcessDeferredCommands{ 425828, 2277667 };
+		inline constexpr REL::VariantID markForRead{ 1190448, 2277693 };
+		inline constexpr REL::VariantID markForWrite{ 1017544, 2277691 };
 	}
 
 	namespace hknpWorld
@@ -2792,11 +2875,13 @@ namespace RE::ID
 		inline constexpr REL::VariantID ForceClearAdaptedLight{ 784964, 2712990 };
 		inline constexpr REL::VariantID ResetAdaptedLight{ 1009771, 2712991 };
 		inline constexpr REL::VariantID LuminanceParity{ 1460485, 2712992 };
+		inline constexpr REL::VariantID UpdateParams{ 732562, 2318517 };
 	}
 
 	namespace ImageSpaceEffectPipboyScreen
 	{
 		inline constexpr REL::VariantID PowerArmorPipboy{ 1065542, 2713203 };
+		inline constexpr REL::VariantID Setup{ 496038, 2318904 };
 	}
 
 	namespace ImageSpaceEffectRadialBlur
@@ -2810,6 +2895,8 @@ namespace RE::ID
 		inline constexpr REL::VariantID ResetHistory{ 74875, 2678077, 4784745 };
 		inline constexpr REL::VariantID FilterK{ 975433, 2678078, 4784746 };
 		inline constexpr REL::VariantID BlendCoefficients{ 293982, 2678079, 4784747 };
+		inline constexpr REL::VariantID Render{ 528052, 2318610 };
+		inline constexpr REL::VariantID UpdateParams{ 78547, 2318608 };
 	}
 
 	namespace ImageSpaceEffectVatsTarget
@@ -2825,6 +2912,10 @@ namespace RE::ID
 		inline constexpr REL::VariantID RenderEffect{ 1309722, 2316595 };
 		inline constexpr REL::VariantID Copy{ 1386071, 2316602 };
 		inline constexpr REL::VariantID RenderEffectTexture{ 788799, 2316599 };
+		inline constexpr REL::VariantID Gamma{ 1559229, 2316604 };
+		inline constexpr REL::VariantID RenderEffect__ImageSpaceEffectPtr_int_int_ImageSpaceEffectParamPtr{ 325252, 2316595 };
+		inline constexpr REL::VariantID RenderEndOfFrameEffects{ 1576016, 2316594 };
+		inline constexpr REL::VariantID UpdateDynamicGeometry{ 322222, 2316605 };
 	}
 
 	namespace ImageSpaceModifierInstance
@@ -2858,6 +2949,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID OnSetSafeRect{ 964859, 2287375 };
 		inline constexpr REL::VariantID ProcessScaleformEvent{ 150211, 2287395 };
 		inline constexpr REL::VariantID RefreshPlatform{ 1071829, 2287374 };
+		inline constexpr REL::VariantID IsMenuDisplayEnabled{ 1334632, 2287388 };
 	}
 
 	namespace IOManager
@@ -2893,6 +2985,8 @@ namespace RE::ID
 		namespace Renderer
 		{
 			inline constexpr REL::VariantID RenderPostAA{ 386550, 2222551 };
+			inline constexpr REL::VariantID DrawModel{ 917134, 2222570 };
+			inline constexpr REL::VariantID DrawPostFX{ 878870, 2222569 };
 		}
 	}
 
@@ -2943,6 +3037,9 @@ namespace RE::ID
 		inline constexpr REL::VariantID TESAnimations{ 109842, 2227557 };
 		inline constexpr REL::VariantID Garbage{ 386466, 2718065 };
 		inline constexpr REL::VariantID IO{ 773556, 2227569 };
+		inline constexpr REL::VariantID NonRendersafeAI{ 691099, 2227597 };
+		inline constexpr REL::VariantID ResetDynamicJobLists{ 262742, 2227610 };
+		inline constexpr REL::VariantID pJobListA{ 39562, 2697720 };
 	}
 
 	namespace JobListManager::ServingThread
@@ -2965,7 +3062,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID StartTestingLoadMenu{ 933696, 2249224 };
 		inline constexpr REL::VariantID PopulateLoadScreens{ 316170, 2249232 };
 		inline constexpr REL::VariantID CollectLoadScreens{ 259735, 2249240 };  // OG never calls it; hooks fire on NG/AE only
-		inline constexpr REL::VariantID ProcessMessage{ 0, 2249217 };           // NG/AE only
+		inline constexpr REL::VariantID ProcessMessage{ 991513, 2249217 };      // NG/AE only
 		inline constexpr REL::VariantID Render{ 135719, 2249225 };
 	}
 
@@ -3046,6 +3143,12 @@ namespace RE::ID
 		inline constexpr REL::VariantID UpdateNonRenderSafeAITasks{ 338354, 2228937 };
 		inline constexpr REL::VariantID IsRoomVisible{ 1393094, 2228962 };
 		inline constexpr REL::VariantID DrawWorld_PreRender{ 378257, 2228974 };
+		inline constexpr REL::VariantID HandlePlayerWaitSleep{ 1357884, 2228947 };
+		inline constexpr REL::VariantID OnIdle_AI{ 1293756, 2228921 };
+		inline constexpr REL::VariantID OnIdle_TreeUpdate{ 682707, 2228920 };
+		inline constexpr REL::VariantID OnIdle_UpdateImageSpace{ 1169995, 2228932 };
+		inline constexpr REL::VariantID OnIdle_UpdateTimer{ 1252654, 2228926 };
+		inline constexpr REL::VariantID UpdateSky{ 586224, 2228931 };
 	}
 
 	namespace MapMarkerData
@@ -3187,6 +3290,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID QualitySetting{ 738612, 2678126, 4784794 };
 		inline constexpr REL::VariantID RuntimeDisabled{ 532616, 2713055, 2713055 };
 		inline constexpr REL::VariantID QualityPresets{ 1066080, 2395775, 2395775 };
+		inline constexpr REL::VariantID EndAccumulation{ 557496, 2318641 };
 	}
 
 	namespace NavMeshObstacleCoverManager
@@ -3314,6 +3418,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID CreateFromBinaryStream{ 964969, 2270135 };
 		inline constexpr REL::VariantID CreateFromStream{ 685580, 2270136 };
 		inline constexpr REL::VariantID SetAllowDegrade{ 948181, 2270148 };
+		inline constexpr REL::VariantID CreateEmpty{ 1255534, 2270138 };
 	}
 
 	namespace nsHUDNotifications
@@ -3656,6 +3761,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID Singleton{ 1365745, 2694441, 4801732 };
 		inline constexpr REL::VariantID HidePipboyPAGeometry{ 976332, 2248877 };
 		inline constexpr REL::VariantID ShowPipboyPAGeometry{ 19066, 2248876 };
+		inline constexpr REL::VariantID UpdatePowerArmorHUD{ 1511766, 2248874 };
 	}
 
 	namespace PowerArmorLightData
@@ -3686,6 +3792,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID Direction{ 348873, 2692288, 4799580 };
 		inline constexpr REL::VariantID OcclusionMatrix{ 817636, 2713095 };
 		inline constexpr REL::VariantID Update{ 1298357, 2208820 };
+		inline constexpr REL::VariantID UpdateWetnessEnvMap{ 555621, 2208815 };
 	}
 
 	namespace ProcessLists
@@ -3697,11 +3804,25 @@ namespace RE::ID
 		inline constexpr REL::VariantID NullOutActorInCrimeList{ 1071518, 2234041 };
 		inline constexpr REL::VariantID RequestHighestDetectionLevelAgainstActor{ 1036693, 2234111 };
 		inline constexpr REL::VariantID UpdateProcessLists{ 284022, 2233998 };
+		inline constexpr REL::VariantID ChangeProcessLevelTempList{ 86870, 2233996 };
+		inline constexpr REL::VariantID ProcessInitAnimPositionQueue{ 617549, 2234016 };
+		inline constexpr REL::VariantID ProcessInitPackageLocationsQueue{ 33113, 2234015 };
+		inline constexpr REL::VariantID ProcessSyncPositionQueue{ 524227, 2234017 };
+		inline constexpr REL::VariantID QueueActorProcesses{ 470799, 2234076 };
+		inline constexpr REL::VariantID RunActorPrePhysicsUpdates{ 257062, 2234078 };
+		inline constexpr REL::VariantID UpdateFollowerTempList{ 1361580, 2233997 };
+		inline constexpr REL::VariantID UpdateGlobalEffects{ 75259, 2234091 };
+		inline constexpr REL::VariantID UpdateInterfaceTempEffects{ 1018287, 2234093 };
 	}
 
 	namespace Projectile
 	{
 		inline constexpr REL::VariantID Move{ 627398, 2237050 };
+
+		namespace Manager
+		{
+			inline constexpr REL::VariantID Update{ 846728, 2236941 };
+		}
 	}
 
 	namespace RadioManager
@@ -3842,6 +3963,8 @@ namespace RE::ID
 		inline constexpr REL::VariantID GetLuminanceAtPoint{ 216861, 2317485 };
 		inline constexpr REL::VariantID Ctor{ 1274530, 2317452 };
 		inline constexpr REL::VariantID AddLight_BSLight{ 867668, 2317458 };
+		inline constexpr REL::VariantID SetLocalSunLight{ 855752, 2317479 };
+		inline constexpr REL::VariantID UpdateOcclusionPlaneVisibility{ 1419692, 2317491 };
 	}
 
 	namespace SitWaitMenu
@@ -3928,6 +4051,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID QueueUpdate3D{ 581890, 2229234 };
 		inline constexpr REL::VariantID QueueWeaponFire{ 15449, 2229186 };
 		inline constexpr REL::VariantID TaskUnpackFunc{ 1546751, 2229323 };
+		inline constexpr REL::VariantID QueueBiped3DDetach{ 1076851, 2229191 };
 	}
 
 	namespace TerminalHacked
@@ -3953,6 +4077,8 @@ namespace RE::ID
 		inline constexpr REL::VariantID RemoveCellFromExteriorBuffer{ 246855, 2192096 };
 		inline constexpr REL::VariantID RemoveCellFromInteriorBuffer{ 405704, 2192097 };
 		inline constexpr REL::VariantID GetLoadedAreaRect{ 63069, 2192042 };
+		inline constexpr REL::VariantID RunAnimations{ 1062973, 2192055 };
+		inline constexpr REL::VariantID UpdateCellAnimations{ 480366, 2192029 };
 	}
 
 	namespace TESActivateEvent
@@ -4225,7 +4351,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID GetRegionList{ 1565031, 2200265 };
 		inline constexpr REL::VariantID IncQueuedDistantRefCount{ 519873, 2200423 };
 		inline constexpr REL::VariantID Pick{ 434717, 2200263 };
-		inline constexpr REL::VariantID SetCullCellMarkers{ 797690, 0 };				// AE: inline, use TES::CullMarkers
+		inline constexpr REL::VariantID SetCullCellMarkers{ 797690, 0 };  // AE: inline, use TES::CullMarkers
 		inline constexpr REL::VariantID UpdateAllRefsLoaded{ 374552, 2200415 };
 		inline constexpr REL::VariantID AttatchReference3D{ 125567, 2200620 };
 		inline constexpr REL::VariantID RemoveReference{ 650855, 2200299 };
@@ -4238,6 +4364,15 @@ namespace RE::ID
 		inline constexpr REL::VariantID AttachModels{ 961119, 2200333 };
 		inline constexpr REL::VariantID QReadyToHideLOD{ 717253, 2200386 };
 		inline constexpr REL::VariantID Detach{ 1226169, 2200400 };
+		inline constexpr REL::VariantID AddEmittanceRef{ 1298091, 2200632 };
+		inline constexpr REL::VariantID AttachCombinedObjectArt{ 1491658, 2200254 };
+		inline constexpr REL::VariantID ClearPreCalcedData{ 1444398, 2200368 };
+		inline constexpr REL::VariantID DetachCombinedObjectArt{ 1408530, 2200255 };
+		inline constexpr REL::VariantID ReAddCombinedObjectRefs{ 1214859, 2200246 };
+		inline constexpr REL::VariantID RegisterCombinedObjectVisibility{ 1274329, 2200258 };
+		inline constexpr REL::VariantID RunReferenceMovement{ 1203820, 2200173 };
+		inline constexpr REL::VariantID UpdateFadeNodes{ 332662, 2200294 };
+		inline constexpr REL::VariantID UpdateManagedNodes{ 1459015, 2200172 };
 	}
 
 	namespace TESObjectCONT
@@ -4341,6 +4476,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID DropItemIntoWorld{ 1044135, 2200922 };
 		inline constexpr REL::VariantID RemoveItem{ 943233, 2200919 };
 		inline constexpr REL::VariantID UpdateRefLight{ 1332863, 2200907 };
+		inline constexpr REL::VariantID Disable{ 91408, 2201151 };
 	}
 
 	namespace TESObjectWEAP
@@ -4349,6 +4485,11 @@ namespace RE::ID
 		inline constexpr REL::VariantID GetMeleeAttackSpeed{ 817670, 2198957 };
 		inline constexpr REL::VariantID GetMeleeAttackSpeedLabel{ 178784, 2198959 };
 		inline constexpr REL::VariantID Fire{ 1056037, 2198960 };
+
+		namespace InstanceData
+		{
+			inline constexpr REL::VariantID PostAttach3D{ 1014492, 2198909 };
+		}
 	}
 
 	namespace TESPackageEvent
@@ -4509,6 +4650,9 @@ namespace RE::ID
 		inline constexpr REL::VariantID UpdateWaterDisplacementSimulation{ 1476955, 2213931 };
 		inline constexpr REL::VariantID ComputeWaterVisibility{ 57966, 2213944 };
 		inline constexpr REL::VariantID HideAllDisplacementWater{ 1433745, 2213955 };
+		inline constexpr REL::VariantID SetUnderwaterVariables{ 359081, 2213951 };
+		inline constexpr REL::VariantID ToggleWaterRipples{ 1074671, 2213956 };
+		inline constexpr REL::VariantID UnderwaterFogColor{ 1275467, 2713151 };
 	}
 
 	namespace TESWaterDisplacement
@@ -4530,6 +4674,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID AdjustMapMarkerCoord{ 896772, 2202880 };
 		inline constexpr REL::VariantID CantTravelFrom{ 699981, 2202862 };
 		inline constexpr REL::VariantID FreeLoadedWorldData{ 1459350, 2202855 };
+		inline constexpr REL::VariantID ReleaseCell{ 773166, 2202892 };
 	}
 
 	namespace UI
@@ -4541,6 +4686,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID RegisterMenu{ 1519575, 2284766 };
 		inline constexpr REL::VariantID UpdateControllerType{ 175796, 2284768 };
 		inline constexpr REL::VariantID UpdateMenuMode{ 241336, 2284770 };
+		inline constexpr REL::VariantID ScreenSpace_RenderMenus{ 230711, 2284762 };
 	}
 
 	namespace UIAdvanceMenusFunctionCompleteEvent
@@ -4643,6 +4789,8 @@ namespace RE::ID
 		inline constexpr REL::VariantID UpdateButtonText{ 1089189, 2224992 };
 		inline constexpr REL::VariantID ShouldShowTagForSearch{ 215177, 2225009 };
 		inline constexpr REL::VariantID ProcessMessage{ 1280212, 2224975 };
+		inline constexpr REL::VariantID CacheShaderFXQuadsForRenderer_Impl{ 121552, 2224987 };
+		inline constexpr REL::VariantID TransferCachedShaderFXQuadsForRenderer{ 919435, 2224986 };
 	}
 
 	inline constexpr REL::VariantID NiFree{ 242362, 2268539 };
@@ -4657,6 +4805,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID Update{ 148464, 2209606 };
 		inline constexpr REL::VariantID Singleton{ 328972, 2689029, 4796315 };
 		inline constexpr REL::VariantID UpdateTreeVisibility{ 573555, 2209607 };
+		inline constexpr REL::VariantID UpdateTreeAnimations{ 719066, 2209608 };
 	}
 
 	namespace BSFadeNode
@@ -4681,12 +4830,14 @@ namespace RE::ID
 		inline constexpr REL::VariantID MeshLODExponentScale{ 463159, 2677789, 4784457 };
 		inline constexpr REL::VariantID UpdateFadeAmount{ 928617, 2316463 };
 		inline constexpr REL::VariantID ComputeFadeAmount{ 1040250, 2316481 };
+		inline constexpr REL::VariantID DetermineMeshLODLevel{ 980443, 2316464 };
 	}
 
 	namespace BGSDistantTreeBlock
 	{
 		inline constexpr REL::VariantID TreeTypeCount{ 741953, 2693245, 4800537 };
 		inline constexpr REL::VariantID UpdateShaderProperties{ 630533, 2213465 };
+		inline constexpr REL::VariantID TreeTypes{ 302814, 2693243, 4800535 };
 	}
 
 	namespace BSThreadStagesManager
@@ -4704,11 +4855,13 @@ namespace RE::ID
 		inline constexpr REL::VariantID SetupGeometry{ 1163207, 2318996 };
 		inline constexpr REL::VariantID LandscapeTextureParamsZFlag{ 713352, 2677831, 4784497 };
 		inline constexpr REL::VariantID SetupMaterial{ 1273233, 2318994 };
+		inline constexpr REL::VariantID SetupTechnique{ 371106, 2318993 };
 	}
 
 	namespace BSDistantTreeShader
 	{
 		inline constexpr REL::VariantID Singleton{ 929885, 2713129 };
+		inline constexpr REL::VariantID AtlasHolder{ 1149190, 2713130 };
 	}
 
 	namespace BSLightingShaderPropertyFloatController
@@ -4729,6 +4882,7 @@ namespace RE::ID
 	namespace BSJobs::JobThread
 	{
 		inline constexpr REL::VariantID RunJob{ 194800, 2268899 };
+		inline constexpr REL::VariantID ThreadProc{ 1492866, 2268871 };
 	}
 
 	namespace BSJobs
@@ -4774,6 +4928,7 @@ namespace RE::ID
 	namespace BSParticleSystemManager
 	{
 		inline constexpr REL::VariantID Singleton{ 1354247, 2704309 };
+		inline constexpr REL::VariantID RemoveMasterParticleSystem{ 780260, 2276026 };
 	}
 
 	namespace ImageSpaceEffectRefraction
@@ -4829,6 +4984,7 @@ namespace RE::ID
 	namespace BSGrassShaderProperty
 	{
 		inline constexpr REL::VariantID SetFadeParameters{ 963819, 2317648 };
+		inline constexpr REL::VariantID Ctor{ 1509949, 2317645 };
 	}
 
 	namespace BGSGrassManager
@@ -4854,6 +5010,9 @@ namespace RE::ID
 		inline constexpr REL::VariantID RemoveFromGroupAttachQueue{ 442504, 2275779 };
 		inline constexpr REL::VariantID RemoveGroup{ 818865, 2275773 };
 		inline constexpr REL::VariantID ProcessGroupAttachQueue{ 218084, 2275777 };
+		inline constexpr REL::VariantID AddGroupQueued__BSIStreamPtr_BSTArray_uint_BSTArrayHeapAllocator_Ref{ 925696, 2275772 };
+		inline constexpr REL::VariantID AddGroup__BSIStreamPtr{ 1447079, 2275769 };
+		inline constexpr REL::VariantID AddGroup__BSMultiStreamInstanceTriShape_GroupHeaderRef_ushortPtr{ 545341, 2275767 };
 
 		namespace InstanceGroup
 		{
@@ -4926,6 +5085,7 @@ namespace RE::ID
 	{
 		inline constexpr REL::VariantID Detach{ 276644, 2213382 };
 		inline constexpr REL::VariantID Attach{ 1140342, 2213384 };
+		inline constexpr REL::VariantID UpdateInstanceVisibility{ 407994, 2213386 };
 	}
 
 	namespace BGSQueuedTerrainUpgrade
@@ -4966,6 +5126,7 @@ namespace RE::ID
 	namespace HighActorCuller
 	{
 		inline constexpr REL::VariantID Run{ 1127689, 2232734 };
+		inline constexpr REL::VariantID Singleton{ 854620, 2698090 };
 	}
 
 	namespace BSLeafAnimNode
@@ -4982,6 +5143,245 @@ namespace RE::ID
 	{
 		inline constexpr REL::VariantID HandleCheckTime{ 429989, 2208832 };
 		inline constexpr REL::VariantID Play{ 1480842, 2208833 };
+	}
+
+	namespace BGSBodyPart
+	{
+		inline constexpr REL::VariantID HideShowMeatcap{ 1270176, 2206183 };
+	}
+
+	namespace BGSCombinedCellGeometryDB
+	{
+		inline constexpr REL::VariantID UpdateRequest{ 739340, 2199268 };
+	}
+
+	namespace BGSLargeRefData
+	{
+		inline constexpr REL::VariantID ShouldAttachLargeRef{ 1195956, 2199506 };
+	}
+
+	namespace BGSMaterialSwap
+	{
+		inline constexpr REL::VariantID GetSwapMaterial{ 1351997, 2197084 };
+	}
+
+	namespace BGSModelMaterialSwap
+	{
+		inline constexpr REL::VariantID SwapMaterials__NiAVObjectPtr{ 1347215, 2189268 };
+	}
+
+	namespace BSClothUtils::BSInstantiationUtil
+	{
+		inline constexpr REL::VariantID instantiateBSTriShapeBuffer{ 773675, 2278349 };
+	}
+
+	namespace BSClothUtils::BSTriShapeBuffer
+	{
+		inline constexpr REL::VariantID fillInitialBuffers{ 1558283, 2278394 };
+		inline constexpr REL::VariantID notifyBeginAccess{ 877739, 2278397 };
+		inline constexpr REL::VariantID notifyEndAccess{ 252625, 2278398 };
+	}
+
+	namespace BSCombinedTriShape
+	{
+		inline constexpr REL::VariantID SetupCombinedData{ 663352, 2276718 };
+		inline constexpr REL::VariantID UpdateCPUWorldBuffer{ 1329482, 2276717 };
+		inline constexpr REL::VariantID UpdateMaterialData{ 1356873, 2276715 };
+	}
+
+	namespace BSDFLightShaderCommonFeatures
+	{
+		inline constexpr REL::VariantID ConvertFilterSettingToFeature{ 241665, 2319654 };
+	}
+
+	namespace BSDismember
+	{
+		inline constexpr REL::VariantID ProcessSegmentFaceCut{ 512656, 2196438 };
+	}
+
+	namespace BSDistantObjectInstanceRenderer
+	{
+		inline constexpr REL::VariantID Render{ 148163, 2317917 };
+	}
+
+	namespace BSImagespaceShaderGammaCorrectResize
+	{
+		inline constexpr REL::VariantID SetupGeometry{ 1101364, 2317282 };
+	}
+
+	namespace BSImagespaceShaderSSLRBlurV
+	{
+		inline constexpr REL::VariantID Render{ 60051, 2317242 };
+	}
+
+	namespace BSImagespaceShaderSSLRPrepass
+	{
+		inline constexpr REL::VariantID SetupTechnique{ 395020, 2317301 };
+	}
+
+	namespace BSImagespaceShaderSSLRRaytracing
+	{
+		inline constexpr REL::VariantID Render{ 1455987, 2317244 };
+	}
+
+	namespace BSInputEventQueue
+	{
+		inline constexpr REL::VariantID AddMouseMoveEvent{ 787450, 2268425 };
+		inline constexpr REL::VariantID StartInputProcessing{ 282649, 2268421 };
+	}
+
+	namespace BSMergeInstancedTriShape
+	{
+		inline constexpr REL::VariantID OnVisible{ 1500589, 2276070 };
+		inline constexpr REL::VariantID SetupShapeIdLookupTable{ 184132, 2276069 };
+		inline constexpr REL::VariantID SetupVertexShaderConstants{ 197869, 2276067 };
+	}
+
+	namespace BSMeshLODTriShape
+	{
+		inline constexpr REL::VariantID GetNumPrimitivesAtLodMode{ 307173, 2319097 };
+		inline constexpr REL::VariantID GetStartIndex{ 759964, 2319094 };
+		inline constexpr REL::VariantID LoadBinary{ 959987, 2319087 };
+	}
+
+	namespace BSPackedCombinedGeomDataExtra
+	{
+		inline constexpr REL::VariantID BuildMergeInstancedTriShapeData{ 657056, 2318211 };
+		inline constexpr REL::VariantID BuildTriShapeData{ 503821, 2318210 };
+		inline constexpr REL::VariantID LoadBinary{ 1159687, 2318203 };
+	}
+
+	namespace BSPackedCombinedSharedGeomDataExtra
+	{
+		inline constexpr REL::VariantID LoadBinary{ 1352204, 2318220 };
+	}
+
+	namespace BSParticleShaderEmitter
+	{
+		inline constexpr REL::VariantID UpdateParticles{ 1401454, 2318257 };
+	}
+
+	namespace BSRagdollContactListenerModifierInterface
+	{
+		inline constexpr REL::VariantID ProcessQueue{ 1102696, 2718791 };
+	}
+
+	namespace BSSkin::BoneData
+	{
+		inline constexpr REL::VariantID LoadBinary{ 863191, 2270450 };
+	}
+
+	namespace BSTreeNode
+	{
+		inline constexpr REL::VariantID GetMultiBoundNode{ 323364, 2316525 };
+		inline constexpr REL::VariantID OnVisible{ 150843, 2316524 };
+	}
+
+	namespace BSWaterShaderProperty
+	{
+		inline constexpr REL::VariantID GetRenderPasses_LocalMap{ 443037, 2317947 };
+	}
+
+	namespace Hazard::Manager
+	{
+		inline constexpr REL::VariantID Update{ 222415, 2236791 };
+	}
+
+	namespace ImageSpaceEffectBokehDepthOfField
+	{
+		inline constexpr REL::VariantID Render{ 1108909, 2318617 };
+		inline constexpr REL::VariantID Setup{ 1429731, 2318615 };
+	}
+
+	namespace ImageSpaceEffectDepthOfField
+	{
+		inline constexpr REL::VariantID UpdateParams{ 484068, 2319402 };
+	}
+
+	namespace ImageSpaceEffectHUDGlass
+	{
+		inline constexpr REL::VariantID Render{ 313199, 2319459 };
+	}
+
+	namespace ImageSpaceEffectScalableAmbientObscurance
+	{
+		inline constexpr REL::VariantID Render{ 1255609, 2318602 };
+	}
+
+	namespace ImageSpaceEffectScalableAmbientObscuranceCS
+	{
+		inline constexpr REL::VariantID ActivateEditorMode{ 1391026, 2318534 };
+		inline constexpr REL::VariantID Render{ 22571, 2318533 };
+		inline constexpr REL::VariantID UpdateParams{ 1487824, 2318530 };
+	}
+
+	namespace NVFlex::DebrisInstanceGroup
+	{
+		inline constexpr REL::VariantID GetRenderPasses{ 328773, 2318011 };
+		inline constexpr REL::VariantID GetRenderPasses_ShadowMapOrMask{ 408143, 2318012 };
+	}
+
+	namespace NVFlex::DebrisInstanceGroupPass
+	{
+		inline constexpr REL::VariantID Render__BSShaderAccumulatorPtr_uint{ 432474, 2318016 };
+	}
+
+	namespace NVFlex::DebrisRenderer
+	{
+		inline constexpr REL::VariantID AddDebris{ 1167222, 2195892 };
+		inline constexpr REL::VariantID RemoveDebris{ 61904, 2195893 };
+	}
+
+	namespace Scaleform::Render::D3D1x::HAL
+	{
+		inline constexpr REL::VariantID applyDepthStencilMode{ 152398, 2288498 };
+	}
+
+	namespace Scaleform::Render::HAL
+	{
+		inline constexpr REL::VariantID BeginDisplay{ 180362, 2296396, 4495756 };
+		inline constexpr REL::VariantID EndDisplay{ 357404, 2296415, 4495775 };
+	}
+
+	namespace Scaleform::Render::TreeCacheNode
+	{
+		inline constexpr REL::VariantID CalcViewMatrix{ 246969, 2296840, 4496201 };
+	}
+
+	namespace ScopeMenu
+	{
+		inline constexpr REL::VariantID Ctor{ 465019, 2224469 };
+	}
+
+	namespace TESWaterReflections
+	{
+		inline constexpr REL::VariantID Update{ 907876, 2213919 };
+	}
+
+	namespace TESWeather
+	{
+		inline constexpr REL::VariantID Load{ 731579, 2202792 };
+	}
+
+	namespace VatsEffectControl
+	{
+		inline constexpr REL::VariantID RenderMask{ 148324, 2194813 };
+		inline constexpr REL::VariantID RenderQueriesAndMask{ 165205, 2194812 };
+	}
+
+	namespace hknpActionManager
+	{
+		inline constexpr REL::VariantID removeAction{ 104709, 2255883 };
+	}
+
+	namespace BGSAutoWater
+	{
+		inline constexpr REL::VariantID Singleton{ 1225773, 2689093, 4796379 };
+	}
+
+	namespace BGSBtoDB
+	{
+		inline constexpr REL::VariantID entryDB{ 22334, 2693226, 4800518 };
 	}
 }
 
