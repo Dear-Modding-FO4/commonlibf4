@@ -216,6 +216,17 @@ namespace RE
 				return directionalAmbientTransform;
 			}
 
+			// The current cell's own ambient, used inside the clip volume.
+			[[nodiscard]] const NiTransform& GetLocalDirectionalAmbientTransform() const noexcept
+			{
+				return localDirectionalAmbientTransform;
+			}
+
+			[[nodiscard]] BSGeometry* GetClipVolumeGeometry() const noexcept
+			{
+				return clipVolumeGeom.get();
+			}
+
 			[[nodiscard]] ShadowSceneNode* GetShadowSceneNode(std::size_t a_index) const noexcept
 			{
 				return a_index < std::size(shadowSceneNode) ? shadowSceneNode[a_index] : nullptr;
