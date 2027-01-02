@@ -1054,6 +1054,7 @@ namespace RE::ID
 		inline constexpr REL::VariantID LoadBinary{ 621998, 2316346 };
 		inline constexpr REL::VariantID LoadFromJSONStream{ 656029, 2316348 };
 		inline constexpr REL::VariantID SetupDataLightingShader{ 559354, 2316342 };
+		inline constexpr REL::VariantID SetupEffectShaderProperty{ 583873, 2316343 };
 		inline constexpr REL::VariantID ApplyWetnessMaterialData{ 1490879, 2316353 };
 		inline constexpr REL::VariantID SetupShaderFlags{ 1253344, 2316339 };
 	}

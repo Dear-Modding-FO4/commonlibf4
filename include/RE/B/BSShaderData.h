@@ -14,6 +14,7 @@
 namespace RE
 {
 	class BSGeometry;
+	class BSEffectShaderProperty;
 	class BSEffectShaderPropertyColorController;
 	class BSEffectShaderPropertyFloatController;
 	class BSGeometry;
@@ -75,6 +76,13 @@ namespace RE
 		{
 			using func_t = decltype(&BSShaderData::SetupDataLightingShader);
 			static REL::Relocation<func_t> func{ ID::BSShaderData::SetupDataLightingShader };
+			func(this, a_property);
+		}
+
+		void SetupEffectShaderProperty(BSEffectShaderProperty* a_property)
+		{
+			using func_t = decltype(&BSShaderData::SetupEffectShaderProperty);
+			static REL::Relocation<func_t> func{ ID::BSShaderData::SetupEffectShaderProperty };
 			func(this, a_property);
 		}
 
